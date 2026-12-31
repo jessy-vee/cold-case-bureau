@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cold Case Bureau</title>
+  <meta name="claude:search" content="A noir cold case detective game. Compare police reports, phone records and voice recordings side by side, catch the lies, stamp documents and charge a suspect. Similar to Papers, Please.">
+  <meta name="description" content="Compare documents, catch the lies, close the case.">
+  <meta name="theme-color" content="#161c1b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cold Case">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+  <!-- async: the game must still start when the CDN is slow or unreachable. -->
+  <script async crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.js"></script>
+  <!-- Plain scripts, not ES modules: browsers block modules on a double-clicked page.
+       Order matters. Each file adds its functions to window.CCB. -->
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/prefs.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/portrait.js"></script>
+  <script defer src="js/player.js"></script>
+  <script defer src="js/assets.js"></script>
+  <script defer src="js/motion.js"></script>
+  <script defer src="js/scene.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/intro.js"></script>
+  <script defer src="js/caseLoader.js"></script>
+  <script defer src="js/documents.js"></script>
+  <script defer src="js/lightbox.js"></script>
+  <script defer src="js/dossier.js"></script>
+  <script defer src="js/cloud.js"></script>
+  <script defer src="js/saveFile.js"></script>
+  <script defer src="js/board.js"></script>
+  <script defer src="js/workstation.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar gap-2 px-3">
+    <button id="home-btn" class="brand" type="button" aria-label="Cold Case Bureau, go to case board">
+      <span>Cold Case</span> <span>Bureau</span>
+    </button>
+    <p id="case-status" class="case-status" aria-live="polite"></p>
+    <div class="save-group" role="group" aria-label="Detective save">
+      <span id="save-status" class="save-status"></span>
+      <button id="export-btn" class="btn btn-save" type="button" title="Export Detective Save (.json)">Export<span class="wide"> save</span></button>
+      <button id="import-btn" class="btn btn-save" type="button" title="Import Detective Save (.json)">Import<span class="wide"> save</span></button>
+      <button id="settings-btn" class="btn btn-icon" type="button" popovertarget="settings" aria-label="Room and sound settings" title="Room and sound settings">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>
+      </button>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <noscript><p class="paper notice-paper">Cold Case Bureau needs JavaScript turned on.</p></noscript>
+
+  <div id="settings" class="settings" popover></div>
+  <dialog id="overlay" class="overlay"></dialog>
+  <dialog id="dialog" class="dialog"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
