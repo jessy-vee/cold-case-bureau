@@ -165,7 +165,7 @@
     function toTheory(hit, a, b) {
       if (hit.kind === 'exhibit') return { id: hit.x.id, who: speaker(hit.x), say: [hit.x.text], cites: [a, b], sound: true, x: hit.x.id, free: true };
       if (hit.kind === 'decoy') return { id: hit.decoy.id, who: hit.decoy.who, say: [hit.decoy.say], cites: [a, b], sound: false, no: hit.decoy.no, fallout: hit.decoy.fallout, free: true };
-      return { id: `print:${a}|${b}`, who: 'ines', say: [file.prints.say], cites: [a, b], print: true, sound: hit.same, x: hit.same ? 'x-print' : undefined, no: file.prints.no, yes: file.prints.yes, fallout: file.prints.fallout, free: true };
+      return { id: `print:${a}|${b}`, who: 'ines', say: [file.prints.say], cites: [a, b], print: true, sound: hit.same, x: hit.same ? (file.prints.x ?? 'x-print') : undefined, no: file.prints.no, yes: file.prints.yes, fallout: file.prints.fallout, free: true };
     }
     async function combine(a, b) {
       if (talking || !over.hidden) { toast('One thing at a time. Somebody is talking to you.'); return; } talking = true; desk.close();
@@ -366,7 +366,7 @@
         if (id === 'r' || early || proven || (t && s().decided.includes(id))) { if (early) update((c) => { if (!c.later.includes(id)) c.later.push(id); }); if (proven && t.gives) addDocs(t.gives); update((c) => { c.qi += 1; }); continue; }
         const guest = id.startsWith('tip-') ? byId(file.tips, id.slice(4)) : t ? who(t.who) : id === 'handover' ? who(file.handover[0].who) : who(id.startsWith('again:') ? id.slice(6) : byId(file.visits, id).person);
         const known = t || id === 'handover' || s().visited.includes(`met:${guest.key}`);
-        if (!(id === 'v-pruett' && s().day === 1)) { playSound('knock'); await sit({ label: 'Open the door', look: guest.look }, known ? `${guest.name} is at the door.` : 'Somebody is knocking.'); if (!alive()) return; stand(); }
+        if (s().queue[s().qi - 1] !== 'handover') { /* The first officer is already in the room. */ playSound('knock'); await sit({ label: 'Open the door', look: guest.look }, known ? `${guest.name} is at the door.` : 'Somebody is knocking.'); if (!alive()) return; stand(); }
         if (id === 'handover') await handover();
         else if (id.startsWith('tip-')) await tip(guest);
         else if (id.startsWith('again:')) await interview(file.visits.find((v) => v.person === id.slice(6)), true);

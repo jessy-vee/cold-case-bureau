@@ -1,0 +1,3939 @@
+{
+ "schema": 2,
+ "id": "case02",
+ "number": "W-0315",
+ "title": "The Lantern Line",
+ "kind": "A SERIES NOBODY SAW",
+ "location": "Wexley",
+ "summary": "Four women, four Marches, four files closed apart. One man is in prison. Friday is the fifteenth.",
+ "culprit": "graham",
+ "lies": [
+  "v-julian.there",
+  "v-simon.note",
+  "v-simon.rounds",
+  "v-helen.owed",
+  "v-helen.wing",
+  "v-leon.outside",
+  "v-leon.drink",
+  "v-tomas.shelter",
+  "v-tomas.lie",
+  "v-graham.rang",
+  "v-graham.record",
+  "v-graham2.keys",
+  "v-graham2.friday"
+ ],
+ "victim": {
+  "name": "Carys Moore",
+  "detail": "29, cafe worker. One of four",
+  "look": "case02/cast/carys"
+ },
+ "intro": {
+  "beats": [
+   {
+    "text": "Wexley. A mill town with one night bus and one helpline.",
+    "slide": "skyline",
+    "camera": "in",
+    "fx": [
+     "rain"
+    ]
+   },
+   {
+    "text": "Every March for four years, a woman dies. Fall. Overdose. Road. Stairs.",
+    "slide": "streetlamp",
+    "camera": "left",
+    "fx": [
+     "flicker"
+    ]
+   },
+   {
+    "text": "One man is in prison for one of them. Nobody looked at the other three together.",
+    "slide": "outline",
+    "camera": "right",
+    "fx": []
+   },
+   {
+    "text": "Friday is the fifteenth. Someone is waiting for a phone to ring.",
+    "slide": "polaroid",
+    "camera": "in",
+    "fx": [
+     "flash"
+    ]
+   }
+  ]
+ },
+ "people": {
+  "marek": {
+   "name": "Marek Dane",
+   "role": "Night bus driver, route 40",
+   "stats": [
+    "Driver, 49",
+    "181 cm",
+    "Silver ring, left hand"
+   ],
+   "print": {
+    "type": "loop",
+    "seed": 101
+   },
+   "look": "case02/cast/marek",
+   "voice": {
+    "f": 104,
+    "v": 3
+   }
+  },
+  "julian": {
+   "name": "Julian Crewe",
+   "role": "True-crime writer",
+   "stats": [
+    "Author, 44",
+    "178 cm",
+    "Round glasses"
+   ],
+   "print": {
+    "type": "whorl",
+    "seed": 112
+   },
+   "look": "case02/cast/julian",
+   "voice": {
+    "f": 150,
+    "v": 1
+   }
+  },
+  "simon": {
+   "name": "Dr. Simon Ashby",
+   "role": "Family doctor",
+   "stats": [
+    "GP, 52",
+    "184 cm",
+    "Grey beard"
+   ],
+   "print": {
+    "type": "arch",
+    "seed": 123
+   },
+   "look": "case02/cast/simon",
+   "voice": {
+    "f": 98,
+    "v": 4
+   }
+  },
+  "helen": {
+   "name": "Helen Varga",
+   "role": "Owner, Varga Cabs",
+   "stats": [
+    "Business owner, 55",
+    "165 cm",
+    "Red hair"
+   ],
+   "print": {
+    "type": "double",
+    "seed": 134
+   },
+   "look": "case02/cast/helen",
+   "voice": {
+    "f": 190,
+    "v": 3
+   }
+  },
+  "leon": {
+   "name": "Leon Park",
+   "role": "Beth Orlin's ex-boyfriend",
+   "stats": [
+    "Warehouse picker, 33",
+    "176 cm",
+    "Shaved head"
+   ],
+   "print": {
+    "type": "loop",
+    "seed": 145
+   },
+   "look": "case02/cast/leon",
+   "voice": {
+    "f": 120,
+    "v": 1
+   }
+  },
+  "tomas": {
+   "name": "Father Tomas Reyes",
+   "role": "Runs the night shelter",
+   "stats": [
+    "Priest, 61",
+    "170 cm",
+    "Bad knees"
+   ],
+   "print": {
+    "type": "arch",
+    "seed": 156
+   },
+   "look": "case02/cast/tomas",
+   "voice": {
+    "f": 112,
+    "v": 5
+   }
+  },
+  "graham": {
+   "name": "Graham Sorrell",
+   "role": "Volunteer, the Lantern Line",
+   "stats": [
+    "Retired, 58",
+    "175 cm",
+    "Soft voice. Cardigan"
+   ],
+   "print": {
+    "type": "whorl",
+    "seed": 167
+   },
+   "look": "case02/cast/graham",
+   "voice": {
+    "f": 134,
+    "v": 4
+   }
+  }
+ },
+ "docs": [
+  {
+   "id": "ferris",
+   "kind": "report",
+   "group": "Four files",
+   "title": "Nadia Ferris, 2019",
+   "ref": "Filed: drowning",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "canal",
+     "alt": "A towpath at night with a covered shape and markers by the water."
+    },
+    {
+     "t": "p",
+     "id": "ferrisfound",
+     "text": "Nadia Ferris, 31, found in the Wexley canal, Saturday 16 March 2019."
+    },
+    {
+     "t": "p",
+     "id": "ferrisrule",
+     "text": "Drinking. Fell in. No crime."
+    },
+    {
+     "t": "p",
+     "id": "ferrisshoes",
+     "text": "Her shoes were on the towpath above, side by side. Neat."
+    }
+   ]
+  },
+  {
+   "id": "orlin",
+   "kind": "report",
+   "group": "Four files",
+   "title": "Beth Orlin, 2021",
+   "ref": "Filed: suicide",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "flat",
+     "alt": "A small flat with a made bed and a lamp still on."
+    },
+    {
+     "t": "p",
+     "id": "orlinfound",
+     "text": "Beth Orlin, 27, found in her flat, 12 March 2021."
+    },
+    {
+     "t": "p",
+     "id": "orlinrule",
+     "text": "Overdose of her own tablets. Suicide."
+    },
+    {
+     "t": "p",
+     "id": "orlinshoes",
+     "text": "Her shoes by the door, together, laces tied."
+    }
+   ]
+  },
+  {
+   "id": "moore",
+   "kind": "report",
+   "group": "Four files",
+   "title": "Carys Moore, 2022",
+   "ref": "Filed: murder. Solved",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "ropewalk",
+     "alt": "A dark road under one street lamp with a covered shape and numbered markers."
+    },
+    {
+     "t": "p",
+     "id": "moorefound",
+     "text": "Carys Moore, 29, struck on Ropewalk Road, 11 March 2022."
+    },
+    {
+     "t": "p",
+     "id": "moorerule",
+     "text": "Convicted: Dan Pryor, 24. His car, her blood. Life."
+    },
+    {
+     "t": "p",
+     "id": "mooreshoes",
+     "text": "Her shoes placed on the kerb, side by side."
+    },
+    {
+     "t": "note",
+     "text": "Officer in charge: DI R. Carver."
+    }
+   ]
+  },
+  {
+   "id": "lund",
+   "kind": "report",
+   "group": "Four files",
+   "title": "Ivy Lund, 2024",
+   "ref": "Filed: accident",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "stairs",
+     "alt": "A stairwell with a broken light and an overturned bag."
+    },
+    {
+     "t": "p",
+     "id": "lundfound",
+     "text": "Ivy Lund, 34, found at the foot of her flat stairs, 15 March 2024."
+    },
+    {
+     "t": "p",
+     "id": "lundrule",
+     "text": "Broken light. She tripped. Accident."
+    },
+    {
+     "t": "p",
+     "id": "lundshoes",
+     "text": "Her shoes stood on the bottom step. Laces tied."
+    }
+   ]
+  },
+  {
+   "id": "coroner",
+   "kind": "report",
+   "group": "Four files",
+   "title": "Coroner's review",
+   "ref": "Dr. I. Vantongeren",
+   "day": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "id": "bow",
+     "text": "In all four, the laces were tied in a double bow. Four different shoes, one knot."
+    },
+    {
+     "t": "p",
+     "id": "hands",
+     "text": "Nadia had no water in her lungs to speak of. She was dead before the canal."
+    },
+    {
+     "t": "p",
+     "id": "carysdeath",
+     "text": "Carys died before the car reached her. The wound on her head came first."
+    },
+    {
+     "t": "p",
+     "id": "ivydeath",
+     "text": "Ivy has bruises on her wrists that a fall does not make."
+    }
+   ]
+  },
+  {
+   "id": "callindex",
+   "kind": "table",
+   "group": "The line",
+   "title": "Lantern Line call index",
+   "ref": "Typed by a volunteer",
+   "blocks": [
+    {
+     "t": "note",
+     "text": "The Lantern Line: a night helpline in a church basement. Volunteers log first names and a time."
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Caller",
+      "Length",
+      "Volunteer"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "nadia",
+     "cells": [
+      "14 Mar 2019, 01:12",
+      "Nadia",
+      "41 min",
+      "G.S."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "beth",
+     "cells": [
+      "10 Mar 2021, 02:05",
+      "Beth",
+      "63 min",
+      "G.S."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "carys",
+     "cells": [
+      "9 Mar 2022, 00:40",
+      "Carys",
+      "29 min",
+      "G.S."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "ivy",
+     "cells": [
+      "13 Mar 2024, 03:10",
+      "Ivy",
+      "52 min",
+      "G.S."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swaps",
+   "kind": "table",
+   "group": "The line",
+   "title": "Volunteer rota and swaps",
+   "ref": "Basement noticeboard",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Week",
+      "Rostered",
+      "Taken by"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "s1",
+     "cells": [
+      "14 Mar 2019",
+      "M. Webb",
+      "G. Sorrell"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "s2",
+     "cells": [
+      "10 Mar 2021",
+      "R. Cole",
+      "G. Sorrell"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "s3",
+     "cells": [
+      "9 Mar 2022",
+      "A. Nair",
+      "G. Sorrell"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "s4",
+     "cells": [
+      "13 Mar 2024",
+      "J. Finch",
+      "G. Sorrell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recorder",
+   "kind": "report",
+   "group": "The line",
+   "title": "Call recorder service log",
+   "ref": "Wexley Telecom",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "off",
+     "text": "Recorder switched off by the volunteer key on 14 Mar 2019, 10 Mar 2021, 9 Mar 2022, 13 Mar 2024."
+    },
+    {
+     "t": "p",
+     "id": "key",
+     "text": "Only two keys to the recorder: the coordinator and G. Sorrell."
+    }
+   ]
+  },
+  {
+   "id": "ringback",
+   "kind": "report",
+   "group": "The line",
+   "title": "Ivy Lund's diary",
+   "ref": "Her mother's box",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "diary",
+     "alt": "A diary page with one day circled hard in blue."
+    },
+    {
+     "t": "p",
+     "id": "friday",
+     "text": "Friday 15 is circled in blue. Beside it, in neat capitals: HE SAID HE WOULD RING BACK."
+    },
+    {
+     "t": "p",
+     "id": "hand",
+     "text": "The capitals lean left. The E is drawn in three strokes."
+    }
+   ]
+  },
+  {
+   "id": "note-graham",
+   "kind": "report",
+   "group": "The line",
+   "title": "Graham's thank-you card",
+   "ref": "Left on your desk",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "card",
+     "alt": "A cream card with neat left-leaning capitals."
+    },
+    {
+     "t": "p",
+     "id": "cardtext",
+     "text": "SO GLAD SOMEONE IS LISTENING AT LAST. THE E IS DRAWN IN THREE STROKES ON EVERY ONE."
+    }
+   ]
+  },
+  {
+   "id": "locksmith",
+   "kind": "report",
+   "group": "Records",
+   "title": "Trade register",
+   "ref": "Wexley, 1994 to 2016",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "trade",
+     "text": "Sorrell Lock and Key. Proprietor: G. Sorrell. Closed 2016."
+    },
+    {
+     "t": "p",
+     "id": "keys",
+     "text": "Can copy any cylinder lock from a photograph of the key."
+    }
+   ]
+  },
+  {
+   "id": "lundkey",
+   "kind": "report",
+   "group": "Records",
+   "title": "Ivy Lund, property list",
+   "ref": "Exhibit sheet",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "nokey",
+     "text": "Key ring: car key, fob, no front door key. The front door was locked from outside."
+    },
+    {
+     "t": "p",
+     "id": "stair",
+     "text": "On the stair rail: a thumbprint not hers, not her flatmate's."
+    },
+    {
+     "t": "print",
+     "id": "thumb",
+     "latent": "graham"
+    }
+   ]
+  },
+  {
+   "id": "tacho",
+   "kind": "table",
+   "group": "Records",
+   "title": "Depot tachograph, route 40",
+   "ref": "Wexley Buses",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Night",
+      "Bus",
+      "Off duty"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "t1",
+     "cells": [
+      "15 Mar 2019",
+      "Dane",
+      "23:10, at depot till 02:00"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "t2",
+     "cells": [
+      "12 Mar 2021",
+      "Dane",
+      "01:40 to end of line"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "t4",
+     "cells": [
+      "15 Mar 2024",
+      "Dane",
+      "Bus in service 22:00 to 03:00"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lostprop",
+   "kind": "report",
+   "group": "Records",
+   "title": "Lost property slip",
+   "ref": "Depot, 2019",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "earring",
+     "text": "One silver earring, found on the night bus seat. Handed in by M. Dane, 17 March 2019. Unclaimed."
+    }
+   ]
+  },
+  {
+   "id": "payment",
+   "kind": "table",
+   "group": "Records",
+   "title": "Julian Crewe's payments",
+   "ref": "Bank statement",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "To",
+      "Amount"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "pay",
+     "cells": [
+      "4 May 2023",
+      "R. Carver, \"research\"",
+      "1,500.00"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "tour",
+     "cells": [
+      "15 Mar 2024",
+      "Bristol Book Fair, signing 19:00 to 23:00",
+      "paid to Crewe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ashbynote",
+   "kind": "report",
+   "group": "Records",
+   "title": "Surgery note, Beth Orlin",
+   "ref": "Altered",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "orig",
+     "text": "Original: \"dose doubled\". New ink over it: \"dose unchanged\"."
+    },
+    {
+     "t": "p",
+     "id": "oncall",
+     "text": "County hospital on-call log: Dr. Ashby signed in 21:00 to 07:00 on 12 Mar 2021 and 15 Mar 2024."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "kind": "report",
+   "group": "Records",
+   "title": "Varga Cabs ledger",
+   "ref": "Office safe",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "owed",
+     "text": "Carys Moore: 2,300 owed to H. Varga for a car loan. Last entry: \"she will pay or I will make her\"."
+    },
+    {
+     "t": "p",
+     "id": "wing",
+     "text": "Bodyshop ticket: dented wing, brought in 3 March 2022, eight days before Carys died."
+    }
+   ]
+  },
+  {
+   "id": "barcam",
+   "kind": "photo",
+   "group": "Records",
+   "title": "Bar security still",
+   "ref": "The Anchor Arms, 12 Mar 2021",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "barcam",
+     "alt": "A grainy security still of a man at a bar.",
+     "spots": [
+      {
+       "id": "leon",
+       "x": 52,
+       "y": 21,
+       "w": 17,
+       "h": 45,
+       "text": "Shaved head, warehouse jacket. Leon Park, asleep on the bar."
+      },
+      {
+       "id": "clock",
+       "x": 56,
+       "y": 1,
+       "w": 14,
+       "h": 13,
+       "text": "The clock says 01:50."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Stamped 12 Mar 2021, 01:50."
+    }
+   ]
+  },
+  {
+   "id": "shelter",
+   "kind": "table",
+   "group": "Records",
+   "title": "Night shelter register",
+   "ref": "St Brendan's",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Night",
+      "Name",
+      "Note"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "sn",
+     "cells": [
+      "13 Mar 2019",
+      "N. Ferris",
+      "one bed"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "sb",
+     "cells": [
+      "8 Mar 2021",
+      "B. Orlin",
+      "soup only"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "sc",
+     "cells": [
+      "7 Mar 2022",
+      "C. Moore",
+      "talked late"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "si",
+     "cells": [
+      "11 Mar 2024",
+      "I. Lund",
+      "soup only"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "tm",
+     "cells": [
+      "15 Mar 2024",
+      "T. Reyes",
+      "on duty, signed out 07:00"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "tm2",
+     "cells": [
+      "16 Mar 2019",
+      "T. Reyes",
+      "on duty, signed out 07:00"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pryor",
+   "kind": "report",
+   "group": "Records",
+   "title": "Pryor trial bundle",
+   "ref": "Wexley Crown Court",
+   "day": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "id": "blood",
+     "text": "Blood on his car: two spots, dried, on the passenger seat. Carys had hitched a lift with him that week."
+    },
+    {
+     "t": "p",
+     "id": "confession",
+     "text": "Confession taken at 04:10 after 19 hours. Retracted the next day."
+    },
+    {
+     "t": "p",
+     "id": "timing",
+     "text": "Pryor's phone was 40 km away at 00:10. The defence was never given the log."
+    }
+   ]
+  },
+  {
+   "id": "linkmemo",
+   "kind": "report",
+   "group": "Inside",
+   "title": "Analyst memo, 2022",
+   "ref": "Never filed",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "memo",
+     "text": "Four deaths, four Marches, four shoes side by side. Recommend one investigation. Signed: K. Obi."
+    },
+    {
+     "t": "p",
+     "id": "binned",
+     "text": "Stamped: NOT ACTIONED. R.C."
+    }
+   ]
+  },
+  {
+   "id": "carverlog",
+   "kind": "table",
+   "group": "Inside",
+   "title": "Archive access log",
+   "ref": "Police records",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "File",
+      "By"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "c1",
+     "cells": [
+      "12 Apr 2023",
+      "Moore, shoe photos copied",
+      "R. Carver"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "c2",
+     "cells": [
+      "3 Apr 2022",
+      "Analyst memo withdrawn",
+      "R. Carver"
+     ]
+    }
+   ]
+  }
+ ],
+ "visits": [
+  {
+   "id": "v-marek",
+   "person": "marek",
+   "greet": [
+    "Marek Dane. Route forty. You want me to talk about dead women."
+   ],
+   "claims": [
+    {
+     "id": "alone",
+     "q": "Did you drive them home?",
+     "text": "Three of them, I think. A driver sees faces.",
+     "doubt": "Nights are long. Nobody checks on a driver."
+    },
+    {
+     "id": "knew",
+     "q": "Did you know Nadia?",
+     "text": "She got off at the canal stop. Said goodnight. Nothing else.",
+     "doubt": "She got off at her stop. That is all I know."
+    }
+   ],
+   "leave": "Ask the girl at the depot. Ask anyone."
+  },
+  {
+   "id": "v-julian",
+   "person": "julian",
+   "greet": [
+    "Julian Crewe. I write about this. I have for two years.",
+    "Four women, and not one officer noticed. Doesn't that make you sick?"
+   ],
+   "claims": [
+    {
+     "id": "book",
+     "q": "How do you know about the shoes?",
+     "text": "A source. A good one.",
+     "doubt": "My sources are my own business."
+    },
+    {
+     "id": "there",
+     "q": "Where were you when Ivy died?",
+     "text": "Signing copies. Three hundred people.",
+     "doubt": "I was selling books that evening. Ask the shop."
+    }
+   ],
+   "leave": "You will want my files. I will think about it."
+  },
+  {
+   "id": "v-simon",
+   "person": "simon",
+   "greet": [
+    "Dr. Ashby. My receptionist says you asked for my notes."
+   ],
+   "claims": [
+    {
+     "id": "patient",
+     "q": "Were Beth and Ivy your patients?",
+     "text": "They were. That is no secret.",
+     "doubt": "I do not discuss patients. Even dead ones."
+    },
+    {
+     "id": "note",
+     "q": "Did you change Beth's record?",
+     "text": "Certainly not. I never alter a record.",
+     "doubt": "Handwriting changes. That is all."
+    },
+    {
+     "id": "rounds",
+     "q": "Where were you on 12 March 2021?",
+     "text": "At home, asleep, like a sensible man.",
+     "doubt": "I was on call. Doctors are always on call."
+    }
+   ],
+   "leave": "I have patients waiting."
+  },
+  {
+   "id": "v-helen",
+   "person": "helen",
+   "greet": [
+    "Helen Varga. Varga Cabs. I have twenty cars out."
+   ],
+   "claims": [
+    {
+     "id": "owed",
+     "q": "Did Carys owe you money?",
+     "text": "Some. A few hundred. Nothing to kill for.",
+     "doubt": "Money is money. I did not hurt anybody for it."
+    },
+    {
+     "id": "wing",
+     "q": "The dent on your car?",
+     "text": "That happened after, in the summer.",
+     "doubt": "A van door. Ask the bodyshop."
+    }
+   ],
+   "leave": "If you take my cars I will sue."
+  },
+  {
+   "id": "v-leon",
+   "person": "leon",
+   "greet": [
+    "Leon. I did the court order. I know how this goes."
+   ],
+   "claims": [
+    {
+     "id": "outside",
+     "q": "Were you outside Beth's flat?",
+     "text": "No. I stayed away like the judge said.",
+     "doubt": "I wanted to see she was safe. That is not a crime."
+    },
+    {
+     "id": "drink",
+     "q": "Where were you that night?",
+     "text": "Home. Telly.",
+     "doubt": "I remember the drink. Not much else."
+    }
+   ],
+   "leave": "I loved her. That is not illegal."
+  },
+  {
+   "id": "v-tomas",
+   "person": "tomas",
+   "greet": [
+    "Father Reyes. My knees are bad, so forgive me for sitting."
+   ],
+   "claims": [
+    {
+     "id": "shelter",
+     "q": "Did the women come to your shelter?",
+     "text": "Some. I do not remember which.",
+     "doubt": "Many come to us. I do not keep lists of their troubles."
+    },
+    {
+     "id": "lie",
+     "q": "Did you know Ivy Lund?",
+     "text": "Barely. I saw her once.",
+     "doubt": "I said I barely knew her. It was easier."
+    }
+   ],
+   "leave": "I will pray that you are not wasting your time."
+  },
+  {
+   "id": "v-graham",
+   "person": "graham",
+   "greet": [
+    "Hello. Graham. I volunteer on the Lantern Line. I brought you our call index.",
+    "We do not keep much. But I thought, if it helps."
+   ],
+   "claims": [
+    {
+     "id": "line",
+     "q": "How long have you volunteered?",
+     "text": "Twelve years. Friday nights mostly. Somebody has to be there.",
+     "doubt": "Somebody has to pick up at three in the morning."
+    },
+    {
+     "id": "rang",
+     "q": "Did the four women ring you?",
+     "text": "I honestly don't recall. It is a busy line.",
+     "doubt": "People ring. I listen. That is all I do."
+    },
+    {
+     "id": "record",
+     "q": "Are calls recorded?",
+     "text": "Sometimes. The machine is very old.",
+     "doubt": "The recorder is old. It fails."
+    }
+   ],
+   "leave": "If you need anything, I am always there.",
+   "hands": [
+    "callindex"
+   ]
+  },
+  {
+   "id": "v-graham2",
+   "person": "graham",
+   "greet": [
+    "You look tired. I brought you tea. I know how the nights feel."
+   ],
+   "claims": [
+    {
+     "id": "keys",
+     "q": "You were a locksmith, weren't you?",
+     "text": "A long time ago. I hardly remember the trade.",
+     "doubt": "Keys are for doors. I have no use for doors that are not mine.",
+     "needs": [
+      "doc:locksmith"
+     ]
+    },
+    {
+     "id": "friday",
+     "q": "Did you say you would ring Ivy on Friday?",
+     "text": "No. Why would I say that?",
+     "doubt": "I say it to everyone. \"I will ring you Friday.\"",
+     "needs": [
+      "doc:ringback"
+     ]
+    }
+   ],
+   "leave": "Friday is my night. Ring me if you want. I will pick up."
+  }
+ ],
+ "again": {
+  "marek": "Again? My shift starts at ten.",
+  "julian": "You found something. I can smell it.",
+  "simon": "I have already answered you.",
+  "helen": "My lawyer knows you by name now.",
+  "leon": "What do you want now.",
+  "tomas": "Please, I have soup on.",
+  "graham": "Of course. Anything at all."
+ },
+ "exhibits": [
+  {
+   "id": "x-link",
+   "title": "Four cases, one knot",
+   "text": "Four women, four Marches, four pairs of shoes side by side and tied in the same double bow. This is one killer.",
+   "pairs": [
+    [
+     [
+      "coroner.bow"
+     ],
+     [
+      "ferris.ferrisshoes",
+      "orlin.orlinshoes",
+      "moore.mooreshoes",
+      "lund.lundshoes"
+     ]
+    ]
+   ],
+   "big": true,
+   "hint": "Read the shoes in all four files. Then ask the coroner about the laces.",
+   "art": "stairs"
+  },
+  {
+   "id": "x-carys",
+   "title": "She was dead before the car",
+   "text": "Carys had a head wound before Ropewalk Road. The car hit someone already gone. Pryor did not kill her.",
+   "pairs": [
+    [
+     [
+      "moore.moorerule",
+      "pryor.blood"
+     ],
+     [
+      "coroner.carysdeath"
+     ]
+    ]
+   ],
+   "big": true,
+   "hint": "The conviction says a car killed her. What does the coroner say?",
+   "art": "ropewalk"
+  },
+  {
+   "id": "x-pryor",
+   "title": "Forty kilometres away",
+   "text": "Dan Pryor's phone was 40 km away at 00:10. Nobody showed the jury.",
+   "pairs": [
+    [
+     [
+      "pryor.timing"
+     ],
+     [
+      "moore.moorefound",
+      "moore.moorerule"
+     ]
+    ]
+   ],
+   "hint": "Read the Pryor trial bundle against the Ropewalk file.",
+   "art": "ropewalk"
+  },
+  {
+   "id": "x-rang",
+   "title": "Every one of them rang",
+   "text": "All four rang the Lantern Line within days of dying, and the same two letters are beside every call: G.S.",
+   "pairs": [
+    [
+     [
+      "callindex.nadia",
+      "callindex.beth",
+      "callindex.carys",
+      "callindex.ivy"
+     ],
+     [
+      "v-graham.rang",
+      "ferris.ferrisfound",
+      "orlin.orlinfound",
+      "moore.moorefound",
+      "lund.lundfound"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "opportunity": 2,
+     "motive": 1
+    }
+   },
+   "big": true,
+   "hint": "Match the call index to the dates the women died.",
+   "art": "line"
+  },
+  {
+   "id": "x-swaps",
+   "title": "He took their nights",
+   "text": "On all four nights somebody else was rostered. Graham Sorrell swapped in each time.",
+   "pairs": [
+    [
+     [
+      "swaps.s1",
+      "swaps.s2",
+      "swaps.s3",
+      "swaps.s4"
+     ],
+     [
+      "v-graham.line",
+      "callindex.nadia",
+      "callindex.ivy"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "opportunity": 3
+    }
+   },
+   "hint": "Compare the volunteer rota with the call dates.",
+   "art": "line"
+  },
+  {
+   "id": "x-record",
+   "title": "The recorder went quiet",
+   "text": "The recorder was switched off with a volunteer key on each of the four nights. Only two people hold it.",
+   "pairs": [
+    [
+     [
+      "recorder.off",
+      "recorder.key"
+     ],
+     [
+      "v-graham.record",
+      "swaps.s4",
+      "callindex.ivy"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "motive": 1,
+     "opportunity": 2
+    }
+   },
+   "hint": "Ask the telephone company about the recorder.",
+   "art": "line"
+  },
+  {
+   "id": "x-hand",
+   "title": "The same capitals",
+   "text": "The note on Ivy's diary and the card left for you are written by the same hand: left lean, E in three strokes.",
+   "pairs": [
+    [
+     [
+      "ringback.hand",
+      "ringback.friday"
+     ],
+     [
+      "note-graham.cardtext"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "physical": 3
+    }
+   },
+   "big": true,
+   "hint": "Compare the writing in her diary with the card on your desk.",
+   "art": "diary"
+  },
+  {
+   "id": "x-keyring",
+   "title": "Locked from outside",
+   "text": "Ivy's front door was locked from outside and her key is gone. A man who can copy a key from a photo would not need it twice.",
+   "pairs": [
+    [
+     [
+      "lundkey.nokey"
+     ],
+     [
+      "locksmith.keys",
+      "locksmith.trade"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "motive": 1,
+     "physical": 2
+    }
+   },
+   "hint": "Her door was locked. Where is her key, and who can make keys?",
+   "art": "stairs"
+  },
+  {
+   "id": "x-print",
+   "title": "A thumb on the stair rail",
+   "text": "The print on Ivy's stair rail and the one Graham left in your office are the same.",
+   "pairs": [
+    [
+     [
+      "lundkey.thumb"
+     ],
+     [
+      "card-graham.pr-graham"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "physical": 3
+    }
+   },
+   "big": true,
+   "hint": "Lift the rail print, and compare it with the cards.",
+   "art": "print:graham"
+  },
+  {
+   "id": "x-friday",
+   "title": "The promise to ring",
+   "text": "She wrote HE SAID HE WOULD RING BACK. Graham says \"Friday\" to everyone. He lied when you asked.",
+   "pairs": [
+    [
+     [
+      "ringback.friday"
+     ],
+     [
+      "v-graham2.friday",
+      "callindex.ivy"
+     ]
+    ]
+   ],
+   "w": {
+    "graham": {
+     "motive": 2
+    }
+   },
+   "hint": "Ask him about Friday, and read her diary again.",
+   "art": "diary"
+  },
+  {
+   "id": "x-dane-ear",
+   "title": "One silver earring",
+   "text": "Marek Dane kept Nadia's earring and said she only wished him goodnight.",
+   "pairs": [
+    [
+     [
+      "v-marek.knew",
+      "lostprop.earring"
+     ],
+     [
+      "ferris.ferrisfound",
+      "ferris.ferrisrule"
+     ]
+    ]
+   ],
+   "w": {
+    "marek": {
+     "physical": 2,
+     "motive": 1
+    }
+   },
+   "hint": "Depot lost property keeps slips.",
+   "art": "depot"
+  },
+  {
+   "id": "x-dane-drive",
+   "title": "He drove three home",
+   "text": "He admits it: three of the four got off his bus.",
+   "pairs": [
+    [
+     [
+      "v-marek.alone"
+     ],
+     [
+      "callindex.nadia",
+      "ferris.ferrisfound",
+      "orlin.orlinfound"
+     ]
+    ]
+   ],
+   "w": {
+    "marek": {
+     "opportunity": 2
+    }
+   },
+   "hint": "Put Marek's words next to the death dates.",
+   "art": "depot"
+  },
+  {
+   "id": "x-julian-source",
+   "title": "A paid source",
+   "text": "Julian knew the shoe detail because he paid an officer for it.",
+   "pairs": [
+    [
+     [
+      "v-julian.book"
+     ],
+     [
+      "payment.pay",
+      "carverlog.c1"
+     ]
+    ]
+   ],
+   "w": {
+    "julian": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "inside": {
+    "carver": 2
+   },
+   "hint": "Who paid whom for the shoe detail?"
+  },
+  {
+   "id": "x-julian-there",
+   "title": "He was signing books",
+   "text": "He was signing copies in Bristol from seven to eleven on the night Ivy died.",
+   "pairs": [
+    [
+     [
+      "v-julian.there"
+     ],
+     [
+      "payment.tour"
+     ]
+    ]
+   ],
+   "clears": [
+    "julian"
+   ],
+   "hint": "Check the signing date."
+  },
+  {
+   "id": "x-ashby-note",
+   "title": "He changed the note",
+   "text": "Beth's record was altered in fresh ink to hide a doubled dose.",
+   "pairs": [
+    [
+     [
+      "v-simon.note"
+     ],
+     [
+      "ashbynote.orig"
+     ]
+    ]
+   ],
+   "w": {
+    "simon": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "Look at the surgery note under the light."
+  },
+  {
+   "id": "x-ashby-clear",
+   "title": "On call at the county",
+   "text": "He was signed in at County on the nights Beth and Ivy died.",
+   "pairs": [
+    [
+     [
+      "v-simon.rounds",
+      "ashbynote.oncall"
+     ],
+     [
+      "orlin.orlinfound",
+      "lund.lundfound"
+     ]
+    ]
+   ],
+   "clears": [
+    "simon"
+   ],
+   "hint": "The county hospital keeps an on-call log."
+  },
+  {
+   "id": "x-varga-debt",
+   "title": "She would pay",
+   "text": "Helen wrote that Carys would pay or she would make her.",
+   "pairs": [
+    [
+     [
+      "v-helen.owed"
+     ],
+     [
+      "debt.owed"
+     ]
+    ]
+   ],
+   "w": {
+    "helen": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "The cab office has a ledger."
+  },
+  {
+   "id": "x-varga-wing",
+   "title": "Dented before",
+   "text": "The wing was dented and in the shop eight days before Carys died. Helen's car did not hit her.",
+   "pairs": [
+    [
+     [
+      "v-helen.wing",
+      "debt.wing"
+     ],
+     [
+      "moore.moorefound"
+     ]
+    ]
+   ],
+   "clears": [
+    "helen"
+   ],
+   "w": {
+    "helen": {
+     "physical": 1
+    }
+   },
+   "hint": "Check the bodyshop date against Ropewalk."
+  },
+  {
+   "id": "x-leon-outside",
+   "title": "Outside her flat",
+   "text": "He says he stayed away, but his order was for turning up.",
+   "pairs": [
+    [
+     [
+      "v-leon.outside"
+     ],
+     [
+      "orlin.orlinfound",
+      "orlin.orlinrule"
+     ]
+    ]
+   ],
+   "w": {
+    "leon": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "A restraining order means somebody kept showing up."
+  },
+  {
+   "id": "x-leon-clear",
+   "title": "Asleep at the bar",
+   "text": "At 01:50 he was asleep on the bar of the Anchor Arms, 6 km away.",
+   "pairs": [
+    [
+     [
+      "barcam.leon",
+      "barcam.clock"
+     ],
+     [
+      "orlin.orlinfound",
+      "v-leon.drink"
+     ]
+    ]
+   ],
+   "clears": [
+    "leon"
+   ],
+   "hint": "The Anchor Arms keeps footage.",
+   "art": "barcam"
+  },
+  {
+   "id": "x-tomas-shelter",
+   "title": "He knew them all",
+   "text": "All four signed the shelter register. He told you he did not remember.",
+   "pairs": [
+    [
+     [
+      "v-tomas.shelter"
+     ],
+     [
+      "shelter.sn",
+      "shelter.sb",
+      "shelter.sc",
+      "shelter.si"
+     ]
+    ]
+   ],
+   "w": {
+    "tomas": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "The shelter writes down who slept there.",
+   "art": "depot"
+  },
+  {
+   "id": "x-tomas-clear",
+   "title": "Signed out at seven",
+   "text": "Father Reyes was on duty all night both times and signed out at seven.",
+   "pairs": [
+    [
+     [
+      "shelter.tm",
+      "shelter.tm2"
+     ],
+     [
+      "lund.lundfound",
+      "ferris.ferrisfound"
+     ]
+    ]
+   ],
+   "clears": [
+    "tomas"
+   ],
+   "hint": "Check who was on duty those nights."
+  },
+  {
+   "id": "x-dane-clear",
+   "title": "On the road all night",
+   "text": "The tachograph shows his bus in service or locked at the depot on the nights in question.",
+   "pairs": [
+    [
+     [
+      "tacho.t1",
+      "tacho.t4"
+     ],
+     [
+      "ferris.ferrisfound",
+      "lund.lundfound"
+     ]
+    ]
+   ],
+   "clears": [
+    "marek"
+   ],
+   "hint": "Buses carry tachographs."
+  },
+  {
+   "id": "f-memo",
+   "title": "The memo nobody filed",
+   "text": "An analyst linked all four in 2022. Carver stamped it NOT ACTIONED.",
+   "pairs": [
+    [
+     [
+      "linkmemo.memo",
+      "linkmemo.binned"
+     ],
+     [
+      "coroner.bow",
+      "moore.moorerule"
+     ]
+    ]
+   ],
+   "inside": {
+    "carver": 3
+   },
+   "hint": "Somebody linked these cases already.",
+   "art": "store"
+  },
+  {
+   "id": "f-log",
+   "title": "Who copied the shoes",
+   "text": "The archive log shows Carver copied the shoe photos and withdrew the memo.",
+   "pairs": [
+    [
+     [
+      "carverlog.c1",
+      "carverlog.c2"
+     ],
+     [
+      "payment.pay",
+      "linkmemo.binned"
+     ]
+    ]
+   ],
+   "inside": {
+    "carver": 2
+   },
+   "hint": "The archive keeps an access log.",
+   "art": "store"
+  },
+  {
+   "id": "f-pryor",
+   "title": "The log the defence never got",
+   "text": "Carver took Pryor's confession after nineteen hours and never handed over the phone log.",
+   "pairs": [
+    [
+     [
+      "pryor.confession"
+     ],
+     [
+      "pryor.timing"
+     ]
+    ]
+   ],
+   "inside": {
+    "carver": 3
+   },
+   "hint": "Read how long Pryor was held.",
+   "art": "ropewalk"
+  }
+ ],
+ "remarks": [
+  {
+   "pairs": [
+    [
+     [
+      "callindex.nadia"
+     ],
+     [
+      "swaps.s1"
+     ]
+    ]
+   ],
+   "text": "These agree. Same night."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "shelter.sc"
+     ],
+     [
+      "callindex.carys"
+     ]
+    ]
+   ],
+   "text": "She went to the shelter two days before she rang the line."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "tacho.t2"
+     ],
+     [
+      "orlin.orlinfound"
+     ]
+    ]
+   ],
+   "text": "Dane was driving to the end of the line. That does not clear him of anything, chief."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "v-julian.there"
+     ],
+     [
+      "lund.lundfound"
+     ]
+    ]
+   ],
+   "text": "Ivy died that night. He says he was at a signing."
+  }
+ ],
+ "reacts": {
+  "marek": {
+   "x-dane-ear": "I meant to hand it in. I did hand it in. Check the slip.",
+   "x-link": "Four? I only... I didn't count them.",
+   "x-dane-clear": "Thank God the tacho works."
+  },
+  "julian": {
+   "x-julian-source": "All right. Carver sold me the shoes. Everybody sells something.",
+   "x-link": "So I was right. I hate that I was right."
+  },
+  "simon": {
+   "x-ashby-note": "I was frightened of a lawsuit. I did not kill her.",
+   "x-ashby-clear": "Yes. I was on the ward. Ask the sister."
+  },
+  "helen": {
+   "x-varga-debt": "I was angry. You write things when you are angry.",
+   "x-varga-wing": "There. The dent was old. I told you."
+  },
+  "leon": {
+   "x-leon-outside": "One time. I just wanted to talk.",
+   "x-leon-clear": "I don't even remember it. I remember the floor."
+  },
+  "tomas": {
+   "x-tomas-shelter": "I lied. I could not bear that I had sent her home. She said she was all right.",
+   "x-tomas-clear": "I was there until seven."
+  },
+  "graham": {
+   "x-rang": "Lots of people ring. That is what the line is for.",
+   "x-swaps": "I like Fridays. Nobody wants Fridays.",
+   "x-record": "The machine is old. I told you.",
+   "x-hand": "Many people write in capitals.",
+   "x-keyring": "I gave up the trade in 2016.",
+   "x-print": "I held the rail. I visit people. I help people.",
+   "x-link": "How sad. Four of them. How sad.",
+   "x-friday": "Friday is my night. I always ring back."
+  }
+ },
+ "reactGives": {},
+ "places": [
+  {
+   "id": "canal",
+   "name": "The canal towpath",
+   "when": "Old negatives, March 2019",
+   "day": 1,
+   "views": [
+    {
+     "id": "canal",
+     "name": "Whole scene",
+     "uv": true,
+     "spots": [
+      {
+       "id": "go1",
+       "x": 29,
+       "y": 53,
+       "w": 22,
+       "h": 28,
+       "text": "",
+       "go": "canal-shoes"
+      },
+      {
+       "id": "go2",
+       "x": 48,
+       "y": 1,
+       "w": 44,
+       "h": 27,
+       "text": "",
+       "go": "canal-bridge"
+      }
+     ]
+    },
+    {
+     "id": "canal-shoes",
+     "name": "Her shoes",
+     "spots": [
+      {
+       "id": "shoes",
+       "x": 18,
+       "y": 15,
+       "w": 58,
+       "h": 68,
+       "text": "Two shoes, side by side on the towpath, laces tied in a double bow. Dry."
+      }
+     ]
+    },
+    {
+     "id": "canal-bridge",
+     "name": "The bridge",
+     "spots": [
+      {
+       "id": "cam",
+       "x": 44,
+       "y": 8,
+       "w": 14,
+       "h": 27,
+       "text": "A lamp post with no camera. The nearest is a bus shelter on route 40."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "name": "Beth's flat",
+   "when": "Police negatives, 12 March 2021",
+   "day": 1,
+   "views": [
+    {
+     "id": "flat",
+     "name": "Whole room",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 20,
+       "y": 42,
+       "w": 28,
+       "h": 18,
+       "text": "",
+       "go": "flat-table"
+      },
+      {
+       "id": "go2",
+       "x": 64,
+       "y": 52,
+       "w": 17,
+       "h": 19,
+       "text": "",
+       "go": "flat-door"
+      }
+     ]
+    },
+    {
+     "id": "flat-table",
+     "name": "The table",
+     "spots": [
+      {
+       "id": "cups",
+       "x": 25,
+       "y": 31,
+       "w": 51,
+       "h": 31,
+       "text": "Two cups, one still half full of tea. Police logged one. Beth lived alone."
+      }
+     ]
+    },
+    {
+     "id": "flat-door",
+     "name": "By the door",
+     "spots": [
+      {
+       "id": "shoes",
+       "x": 36,
+       "y": 42,
+       "w": 24,
+       "h": 28,
+       "text": "Her shoes, together, laces tied in a double bow."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ropewalk",
+   "name": "Ropewalk Road",
+   "when": "Police negatives, March 2022",
+   "day": 2,
+   "views": [
+    {
+     "id": "ropewalk",
+     "name": "Whole road",
+     "uv": true,
+     "spots": [
+      {
+       "id": "go1",
+       "x": 20,
+       "y": 30,
+       "w": 14,
+       "h": 18,
+       "text": "",
+       "go": "ropewalk-kerb"
+      },
+      {
+       "id": "blood",
+       "x": 34,
+       "y": 46,
+       "w": 14,
+       "h": 18,
+       "text": "Nothing glows where her head lay. Somebody had already bled elsewhere.",
+       "uv": true
+      }
+     ]
+    },
+    {
+     "id": "ropewalk-kerb",
+     "name": "The kerb",
+     "spots": [
+      {
+       "id": "shoes",
+       "x": 37,
+       "y": 13,
+       "w": 43,
+       "h": 47,
+       "text": "Her shoes placed neatly on the kerb. Nobody hit by a car does that."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stairs",
+   "name": "Ivy's stairwell",
+   "when": "Police negatives, March 2024",
+   "day": 2,
+   "needs": [
+    "x-link"
+   ],
+   "views": [
+    {
+     "id": "stairs",
+     "name": "Stairwell",
+     "uv": true,
+     "spots": [
+      {
+       "id": "go1",
+       "x": 54,
+       "y": 15,
+       "w": 14,
+       "h": 41,
+       "text": "",
+       "go": "stairs-rail"
+      },
+      {
+       "id": "go2",
+       "x": 41,
+       "y": 76,
+       "w": 19,
+       "h": 23,
+       "text": "",
+       "go": "stairs-shoes"
+      }
+     ]
+    },
+    {
+     "id": "stairs-rail",
+     "name": "The rail",
+     "spots": [
+      {
+       "id": "rail",
+       "x": 45,
+       "y": 34,
+       "w": 18,
+       "h": 31,
+       "text": "A clear print on the underside of the rail, where a hand steadied itself.",
+       "lab": "lundkey"
+      }
+     ]
+    },
+    {
+     "id": "stairs-shoes",
+     "name": "Bottom step",
+     "spots": [
+      {
+       "id": "shoes",
+       "x": 22,
+       "y": 28,
+       "w": 52,
+       "h": 68,
+       "text": "Shoes on the bottom step, laces tied. A woman who fell down stairs did not put them there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "name": "The Lantern Line",
+   "when": "A church basement. You go yourself",
+   "day": 2,
+   "needs": [
+    "x-rang"
+   ],
+   "views": [
+    {
+     "id": "line",
+     "name": "The room",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 19,
+       "y": 48,
+       "w": 31,
+       "h": 19,
+       "text": "",
+       "go": "line-desk"
+      },
+      {
+       "id": "go2",
+       "x": 56,
+       "y": 21,
+       "w": 23,
+       "h": 24,
+       "text": "",
+       "go": "line-board"
+      }
+     ]
+    },
+    {
+     "id": "line-desk",
+     "name": "The desk",
+     "spots": [
+      {
+       "id": "chair",
+       "x": 7,
+       "y": 45,
+       "w": 43,
+       "h": 54,
+       "text": "One chair is worn smooth. A cardigan hangs over it."
+      },
+      {
+       "id": "rec",
+       "x": 58,
+       "y": 33,
+       "w": 24,
+       "h": 28,
+       "text": "The recorder. Its key slot is scratched bright from use.",
+       "doc": "recorder"
+      }
+     ]
+    },
+    {
+     "id": "line-board",
+     "name": "Noticeboard",
+     "spots": [
+      {
+       "id": "board",
+       "x": 23,
+       "y": 20,
+       "w": 38,
+       "h": 57,
+       "text": "The rota. Four Marches crossed out and rewritten in the same neat capitals.",
+       "doc": "swaps"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "depot",
+   "name": "Wexley bus depot",
+   "when": "Night shift",
+   "day": 3,
+   "needs": [
+    "x-dane-drive"
+   ],
+   "views": [
+    {
+     "id": "depot",
+     "name": "The yard",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 1,
+       "y": 23,
+       "w": 27,
+       "h": 50,
+       "text": "",
+       "go": "depot-office"
+      }
+     ]
+    },
+    {
+     "id": "depot-office",
+     "name": "Depot office",
+     "spots": [
+      {
+       "id": "slip",
+       "x": 22,
+       "y": 40,
+       "w": 34,
+       "h": 30,
+       "text": "A lost property slip in a folder marked 2019.",
+       "doc": "lostprop"
+      },
+      {
+       "id": "disc",
+       "x": 70,
+       "y": 42,
+       "w": 22,
+       "h": 25,
+       "text": "Tachograph discs in date order.",
+       "doc": "tacho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "store",
+   "name": "Police archive",
+   "when": "You go down yourself",
+   "day": 3,
+   "needs": [
+    "x-link"
+   ],
+   "guide": "lomax",
+   "views": [
+    {
+     "id": "store",
+     "name": "The shelves",
+     "spots": [
+      {
+       "id": "memo",
+       "x": 18,
+       "y": 41,
+       "w": 14,
+       "h": 19,
+       "text": "A memo folded behind a box of parking files.",
+       "doc": "linkmemo"
+      },
+      {
+       "id": "log",
+       "x": 61,
+       "y": 55,
+       "w": 22,
+       "h": 18,
+       "text": "The sign-in book. One name appears on every date.",
+       "doc": "carverlog"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "team": {
+  "rusk": {
+   "name": "Det. Mateo Rusk",
+   "role": "Your junior detective. Fast. Too fast.",
+   "calls": "boss",
+   "look": "team/rusk",
+   "voice": {
+    "f": 142,
+    "v": 1
+   }
+  },
+  "lomax": {
+   "name": "Officer Bea Lomax",
+   "role": "Patrol. Careful. Misses nothing.",
+   "calls": "chief",
+   "look": "team/lomax",
+   "voice": {
+    "f": 172,
+    "v": 2
+   }
+  },
+  "ines": {
+   "name": "Ines Quill",
+   "role": "Lab examiner, basement",
+   "calls": "boss",
+   "look": "team/ines",
+   "voice": {
+    "f": 232,
+    "v": 1
+   }
+  },
+  "drv": {
+   "name": "Dr. Ilse Vantongeren",
+   "role": "Coroner",
+   "calls": "detective",
+   "look": "team/drv",
+   "voice": {
+    "f": 178,
+    "v": 4
+   }
+  },
+  "sandoval": {
+   "name": "Claire Sandoval",
+   "role": "Prosecutor. She has to win it.",
+   "calls": "chief",
+   "look": "team/sandoval",
+   "voice": {
+    "f": 188,
+    "v": 3
+   }
+  },
+  "carver": {
+   "name": "DI Ronan Carver",
+   "role": "Closed the Moore case",
+   "look": "team/carver",
+   "voice": {
+    "f": 88,
+    "v": 5
+   }
+  },
+  "dawes": {
+   "name": "Sgt. Tilly Dawes",
+   "role": "Shelter liaison, Wexley police",
+   "look": "team/dawes",
+   "voice": {
+    "f": 160,
+    "v": 2
+   }
+  }
+ },
+ "theories": [
+  {
+   "id": "t-drv1",
+   "who": "drv",
+   "greet": [
+    "Detective. I put these four side by side last night."
+   ],
+   "say": [
+    "Four files, four doctors, four coroners. I was only one of them. Look at the laces.",
+    "Four double bows. Nobody ties a double bow on someone else by accident."
+   ],
+   "cites": [
+    "coroner.bow",
+    "moore.mooreshoes"
+   ],
+   "sound": true,
+   "x": "x-link",
+   "img": "stairs",
+   "yes": "Thank you. I have felt mad for a week.",
+   "no": "I will bring you a ruler next time."
+  },
+  {
+   "id": "t-rusk1",
+   "who": "rusk",
+   "greet": [
+    "Boss! Bus driver. Obvious."
+   ],
+   "say": [
+    "He drove three of them home. He kept an earring. It is him."
+   ],
+   "cites": [
+    "v-marek.alone",
+    "lostprop.earring"
+   ],
+   "sound": false,
+   "yes": "Booking him now!",
+   "no": "Okay. Driving someone home is not killing them. Noted.",
+   "fallout": [
+    "Chief, Dane's union man is downstairs. We arrested a bus driver for driving a bus."
+   ]
+  },
+  {
+   "id": "t-lomax1",
+   "who": "lomax",
+   "greet": [
+    "Chief. The night line."
+   ],
+   "say": [
+    "All four rang the same helpline. The same two initials beside every call.",
+    "I do not like coincidences that come in fours."
+   ],
+   "cites": [
+    "callindex.nadia",
+    "callindex.ivy"
+   ],
+   "gives": [
+    "callindex"
+   ],
+   "sound": true,
+   "x": "x-rang",
+   "yes": "I will quietly find out who G.S. is.",
+   "no": "As you like. It is on file."
+  },
+  {
+   "id": "t-sandoval1",
+   "who": "sandoval",
+   "greet": [
+    "Claire Sandoval. About Carys Moore."
+   ],
+   "say": [
+    "Pryor was convicted. There is blood in his car and a confession. Leave that file alone."
+   ],
+   "cites": [
+    "moore.moorerule"
+   ],
+   "sound": false,
+   "yes": "Good. One less appeal.",
+   "no": "You doubt a conviction? Then bring me a better fact.",
+   "fallout": [
+    "It is Claire. The coroner says Carys was dead before the car. I told a judge otherwise. So did you."
+   ]
+  },
+  {
+   "id": "t-ines1",
+   "who": "ines",
+   "greet": [
+    "Boss. Handwriting."
+   ],
+   "say": [
+    "The note in Ivy's diary. Now look at the card on your desk. Left lean. Three strokes on every E."
+   ],
+   "cites": [
+    "ringback.hand",
+    "note-graham.cardtext"
+   ],
+   "sound": true,
+   "x": "x-hand",
+   "img": "diary",
+   "yes": "I will not say who gave you the card. Yet.",
+   "no": "I will leave it on the screen."
+  },
+  {
+   "id": "t-rusk2",
+   "who": "rusk",
+   "greet": [
+    "Boss. Doctor did it."
+   ],
+   "say": [
+    "He changed a record. Liars are killers."
+   ],
+   "cites": [
+    "ashbynote.orig"
+   ],
+   "sound": false,
+   "yes": "Yes!",
+   "no": "Liars are just liars sometimes. Right.",
+   "fallout": [
+    "Chief, Dr. Ashby has an on-call log that puts him in County all night. Rusk is very quiet now."
+   ]
+  },
+  {
+   "id": "t-lomax2",
+   "who": "lomax",
+   "greet": [
+    "Chief. Something about the shelter."
+   ],
+   "say": [
+    "All four signed in at St Brendan's. The priest said he did not remember."
+   ],
+   "cites": [
+    "v-tomas.shelter",
+    "shelter.sc"
+   ],
+   "sound": true,
+   "x": "x-tomas-shelter",
+   "yes": "He is frightened of something. Not sure it is this.",
+   "no": "Fair enough."
+  },
+  {
+   "id": "t-sandoval2",
+   "who": "sandoval",
+   "greet": [
+    "I hear Carver has a name for me."
+   ],
+   "say": [
+    "He says it is the priest. He says the priest lied, and that is enough."
+   ],
+   "cites": [
+    "v-tomas.shelter"
+   ],
+   "sound": false,
+   "yes": "Then I will draft it.",
+   "no": "Right. A lie is not a murder.",
+   "fallout": [
+    "The night register has him on duty until seven. You signed a charge against a man who was making soup."
+   ]
+  },
+  {
+   "id": "t-rusk3",
+   "who": "rusk",
+   "greet": [
+    "Boss. Last one. I promise."
+   ],
+   "say": [
+    "Every one of them rang the line. Whoever answered the phone knew they were alone."
+   ],
+   "cites": [
+    "callindex.nadia",
+    "callindex.ivy"
+   ],
+   "sound": true,
+   "trust": true,
+   "yes": "Then let us go and get him.",
+   "no": "Okay. But I think I am right this time."
+  },
+  {
+   "id": "t-sandoval3",
+   "who": "sandoval",
+   "greet": [
+    "It is Friday. He rings back on Fridays."
+   ],
+   "say": [
+    "Two or three things a jury cannot explain away. One that puts him there, one that says why, or one he touched."
+   ],
+   "cites": [],
+   "speech": true,
+   "yes": "I will keep the light on.",
+   "no": "I will keep the light on."
+  }
+ ],
+ "decoys": [
+  {
+   "id": "d-car",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "pryor.blood"
+     ],
+     [
+      "moore.moorefound"
+     ]
+    ]
+   ],
+   "say": "Blood in his car. Done.",
+   "no": "Carys had been in his car that week. Right.",
+   "fallout": [
+    "The blood was a week old, chief."
+   ]
+  },
+  {
+   "id": "d-debt",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "debt.owed"
+     ],
+     [
+      "moore.moorefound"
+     ]
+    ]
+   ],
+   "say": "She owed money, she died. Easy.",
+   "no": "Owing is not dying. Okay.",
+   "fallout": [
+    "The dented wing was in a shop, chief."
+   ]
+  },
+  {
+   "id": "d-patient",
+   "who": "lomax",
+   "pairs": [
+    [
+     [
+      "ashbynote.oncall"
+     ],
+     [
+      "callindex.beth"
+     ]
+    ]
+   ],
+   "say": "The doctor was on call, and she rang at night.",
+   "no": "Different buildings, chief.",
+   "fallout": [
+    "The on-call log shows him on the ward, not on the line."
+   ]
+  },
+  {
+   "id": "d-sh",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "shelter.sn"
+     ],
+     [
+      "ferris.ferrisfound"
+     ]
+    ]
+   ],
+   "say": "He fed her then she died. The priest.",
+   "no": "Feeding someone is the opposite of that.",
+   "fallout": [
+    "The priest signed out at seven, chief."
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "j-coroner",
+   "who": "drv",
+   "label": "Ask the coroner to compare all four",
+   "docs": [
+    "coroner"
+   ],
+   "day": 1,
+   "done": [
+    "I have them on my table. I should have done this in 2022.",
+    "Read the laces."
+   ]
+  },
+  {
+   "id": "j-callindex",
+   "who": "lomax",
+   "label": "Get the Lantern Line call index",
+   "docs": [
+    "callindex"
+   ],
+   "needs": [
+    "x-link"
+   ],
+   "done": [
+    "A volunteer typed it out. Four names, chief. Four."
+   ]
+  },
+  {
+   "id": "j-swaps",
+   "day": 2,
+   "who": "rusk",
+   "label": "Photograph the volunteer rota",
+   "docs": [
+    "swaps"
+   ],
+   "needs": [
+    "x-rang"
+   ],
+   "done": [
+    "Boss! The board in the basement. Look who swaps."
+   ]
+  },
+  {
+   "id": "j-recorder",
+   "day": 2,
+   "who": "ines",
+   "label": "Ask the phone company about the recorder",
+   "docs": [
+    "recorder"
+   ],
+   "needs": [
+    "x-rang"
+   ],
+   "done": [
+    "Boss, they keep service logs for ten years. Something is very wrong."
+   ]
+  },
+  {
+   "id": "j-tacho",
+   "who": "lomax",
+   "label": "Pull the route 40 tachograph",
+   "docs": [
+    "tacho"
+   ],
+   "needs": [
+    "x-dane-drive"
+   ],
+   "done": [
+    "The depot sent the discs, chief."
+   ]
+  },
+  {
+   "id": "j-lostprop",
+   "who": "rusk",
+   "label": "Check lost property at the depot",
+   "docs": [
+    "lostprop"
+   ],
+   "needs": [
+    "x-dane-drive"
+   ],
+   "done": [
+    "Boss, there is a slip. He handed it in."
+   ]
+  },
+  {
+   "id": "j-payment",
+   "who": "sandoval",
+   "label": "Warrant: Crewe's bank statement",
+   "docs": [
+    "payment"
+   ],
+   "needs": [
+    "heard:v-julian.book"
+   ],
+   "done": [
+    "Signed. There is a payment you will not like."
+   ]
+  },
+  {
+   "id": "j-pryor",
+   "who": "sandoval",
+   "label": "Request the Pryor trial bundle",
+   "docs": [
+    "pryor"
+   ],
+   "needs": [
+    "doc:coroner"
+   ],
+   "done": [
+    "It came with a page missing. I have the page."
+   ]
+  },
+  {
+   "id": "j-ashby",
+   "who": "lomax",
+   "label": "Get the surgery and hospital logs",
+   "docs": [
+    "ashbynote"
+   ],
+   "needs": [
+    "heard:v-simon.note"
+   ],
+   "done": [
+    "The practice manager cried a little."
+   ]
+  },
+  {
+   "id": "j-debt",
+   "who": "rusk",
+   "label": "Search the Varga Cabs safe",
+   "docs": [
+    "debt"
+   ],
+   "needs": [
+    "heard:v-helen.owed"
+   ],
+   "done": [
+    "Boss. There is a ledger. And a very angry woman."
+   ]
+  },
+  {
+   "id": "j-bar",
+   "who": "lomax",
+   "label": "Ask the Anchor Arms for footage",
+   "docs": [
+    "barcam"
+   ],
+   "needs": [
+    "heard:v-leon.drink"
+   ],
+   "done": [
+    "They keep it forever, chief. Nobody knows why."
+   ]
+  },
+  {
+   "id": "j-shelter",
+   "who": "lomax",
+   "label": "Get the shelter register",
+   "docs": [
+    "shelter"
+   ],
+   "needs": [
+    "heard:v-tomas.shelter"
+   ],
+   "done": [
+    "Father Reyes gave it to me himself. His hands shook."
+   ]
+  },
+  {
+   "id": "j-lundkey",
+   "day": 2,
+   "who": "ines",
+   "label": "Open Ivy Lund's exhibit box",
+   "docs": [
+    "lundkey"
+   ],
+   "needs": [
+    "x-link"
+   ],
+   "done": [
+    "Boss. There is a print on the rail sheet nobody ran."
+   ]
+  },
+  {
+   "id": "j-locksmith",
+   "day": 3,
+   "who": "rusk",
+   "label": "Check the trade register",
+   "docs": [
+    "locksmith"
+   ],
+   "needs": [
+    "x-keyring",
+    "doc:lundkey"
+   ],
+   "done": [
+    "Boss. Guess who used to cut keys."
+   ]
+  },
+  {
+   "id": "j-ringback",
+   "day": 3,
+   "who": "lomax",
+   "label": "Ask Ivy's mother for her diary",
+   "docs": [
+    "ringback"
+   ],
+   "needs": [
+    "x-rang"
+   ],
+   "done": [
+    "She kept it by the bed. I did not want to take it."
+   ]
+  },
+  {
+   "id": "j-memo",
+   "who": "drv",
+   "label": "Ask the analyst about her memo",
+   "docs": [
+    "linkmemo"
+   ],
+   "day": 2,
+   "needs": [
+    "x-link"
+   ],
+   "done": [
+    "Obi kept a copy. Of course she did."
+   ]
+  },
+  {
+   "id": "j-carverlog",
+   "who": "lomax",
+   "label": "Read the archive access log",
+   "docs": [
+    "carverlog"
+   ],
+   "needs": [
+    "doc:linkmemo",
+    "x-julian-source"
+   ],
+   "done": [
+    "Chief... are you alone? Read this somewhere quiet."
+   ]
+  }
+ ],
+ "bring": {
+  "label": "Bring in",
+  "who": "lomax",
+  "done": "Chief, {name} is downstairs. I'll send them up next."
+ },
+ "inside": {
+  "need": 3,
+  "pieces": 2,
+  "right": [
+   "carver"
+  ],
+  "people": [
+   "carver",
+   "dawes",
+   "drv"
+  ],
+  "extra": {},
+  "yes": {
+   "carver": "Internal Affairs reads it all. \"Carver,\" she says. \"We'll take it from here.\""
+  },
+  "no": "\"This doesn't say what you think it says,\" says Internal Affairs.",
+  "weak": "\"I need two things, in writing, with a name on them.\"",
+  "name": "Ruth Amory",
+  "role": "Internal Affairs",
+  "look": "team/amory",
+  "voice": {
+   "f": 160,
+   "v": 4
+  },
+  "intro": "Somebody in the police let these cases go cold. Internal Affairs wants a name and two things in writing."
+ },
+ "texts": {
+  "1": [
+   [
+    1,
+    "rusk",
+    "boss this town has one bus and one ghost"
+   ],
+   [
+    3,
+    "lomax",
+    "Chief, four families want to know why you opened their files. Careful."
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "unknown",
+    "You have such a kind face. You look like somebody who does not sleep."
+   ],
+   [
+    4,
+    "rusk",
+    "the helpline guy is lovely. he made me tea"
+   ]
+  ],
+  "3": [
+   [
+    2,
+    "ines",
+    "Boss. Someone has been ringing the lab and hanging up. At three."
+   ],
+   [
+    4,
+    "unknown",
+    "I rang them all back. I ring everyone back."
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "carver",
+    "Close these files. You are upsetting a family that got justice."
+   ],
+   [
+    3,
+    "lomax",
+    "Chief, there is a light on in your office and you are not in it."
+   ]
+  ],
+  "5": [
+   [
+    0,
+    "lomax",
+    "It is Friday, chief."
+   ],
+   [
+    2,
+    "unknown",
+    "Nine o'clock. I will ring you back."
+   ]
+  ]
+ },
+ "handover": [
+  {
+   "who": "lomax",
+   "say": [
+    "Morning, chief. Wexley this time. Four files, four families, and a man in prison who says he did not do it.",
+    "DI Carver closed one of these. He has been on the phone twice already."
+   ]
+  },
+  {
+   "who": "carver",
+   "say": [
+    "Carver. So you are the one digging up my solved case.",
+    "Carys Moore. Struck on Ropewalk Road. Pryor, twenty-four, his car. Done. Nothing else is connected to it."
+   ],
+   "img": "ropewalk",
+   "alt": "A dark road with a covered shape and numbered markers.",
+   "docs": [
+    "moore"
+   ]
+  },
+  {
+   "who": "carver",
+   "title": "File 1",
+   "say": [
+    "Nadia Ferris, 2019. Drowned in the canal. Drinking. Filed as a fall."
+   ],
+   "docs": [
+    "ferris"
+   ]
+  },
+  {
+   "who": "carver",
+   "title": "File 2",
+   "say": [
+    "Beth Orlin, 2021. Her own tablets. Nothing to see."
+   ],
+   "docs": [
+    "orlin"
+   ]
+  },
+  {
+   "who": "carver",
+   "title": "File 4",
+   "say": [
+    "Ivy Lund, 2024. Broken stair light. An accident. You will find nothing there."
+   ],
+   "docs": [
+    "lund"
+   ]
+  },
+  {
+   "who": "lomax",
+   "say": [
+    "Four women, chief, all in March. Nobody has put these in one room before.",
+    "Computer on your desk knows Wexley: names, places, companies. Question the sergeant now if you like, or wait."
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "nora",
+   "day": 1,
+   "name": "Nora Webb",
+   "role": "Cleans the canal steps",
+   "look": "case02/cast/nora",
+   "kind": "real",
+   "voice": {
+    "f": 196,
+    "v": 2
+   },
+   "greet": [
+    "Nora Webb. I sweep the canal steps at dawn.",
+    "I told a young officer in 2019 and he said I had a vivid imagination."
+   ],
+   "lines": [
+    {
+     "id": "shoes",
+     "text": "Her shoes were there when I came. Neat as a pin. Laces tied in a bow.",
+     "ask": "Double bow. I tie my grandson's like that. Nobody drunk ties like that."
+    },
+    {
+     "id": "car",
+     "text": "A small car left the bridge with its lights off. Dark green.",
+     "ask": "Green like an old bus shelter. One back light was taped."
+    },
+    {
+     "id": "early",
+     "text": "It was half past five. The bells had rung.",
+     "ask": "St Brendan's. They ring at half past five. I live under them."
+    }
+   ],
+   "gives": [],
+   "yes": "You believed me. That is something.",
+   "no": "Vivid imagination. Same as before.",
+   "right": "She remembered the knot before anybody printed it.",
+   "missed": [
+    "Chief, the canal sweeper. She remembered the knot. We let her walk out."
+   ]
+  },
+  {
+   "id": "vic",
+   "day": 1,
+   "name": "Vic Lamont",
+   "role": "Psychic",
+   "look": "case02/cast/vic",
+   "kind": "fake",
+   "voice": {
+    "f": 150,
+    "v": 5
+   },
+   "greet": [
+    "I see water. I see shoes. I see a man whose name begins with... a letter."
+   ],
+   "lines": [
+    {
+     "id": "river",
+     "text": "She was drowned while alive. I felt the water in my lungs.",
+     "ask": "Lungs full. Cold. It is how the spirit describes it."
+    },
+    {
+     "id": "one",
+     "text": "There is only one man for all of it, and he is tall.",
+     "ask": "Tall. Or average. The spirit is not a tape measure."
+    }
+   ],
+   "breaks": [
+    "coroner.hands",
+    "web-vic.show"
+   ],
+   "crack": [
+    "No water in the lungs? The spirit may have been mistaken.",
+    "...It is a very good show. Tickets are eight pounds."
+   ],
+   "yes": "I knew you were a believer.",
+   "no": "Your aura is very negative.",
+   "fallout": [
+    "Chief, Rusk spent the day dragging the canal because of a man with a crystal."
+   ]
+  },
+  {
+   "id": "dee",
+   "day": 2,
+   "name": "Dee Harker",
+   "role": "Works at the chemist",
+   "look": "case02/cast/dee",
+   "kind": "real",
+   "voice": {
+    "f": 225,
+    "v": 1
+   },
+   "greet": [
+    "Dee Harker. I work at the chemist on Quay Row.",
+    "Beth collected her tablets on the eleventh. Only half the box."
+   ],
+   "lines": [
+    {
+     "id": "half",
+     "text": "She asked me to put half back. She said she did not want them in the house.",
+     "ask": "She said she rang a helpline and felt better. She bought a plant."
+    },
+    {
+     "id": "plant",
+     "text": "A woman who buys a plant is not planning to die that night.",
+     "ask": "A fern. It is still in the window."
+    }
+   ],
+   "yes": "Thank you. I have thought about that fern for years.",
+   "no": "Suit yourself.",
+   "right": "Half the tablets were never taken home. So who gave her the rest?",
+   "missed": [
+    "Chief, the chemist. Beth left half her tablets there. We should have listened."
+   ]
+  },
+  {
+   "id": "mack",
+   "day": 2,
+   "name": "Mack Dyson",
+   "role": "Says he saw it all",
+   "look": "case02/cast/mack",
+   "kind": "paid",
+   "voice": {
+    "f": 104,
+    "v": 3
+   },
+   "greet": [
+    "Mack Dyson. I was on Ropewalk that night. I saw Pryor do it."
+   ],
+   "lines": [
+    {
+     "id": "car",
+     "text": "Pryor hit her at speed. I saw her thrown up.",
+     "ask": "Thrown right up. Clear as day. There was a moon."
+    },
+    {
+     "id": "time",
+     "text": "It was ten past midnight exactly.",
+     "ask": "I checked my watch. He told me the time... I mean, I know the time."
+    }
+   ],
+   "breaks": [
+    "coroner.carysdeath",
+    "pryor.timing",
+    "web-mack.paid"
+   ],
+   "crack": [
+    "...A man in a nice coat gave me sixty quid to say it.",
+    "He did not give a name. He had a badge wallet."
+   ],
+   "cracked": {
+    "id": "badge",
+    "text": "A man with a police badge wallet paid Mack 60 to say he saw Pryor."
+   },
+   "yes": "Good. Is the money per case?",
+   "no": "Fine.",
+   "fallout": [
+    "Chief, Sandoval is furious. That witness has been a paid liar twice before."
+   ]
+  },
+  {
+   "id": "olu",
+   "day": 3,
+   "name": "Olu Adeyemi",
+   "role": "Crossing keeper",
+   "look": "case02/cast/olu",
+   "kind": "real",
+   "voice": {
+    "f": 130,
+    "v": 2
+   },
+   "greet": [
+    "Olu. I keep the level crossing on Mill Lane.",
+    "A green car waits there on Fridays, near midnight. For years."
+   ],
+   "lines": [
+    {
+     "id": "green",
+     "text": "Dark green hatchback. One back light taped up with red tape.",
+     "ask": "Same tape for years. He never fixes it."
+    },
+    {
+     "id": "polite",
+     "text": "He waves. A thin man in a cardigan.",
+     "ask": "Polite. He once asked how my night was going. He asked it like he meant it."
+    }
+   ],
+   "yes": "Glad somebody asked at last.",
+   "no": "Nobody ever asks the crossing.",
+   "right": "A green car and a taped light, on Fridays. Check who owns it.",
+   "missed": [
+    "Chief, the crossing man saw a green car every Friday. We sent him home."
+   ]
+  },
+  {
+   "id": "sid",
+   "day": 3,
+   "name": "Sid Crowe",
+   "role": "Podcaster",
+   "look": "case02/cast/sid",
+   "kind": "fake",
+   "voice": {
+    "f": 170,
+    "v": 1
+   },
+   "greet": [
+    "Big fan of your work! I am Sid. The Wexley Ripper podcast. Eleven episodes."
+   ],
+   "lines": [
+    {
+     "id": "blade",
+     "text": "He uses a blade. The police hide the blade.",
+     "ask": "I have a source. My source is a man at a bar."
+    },
+    {
+     "id": "moon",
+     "text": "He only strikes on a full moon.",
+     "ask": "Or nearly full. Moon adjacent."
+    }
+   ],
+   "breaks": [
+    "ferris.ferrisrule",
+    "lund.lundrule",
+    "web-sid.thread"
+   ],
+   "crack": [
+    "No blade? There has to be a blade. It is the title.",
+    "Please do not tell my listeners."
+   ],
+   "yes": "Brilliant! Episode twelve!",
+   "no": "Typical cover up.",
+   "fallout": [
+    "It is Bodnar. Why is there a radio van outside asking about the Wexley Ripper?"
+   ]
+  },
+  {
+   "id": "rev",
+   "day": 4,
+   "name": "Ava Lister",
+   "role": "Says she did it",
+   "look": "case02/cast/ava",
+   "kind": "fake",
+   "voice": {
+    "f": 210,
+    "v": 4
+   },
+   "greet": [
+    "I want to confess. I killed all four of them."
+   ],
+   "lines": [
+    {
+     "id": "how",
+     "text": "I pushed them all from the bridge.",
+     "ask": "The bridge. It is a very good bridge for pushing."
+    },
+    {
+     "id": "why",
+     "text": "Because of the voices on the radio.",
+     "ask": "Mostly the weather forecast."
+    }
+   ],
+   "breaks": [
+    "lund.lundfound",
+    "moore.moorefound",
+    "web-ava.clinic"
+   ],
+   "crack": [
+    "Ivy was in a stairwell? Oh. Then it was a different bridge."
+   ],
+   "yes": "May I have a biscuit?",
+   "no": "Perhaps next week.",
+   "fallout": [
+    "Chief, we have another confession for the file. She has confessed to the Great Fire of London."
+   ]
+  },
+  {
+   "id": "grey",
+   "day": 4,
+   "name": "Grey Ms. Poole",
+   "role": "A helpline regular",
+   "look": "case02/cast/poole",
+   "kind": "real",
+   "voice": {
+    "f": 185,
+    "v": 4
+   },
+   "greet": [
+    "Mrs Poole. I ring the Lantern Line. Most nights.",
+    "Do not tell them I came."
+   ],
+   "lines": [
+    {
+     "id": "ask",
+     "text": "He asks where you live, very gently, and whether anyone is with you.",
+     "ask": "Just to be sure you are safe, he says. Every time."
+    },
+    {
+     "id": "key",
+     "text": "He told me to leave a key under the mat, in case of emergencies.",
+     "ask": "I did. I have not slept since I read your name in the paper."
+    }
+   ],
+   "yes": "Oh, thank God. I moved the key.",
+   "no": "Then I will put it back.",
+   "right": "He asks about keys. Get her locks changed tonight.",
+   "missed": [
+    "Chief, Mrs Poole. She says someone was in her porch. She will not talk to us now."
+   ]
+  },
+  {
+   "id": "ross",
+   "day": 5,
+   "name": "Ross Finch",
+   "role": "Delivers a letter",
+   "look": "case02/cast/ross",
+   "kind": "paid",
+   "voice": {
+    "f": 138,
+    "v": 3
+   },
+   "greet": [
+    "I was told to bring you this and say very little. A confession, from Marek Dane."
+   ],
+   "lines": [
+    {
+     "id": "letter",
+     "text": "It says: I, Marek Dane, did all four. I am sorry.",
+     "ask": "Signed. Typed, as it happens."
+    },
+    {
+     "id": "when",
+     "text": "He wrote it last night at the depot.",
+     "ask": "Ten o'clock, my client said. My client was very precise."
+    }
+   ],
+   "breaks": [
+    "tacho.t4",
+    "v-marek.alone",
+    "web-ross.server"
+   ],
+   "crack": [
+    "He was on a bus at ten? I see the difficulty.",
+    "A polite man in a cardigan gave me an envelope and said he would ring me Friday."
+   ],
+   "cracked": {
+    "id": "cardigan",
+    "text": "A polite man in a cardigan paid him to deliver a fake confession and said he would ring on Friday."
+   },
+   "yes": "Most sensible. That closes it.",
+   "no": "As you like.",
+   "fallout": [
+    "It is Claire. This confession is typed, and Dane was on shift. Who gave you this?"
+   ]
+  }
+ ],
+ "tipReplies": {
+  "intro": "Tap anything they say to ask about it. Look them up. Then take the tip, or throw it out.",
+  "accept": "Take it",
+  "refuse": "Throw it out",
+  "hold": "Come back tomorrow",
+  "look": "Look it up",
+  "prove": "Show them proof",
+  "good": "Good call, chief. That one was made up.",
+  "goodpaid": "They were paid to say it, chief. Somebody out there is worried about you.",
+  "real": "That one's real, chief.",
+  "held": "We told them to come back tomorrow, chief.",
+  "miss": [
+   "That doesn't say I'm lying.",
+   "So what has that got to do with me?",
+   "You are mixing me up with somebody else."
+  ],
+  "out": "I don't have to sit here for this.",
+  "fee": "The Bureau pays ${n} for a day well spent."
+ },
+ "web": [
+  {
+   "id": "line",
+   "term": "Lantern Line",
+   "title": "Lantern Line",
+   "src": "Charity register",
+   "lines": [
+    {
+     "id": "reg",
+     "text": "A night helpline run from St Brendan's basement. Volunteers listed: coordinator, and G. Sorrell."
+    }
+   ],
+   "also": [
+    "lantern",
+    "helpline"
+   ]
+  },
+  {
+   "id": "graham",
+   "term": "Graham Sorrell",
+   "title": "Graham Sorrell",
+   "src": "Electoral roll",
+   "lines": [
+    {
+     "id": "g",
+     "text": "Lives alone, Mill Lane. Drives a dark green hatchback."
+    }
+   ],
+   "needs": [
+    "met:graham"
+   ]
+  },
+  {
+   "id": "shoes",
+   "term": "double bow",
+   "title": "Double bow",
+   "src": "Search",
+   "lines": [
+    {
+     "id": "s",
+     "text": "No news item in Wexley has ever mentioned laces or a double bow."
+    }
+   ],
+   "needs": [
+    "doc:coroner"
+   ],
+   "also": [
+    "laces"
+   ]
+  },
+  {
+   "id": "marek",
+   "term": "Marek Dane",
+   "title": "Marek Dane",
+   "src": "Bus company",
+   "lines": [
+    {
+     "id": "m",
+     "text": "Driver since 2011. No complaints on record."
+    }
+   ]
+  },
+  {
+   "id": "crewe",
+   "term": "Julian Crewe",
+   "title": "Julian Crewe",
+   "src": "Publisher page",
+   "lines": [
+    {
+     "id": "j",
+     "text": "Author of \"The Quiet Ones\", due this spring."
+    }
+   ]
+  },
+  {
+   "id": "ashby",
+   "term": "Dr. Ashby",
+   "title": "Dr. Simon Ashby",
+   "src": "Medical register",
+   "lines": [
+    {
+     "id": "d",
+     "text": "One complaint, 2021, about a dose. Closed without action."
+    }
+   ]
+  },
+  {
+   "id": "varga",
+   "term": "Varga Cabs",
+   "title": "Varga Cabs",
+   "src": "Companies house",
+   "lines": [
+    {
+     "id": "h",
+     "text": "Twenty cars. Two county court claims for unpaid loans, both by the company."
+    }
+   ]
+  },
+  {
+   "id": "tomas",
+   "term": "Father Reyes",
+   "title": "Father Tomas Reyes",
+   "src": "Parish page",
+   "lines": [
+    {
+     "id": "t",
+     "text": "Runs the St Brendan's shelter since 2008."
+    }
+   ]
+  },
+  {
+   "id": "leon",
+   "term": "Leon Park",
+   "title": "Leon Park",
+   "src": "Court records",
+   "lines": [
+    {
+     "id": "l",
+     "text": "Restraining order 2020, to stay 100 metres from B. Orlin."
+    }
+   ]
+  },
+  {
+   "id": "nora",
+   "term": "Nora Webb",
+   "title": "Nora Webb",
+   "src": "Council payroll",
+   "lines": [
+    {
+     "id": "n",
+     "text": "Canal step sweeper since 2009."
+    }
+   ],
+   "tip": "nora"
+  },
+  {
+   "id": "vic",
+   "term": "Vic Lamont",
+   "title": "Vic Lamont",
+   "src": "Theatre listing",
+   "lines": [
+    {
+     "id": "show",
+     "text": "\"Spirits Tonight\" with Vic Lamont. Tickets £8."
+    }
+   ],
+   "tip": "vic"
+  },
+  {
+   "id": "dee",
+   "term": "Dee Harker",
+   "title": "Dee Harker",
+   "src": "Chemist staff page",
+   "lines": [
+    {
+     "id": "d",
+     "text": "Dispensing assistant, Quay Row, since 2015."
+    }
+   ],
+   "tip": "dee"
+  },
+  {
+   "id": "mack",
+   "term": "Mack Dyson",
+   "title": "Mack Dyson",
+   "src": "Court list",
+   "lines": [
+    {
+     "id": "paid",
+     "text": "Twice fined for giving a false statement for money."
+    }
+   ],
+   "tip": "mack"
+  },
+  {
+   "id": "olu",
+   "term": "Mill Lane crossing",
+   "title": "Mill Lane crossing",
+   "src": "Rail staff list",
+   "lines": [
+    {
+     "id": "o",
+     "text": "Keeper O. Adeyemi, night duty since 2014."
+    }
+   ],
+   "tip": "olu",
+   "also": [
+    "olu"
+   ]
+  },
+  {
+   "id": "sid",
+   "term": "Sid Crowe",
+   "title": "Sid Crowe",
+   "src": "Podcast site",
+   "lines": [
+    {
+     "id": "thread",
+     "text": "Last season he proved the mayor was a hologram."
+    }
+   ],
+   "tip": "sid"
+  },
+  {
+   "id": "ava",
+   "term": "Ava Lister",
+   "title": "Ava Lister",
+   "src": "Community clinic noticeboard",
+   "lines": [
+    {
+     "id": "clinic",
+     "text": "Patient of the clinic. Has confessed to eleven crimes, none of them real."
+    }
+   ],
+   "tip": "rev"
+  },
+  {
+   "id": "poole",
+   "term": "Mrs Poole",
+   "title": "Mrs Poole",
+   "src": "Phone book",
+   "lines": [
+    {
+     "id": "p",
+     "text": "Lives on Mill Lane, three doors from G. Sorrell."
+    }
+   ],
+   "tip": "grey"
+  },
+  {
+   "id": "ross",
+   "term": "Ross Finch",
+   "title": "Ross Finch",
+   "src": "Company register",
+   "lines": [
+    {
+     "id": "server",
+     "text": "Delivers documents for a fee, no questions asked."
+    }
+   ],
+   "tip": "ross"
+  }
+ ],
+ "computer": {
+  "title": "WEXLEY PUBLIC RECORDS",
+  "hint": "Type a name, a place, a company. Anything you have read.",
+  "none": [
+   "Nothing under that name.",
+   "No record. Check the spelling.",
+   "The computer thinks about it, and says no."
+  ],
+  "file": "In your own file",
+  "again": "You have this one."
+ },
+ "voice": {
+  "marek": {
+   "f": 104,
+   "v": 3
+  },
+  "julian": {
+   "f": 150,
+   "v": 1
+  },
+  "simon": {
+   "f": 98,
+   "v": 4
+  },
+  "helen": {
+   "f": 190,
+   "v": 3
+  },
+  "leon": {
+   "f": 120,
+   "v": 1
+  },
+  "tomas": {
+   "f": 112,
+   "v": 5
+  },
+  "graham": {
+   "f": 134,
+   "v": 4
+  },
+  "rusk": {
+   "f": 142,
+   "v": 1
+  },
+  "lomax": {
+   "f": 172,
+   "v": 2
+  },
+  "ines": {
+   "f": 232,
+   "v": 1
+  },
+  "drv": {
+   "f": 178,
+   "v": 4
+  },
+  "sandoval": {
+   "f": 188,
+   "v": 3
+  },
+  "carver": {
+   "f": 88,
+   "v": 5
+  },
+  "dawes": {
+   "f": 160,
+   "v": 2
+  },
+  "amory": {
+   "f": 160,
+   "v": 4
+  },
+  "unknown": {
+   "f": 70,
+   "v": 5
+  }
+ },
+ "days": [
+  {
+   "n": 1,
+   "date": "Mon 10 Mar 2025",
+   "short": "10 Mar 2025",
+   "brief": {
+    "title": "Monday",
+    "lines": [
+     "Wexley. Four women dead in four Marches. Three filed as accidents or suicide, one as solved.",
+     "Dan Pryor is serving life for the third. His appeal closes Friday.",
+     "And Friday is the fifteenth. The day they die."
+    ]
+   },
+   "queue": [
+    "handover",
+    "v-marek",
+    "t-drv1",
+    "v-julian",
+    "tip-nora",
+    "t-rusk1",
+    "tip-vic"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "sandoval",
+    "lines": [
+     "Claire Sandoval. Carver says there is no series.",
+     "If you can show me one by Friday, I will reopen. Not before."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "flat",
+    "title": "23:10. Your flat.",
+    "lines": [
+     "The telephone rings. A soft voice says your first name.",
+     "\"Are you on your own tonight?\"",
+     "Then it says it will ring you Friday."
+    ]
+   },
+   "next": "Tomorrow: the night line."
+  },
+  {
+   "n": 2,
+   "date": "Tue 11 Mar 2025",
+   "short": "11 Mar 2025",
+   "brief": {
+    "title": "Tuesday",
+    "lines": [
+     "Someone from the Lantern Line is waiting downstairs with a folder.",
+     "The rest of the town has heard you opened the files."
+    ]
+   },
+   "queue": [
+    "v-graham",
+    "v-simon",
+    "tip-dee",
+    "t-lomax1",
+    "v-helen",
+    "tip-mack",
+    "t-sandoval1"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "unknown",
+    "lines": [
+     "A soft voice. \"You look so tired.\"",
+     "Behind it, a kettle."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "card",
+    "title": "22:40. Your office.",
+    "lines": [
+     "There is a card on your desk. Your name is on it in neat capitals.",
+     "SO GLAD SOMEONE IS LISTENING AT LAST.",
+     "You locked the door."
+    ],
+    "gives": [
+     "note-graham"
+    ]
+   },
+   "next": "Tomorrow: whose hand is that?"
+  },
+  {
+   "n": 3,
+   "date": "Wed 12 Mar 2025",
+   "short": "12 Mar 2025",
+   "brief": {
+    "title": "Wednesday",
+    "lines": [
+     "The card is in your cabinet. Someone walked into your office.",
+     "From today, everyone you question leaves a thumbprint."
+    ]
+   },
+   "queue": [
+    "v-leon",
+    "tip-olu",
+    "t-ines1",
+    "v-tomas",
+    "tip-sid",
+    "t-rusk2",
+    "t-lomax2"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "ines",
+    "lines": [
+     "It's Ines. Somebody rang the lab asking if the stair rail was printed.",
+     "He said he was you."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "stairs",
+    "title": "03:00. Mill Lane.",
+    "lines": [
+     "Rusk calls. A porch light is on at Mrs Poole's.",
+     "Nobody there. The mat is folded back.",
+     "The key is where she left it."
+    ]
+   },
+   "next": "Tomorrow: two days left."
+  },
+  {
+   "n": 4,
+   "date": "Thu 13 Mar 2025",
+   "short": "13 Mar 2025",
+   "brief": {
+    "title": "Thursday",
+    "lines": [
+     "Carver has called your boss twice.",
+     "Tomorrow is Friday."
+    ]
+   },
+   "queue": [
+    "tip-rev",
+    "v-graham2",
+    "tip-grey",
+    "t-sandoval2",
+    "t-rusk3"
+   ],
+   "ring": {
+    "after": 2,
+    "who": "carver",
+    "lines": [
+     "Carver. The priest did it. He lied to you. I have a car waiting.",
+     "Take the easy one, and go home."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "depot",
+    "title": "21:15. Your corridor.",
+    "lines": [
+     "Two officers walk Father Reyes past your door.",
+     "He looks at you and shakes his head.",
+     "Tomorrow is the fifteenth."
+    ]
+   },
+   "next": "Tomorrow: the last day. He rings back at nine."
+  },
+  {
+   "n": 5,
+   "date": "Fri 14 Mar 2025",
+   "short": "14 Mar 2025",
+   "brief": {
+    "title": "Friday",
+    "lines": [
+     "Someone in Wexley has been promised a call tonight.",
+     "Whatever you have, it has to be enough."
+    ]
+   },
+   "queue": [
+    "tip-ross",
+    "t-sandoval3"
+   ],
+   "ring": {
+    "after": 0,
+    "who": "unknown",
+    "lines": [
+     "\"I always ring back,\" says the soft voice.",
+     "\"Nine o'clock. Who is on your line tonight?\""
+    ]
+   },
+   "hours": 3,
+   "last": true
+  }
+ ],
+ "court": {
+  "intro": "Claire Sandoval takes one name. Give her up to five things from your record. Two or three hard ones beat five soft ones. If she says no, it costs you.",
+  "open": "You put the folder on the prosecutor's desk. She reads standing up.",
+  "none": "\"There is nothing in here,\" she says.",
+  "need": {
+   "motive": "\"Why would they? You have not told me why.\"",
+   "opportunity": "\"Where were they when she died?\"",
+   "physical": "\"Give me something a jury can hold. Something they touched.\"",
+   "more": "\"Each of these has an innocent answer. I need something harder.\""
+  },
+  "reject": "\"Not yet.\"",
+  "cleared": "\"Your own file says they were somewhere else. Did you read it?\"",
+  "accept": "She reads it twice. Then she reaches for the telephone.",
+  "yes": "\"Two things I can hold and one name,\" she says. \"I can win with that.\""
+ },
+ "endings": {
+  "win": {
+   "title": "GUILTY",
+   "lines": [
+    "They arrest Graham Sorrell at eight thirty, in the church basement, with his hand on the telephone.",
+    "He had a key to every door he was ever asked to mind. He listened until they trusted him, and said he would ring back on Friday.",
+    "Four women said yes. He tied their shoes, as if they were going somewhere.",
+    "Nobody rings Mrs Poole tonight. Dan Pryor is released in April.",
+    "You put the four files in one box and write one name on it."
+   ]
+  },
+  "wrong": {
+   "title": "THE TRIAL COLLAPSES",
+   "lines": {
+    "marek": "The depot sends a tachograph. He was on the road. The jury goes home, and on Friday the phone rings.",
+    "julian": "He was signing books on the night in question. On Friday the phone rings.",
+    "simon": "The hospital sends a log. He was on the ward. On Friday the phone rings.",
+    "helen": "A bodyshop sends a ticket. The dent was old. On Friday the phone rings.",
+    "leon": "A bar sends a still. He was asleep on the counter. On Friday the phone rings.",
+    "tomas": "The shelter register puts him on duty. On Friday the phone rings."
+   },
+   "tail": "Nine o'clock. Somebody in Wexley answers."
+  },
+  "fired": {
+   "title": "DISMISSED",
+   "lines": [
+    "Three folders, three refusals. Bodnar takes your keys.",
+    "Friday evening, the Lantern Line is open."
+   ]
+  },
+  "late": {
+   "title": "NINE O'CLOCK",
+   "lines": [
+    "The clock strikes nine. A telephone rings in a house on Mill Lane.",
+    "You are not there."
+   ]
+  },
+  "retry": "Go back to this morning. Everything you found stays found.",
+  "inside": {
+   "both": "Carver hands in his badge without looking at you.",
+   "one": "Carver hands in his badge without looking at you.",
+   "none": "Nobody asks why it took five years. Carver is promoted in the spring."
+  }
+ },
+ "partner": {
+  "who": "lomax",
+  "ask": "I'm stuck. What would you do?",
+  "broke": "I'd help, boss, but the canteen wants paying first.",
+  "job": "We haven't done this yet, chief: {job}. Send somebody.",
+  "place": "Nobody's properly looked at {place}, chief.",
+  "none": "Who was alone with them, chief? Then look at what they touched.",
+  "search": "Have you typed this into the computer, chief? {term}."
+ },
+ "replies": {
+  "lomax": "On my way, chief.",
+  "rusk": "Already in the car, boss.",
+  "ines": "Give me a minute, boss.",
+  "sandoval": "I will find a judge who owes me one.",
+  "drv": "I have it in a drawer.",
+  "hold": "I'll leave it with you. It's in your phone when you want it.",
+  "no": "Your call. I'll leave it out of the file.",
+  "caught": "Good catch. That one would have sunk you in court.",
+  "none": [
+   "I don't see it, chief. Those two can both be true.",
+   "Maybe I'm tired, boss.",
+   "They don't touch each other. Not yet."
+  ],
+  "known": "We've got that one on record already, chief.",
+  "pushback": "Say what you mean.",
+  "miss": [
+   "What's that got to do with it?",
+   "Is that it? That's your proof?",
+   "You're guessing."
+  ],
+  "out": "I'm done. Talk to somebody else.",
+  "shrug": [
+   "Never seen that before.",
+   "You'd have to ask somebody else."
+  ],
+  "cornered": [
+   "...I want to think about what I say next.",
+   "Where did you get that?"
+  ]
+ },
+ "voices": {
+  "x-link": "drv",
+  "x-carys": "drv",
+  "x-pryor": "sandoval",
+  "x-rang": "lomax",
+  "x-swaps": "rusk",
+  "x-record": "ines",
+  "x-hand": "ines",
+  "x-keyring": "lomax",
+  "x-print": "ines",
+  "x-friday": "lomax"
+ },
+ "prints": {
+  "say": "You think that's the same thumb? Put your name on it and I'll log it, boss.",
+  "no": "Good. Keep looking.",
+  "yes": "Logged. Your signature.",
+  "fallout": [
+   "Boss, that print you signed for. It isn't the same thumb."
+  ]
+ },
+ "guides": {
+  "canal": "lomax",
+  "flat": "rusk",
+  "ropewalk": "ines",
+  "stairs": "rusk",
+  "line": "lomax",
+  "depot": "rusk",
+  "store": "lomax"
+ },
+ "evening": {
+  "title": "After hours",
+  "text": "The evening is yours. Each place takes an hour.",
+  "done": "You are out of hours. Read the file, give orders, or go home.",
+  "last": "The last evening",
+  "surelast": "Let the clock run out?",
+  "surelasttext": "At nine somebody answers a phone. You can still open CHARGE and name someone.",
+  "lies": "Lies you have stamped BELIEVED so far: {n}.",
+  "nolies": "Nothing you have believed so far is a lie."
+ },
+ "cover": "ropewalk",
+ "convict": {
+  "total": 6,
+  "kinds": 2
+ }
+}

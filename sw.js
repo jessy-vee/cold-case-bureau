@@ -2,11 +2,11 @@
 // Google Drive shows up on the next refresh. The cache is only the fallback.
 // Voices are fetched after the rest, and a missing one never blocks installing.
 // Bump VERSION when a file is added to or removed from PRECACHE.
-const VERSION = 'ccb-v6';
+const VERSION = 'ccb-v7';
 const TAILWIND = 'https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.js';
 const PRECACHE = [
   './', 'index.html', 'manifest.json', 'css/app.css', 'vendor/gsap.min.js',
-  'cases/case01.json', 'js/config.js', 'js/ui.js', 'js/prefs.js', 'js/audio.js',
+  'cases/case01.json', 'cases/case02.json', 'js/config.js', 'js/ui.js', 'js/prefs.js', 'js/audio.js',
   'js/faces.js', 'js/player.js', 'js/assets.js', 'js/art.js', 'js/state.js',
   'js/rules.js', 'js/stage.js', 'js/papers.js', 'js/scenes.js', 'js/phone.js',
   'js/rooms.js', 'js/office.js', 'js/computer.js', 'js/records.js', 'js/court.js',
@@ -28,6 +28,15 @@ const PRECACHE = [
   'assets/office/r-eve.webp', 'assets/office/rp-day.webp', 'assets/office/rp-eve.webp', 'assets/team/amory.webp', 'assets/team/bodnar.webp',
   'assets/team/drv.webp', 'assets/team/harlan.webp', 'assets/team/ines.webp', 'assets/team/lomax.webp', 'assets/team/rusk.webp',
   'assets/team/sandoval.webp', 'assets/team/shadow.webp', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
+  'assets/case02/barcam.webp', 'assets/case02/canal-bridge.webp', 'assets/case02/canal-shoes.webp', 'assets/case02/canal-uv.webp', 'assets/case02/canal.webp',
+  'assets/case02/card.webp', 'assets/case02/depot-office.webp', 'assets/case02/depot.webp', 'assets/case02/diary.webp', 'assets/case02/flat-door.webp',
+  'assets/case02/flat-table.webp', 'assets/case02/flat.webp', 'assets/case02/line-board.webp', 'assets/case02/line-desk.webp', 'assets/case02/line.webp',
+  'assets/case02/ropewalk-kerb.webp', 'assets/case02/ropewalk-uv.webp', 'assets/case02/ropewalk.webp', 'assets/case02/stairs-rail.webp', 'assets/case02/stairs-shoes.webp',
+  'assets/case02/stairs-uv.webp', 'assets/case02/stairs.webp', 'assets/case02/store.webp', 'assets/case02/cast/ava.webp', 'assets/case02/cast/carys.webp',
+  'assets/case02/cast/dee.webp', 'assets/case02/cast/graham.webp', 'assets/case02/cast/helen.webp', 'assets/case02/cast/julian.webp', 'assets/case02/cast/leon.webp',
+  'assets/case02/cast/mack.webp', 'assets/case02/cast/marek.webp', 'assets/case02/cast/nora.webp', 'assets/case02/cast/olu.webp', 'assets/case02/cast/poole.webp',
+  'assets/case02/cast/ross.webp', 'assets/case02/cast/sid.webp', 'assets/case02/cast/simon.webp', 'assets/case02/cast/tomas.webp', 'assets/case02/cast/vic.webp',
+  'assets/team/carver.webp', 'assets/team/dawes.webp',
   'icons/apple-touch-icon.png',
 ];
 
