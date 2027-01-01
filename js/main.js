@@ -77,7 +77,8 @@
   const settings = document.getElementById('settings');
   const CHOICES = [
     ['motion', 'Movement', 'Typing text, shakes and camera moves.'],
-    ['sound', 'Sound effects', 'Stamps, ringing and voices.'],
+    ['sound', 'Sound effects', 'Stamps, doors and ringing.'],
+    ['babble', 'Talking sound', 'The babble people make while they speak.'],
     ['ambience', 'Rain sound', 'Quiet rain while you work.'],
     ['voice', 'Voice in the intro', 'Plays the briefing recordings.'],
     ['buzz', 'Vibration', 'The phone buzzes in your hand.'],

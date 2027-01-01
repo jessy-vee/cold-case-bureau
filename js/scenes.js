@@ -13,7 +13,7 @@
       const frame = el('div.scene-frame'); const strip = el('div.strip'); const speech = el('p'); const left = el('span.remain');
       const lamp = el('button.btn.lamp', { type: 'button', onclick: () => { uv = !uv; playSound('switch'); draw(); } }, 'UV lamp');
       const node = el('div.scene', { role: 'dialog', 'aria-label': place.name }, el('header', {}, el('div', {}, el('b', {}, place.name), el('small', {}, place.when)), lamp, el('button.btn', { type: 'button', onclick: done }, 'Leave')), frame, strip,
-        el('footer', {}, face(guide.key, guide.look, { alt: guide.name }), el('div', {}, el('b', {}, guide.name), speech, left)));
+        el('footer', {}, face(guide.look, { alt: guide.name }), el('div', {}, el('b', {}, guide.name), speech, left)));
       const views = new Map(place.views.map((v) => [v.id, v]));
       const all = place.views.flatMap((v) => v.spots.filter((t) => t.text).map((t) => `${v.id}.${t.id}`));
       function done() { node.remove(); resolve(); }

@@ -16,7 +16,7 @@
     : {});
   const count = (v) => (Number.isFinite(v) && v > 0 ? Math.floor(v) : 0);
 
-  const LISTS = ['docs', 'spots', 'exhibits', 'flags', 'heard', 'hold', 'decided', 'reacts', 'visited', 'cards', 'nudged', 'read', 'seen', 'queue', 'uv'];
+  const LISTS = ['docs', 'spots', 'exhibits', 'flags', 'heard', 'hold', 'decided', 'reacts', 'visited', 'cards', 'nudged', 'read', 'seen', 'queue', 'uv', 'later', 'web'];
   const NUMBERS = { day: 1, qi: 0, ti: 0, beat: 0, trust: 5, money: 20, hours: 0, seed: 1, unread: 0, refused: 0, retries: 0, believed: 0 };
 
   function blankCase() {

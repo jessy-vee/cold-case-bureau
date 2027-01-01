@@ -1,9 +1,9 @@
-// A case from the first morning to the last: who comes to the window, what the
+// A case from the first morning to the last: who comes to your office, what the
 // phone does, where you go at night, and how it can end.
 (() => {
   const CCB = (window.CCB ??= {});
   const {
-    el, fill, toast, ask, getCase, updateCase, createStage, createDesk, createPhone, openCourt, visitPlace, makeVisitor, readPair, nudgeFor, jobState, placeOpen, isOpen, allLines, face, picture, thumb, seal, playSound, startHum, shake, nap, prefs, stopPlayback, TRUST, PATIENCE, JOB_BEATS, PAY, hash,
+    el, fill, toast, ask, getCase, updateCase, createStage, createDesk, createPhone, createOffice, createComputer, createRecords, createPlayer, openCourt, visitPlace, readPair, grounded, nudgeFor, jobState, placeOpen, isOpen, allLines, face, picture, thumb, playSound, startHum, shake, nap, prefs, stopPlayback, TRUST, PATIENCE, JOB_BEATS, PAY, hash,
   } = CCB;
   let live = 0;
   function closeGame() { live += 1; stopPlayback(); }
@@ -15,8 +15,8 @@
     const byId = (list, id) => list.find((x) => x.id === id);
     const day = () => file.days[s().day - 1];
     const who = (id) => {
-      if (id === 'unknown' || (!file.people[id] && !file.team[id])) return { name: id === 'unknown' || !id ? 'Unknown number' : id, role: '', look: null, key: id };
-      return { key: `${file.id}/person-${id}`, ...(file.people[id] ?? file.team[id]) };
+      if (id === 'unknown' || (!file.people[id] && !file.team[id])) return { name: id === 'unknown' || !id ? 'Unknown number' : id, role: '', look: null, key: id, voice: file.voice.unknown };
+      return { key: id, ...(file.people[id] ?? file.team[id]) };
     };
 
     /* ---------- Building the screen ---------- */
@@ -24,19 +24,40 @@
     const bar = el('div.hud'); const stage = createStage(); const field = el('div.field', { hidden: true }); const over = el('div.over', { hidden: true });
     const dock = el('nav.dock', { 'aria-label': 'Your things' });
     const desk = createDesk({ file, state: s, update, combine });
-    const phone = createPhone({ file, state: s, update, who, order, bring, nudge, nudgeCost, reopen, jobOf, held, closed: hud });
-    const node = el('div.game', {}, el('div.left', {}, bar, stage.node, field, dock), desk.node, phone.node, over);
+    const phone = createPhone({ file, state: s, update, who, order, bring, nudge, nudgeCost, jobOf, closed: hud });
+    const hub = createOffice({ computer: () => computer.open(hud), phone: () => phone.open(s().unread ? 'feed' : undefined), notes: () => records.notes(hud), cabinet: () => desk.open(), shelf: () => records.shelf(hud), board: () => records.board(hud), door: () => knock?.() });
+    const main = el('div.main', {}, el('div.left', {}, stage.node, field), desk.node, hub.node);
+    const node = el('div.game', {}, bar, main, dock, phone.node, over);
+    const computer = createComputer(node, { file, state: s, update: (fn) => update(fn), addDocs: (ids) => addDocs(ids), openPaper: (id) => desk.open(id), onFound: () => { desk.refresh(); hud(); } });
+    const records = createRecords(node, { file, state: s, who, held, reopen, bring, canBring: (p) => phone.canBring(p), openSource: (ref) => desk.openSource(ref), court: (p) => court(p) });
     fill(root, node);
+
+    /* ---------- The office between visits ---------- */
+
+    let knock = null; let door = null; let line = '';
+    function drawHub() {
+      const c = s(); const eve = c.phase === 'evening';
+      hub.show({ time: eve ? 'eve' : 'day', door, line, clock: eve ? 17 + (day().hours - c.hours) * 1.5 : 9 + (c.queue.length ? (c.qi / c.queue.length) * 8 : 0),
+        counts: { phone: c.unread, notes: records.holding(), cabinet: desk.unread(), computer: CCB.offeredSearches(file, c).filter((w) => w.docs || w.tip).length }, hot: [...(door ? ['door'] : []), ...(c.unread ? ['phone'] : [])] });
+    }
+    // You sit at your desk until you open the door. Everything in the room can be used first.
+    function sit(at, text) {
+      door = at; line = text; stage.node.hidden = true; field.hidden = true; main.classList.add('is-hub'); drawHub(); hud();
+      return new Promise((go) => { knock = () => { knock = null; playSound('door'); go(); }; });
+    }
+    function stand() { door = null; main.classList.remove('is-hub'); hub.hide(); desk.close(); phone.close(); computer.close(); records.closeAll(); stage.node.hidden = false; }
 
     function hud() {
       if (!alive()) return;
       const c = s();
       const waiting = Math.max(0, c.queue.length - c.qi);
-      const state = c.phase === 'day' ? `${waiting} waiting` : c.phase === 'evening' ? `${c.hours} ${c.hours === 1 ? 'hour' : 'hours'} left` : '';
+      const state = c.phase === 'day' ? `${waiting} to see` : c.phase === 'evening' ? `${c.hours} ${c.hours === 1 ? 'hour' : 'hours'} left` : '';
       fill(bar, el('div', {}, el('b', {}, day().date.split(' ')[0]), el('small', {}, `Day ${c.day} of ${file.days.length}`)), el('span', {}, state), el('span.cash', {}, `$${c.money}`), el('span.trust', { role: 'img', 'aria-label': `Trust: ${c.trust} of ${TRUST}`, title: 'Trust. Lose it all and you lose the day.' }, Array.from({ length: TRUST }, (_, i) => el('i', { class: i < c.trust ? 'on' : '' }))));
       const papers = desk.unread();
       const b = (label, icon, count, run, cls = '') => el(`button${cls}`, { type: 'button', onclick: run }, el('i', { 'aria-hidden': 'true' }, icon), el('span', {}, label), count ? el('em', {}, count) : null);
-      fill(dock, b('Phone', '☎', c.unread, () => phone.open(c.unread ? 'feed' : undefined)), b('Case file', '▤', papers, () => desk.open()), b('Charge', '⚖', 0, court, '.is-charge'));
+      fill(dock, b('Phone', '☎', c.unread, () => phone.open(c.unread ? 'feed' : undefined)), b('Case file', '▤', papers, () => desk.open()), b('Notes', '✎', records.holding(), () => records.notes(hud)), b('Charge', '⚖', 0, () => court(), '.is-charge'));
+      node.classList.toggle('is-evening', c.phase !== 'day');
+      if (!hub.node.hidden) drawHub();
     }
 
     /* ---------- The phone ---------- */
@@ -70,8 +91,9 @@
     async function call(from, lines) {
       while (talking) { await nap(200); if (!alive()) return; }
       talking = true;
+      if (node.querySelector('.gain')) { await nap(1900); if (!alive()) return; } // Let the last find be read first.
       const w = who(from); let timer; let beep;
-      const ringing = el('div.ringing', {}, w.look ? face(w.key, w.look, { bg: '#1f2f33' }) : el('div.face.blank', {}, '?'), el('b', {}, w.name), el('small', {}, 'is calling'));
+      const ringing = el('div.ringing', {}, w.look ? face(w.look, { bg: '#1f2f33' }) : el('div.face.blank', {}, '?'), el('b', {}, w.name), el('small', {}, 'is calling'));
       const answer = await new Promise((go) => {
         fill(over, ringing); over.hidden = false; over.className = 'over is-ringing';
         ringing.append(el('div.acts', {}, el('button.btn.is-no', { type: 'button', onclick: () => go(false) }, 'Let it ring'), el('button.btn.is-go', { type: 'button', autofocus: true, onclick: () => go(true) }, 'Answer')));
@@ -82,7 +104,7 @@
       if (!alive()) return;
       if (answer) {
         const line = createStage(); fill(over, line.node); over.className = 'over is-call';
-        line.scene('phone'); line.enter(w.look ? w : { ...w, look: { build: 1, hair: 'bald', skin: 5, coat: '#0b0d10', shirt: '#0b0d10', hat: 'cap', hatColour: '#0b0d10' } });
+        line.scene('phone'); line.enter(w.look ? w : { ...w, look: 'team/shadow' });
         if (!w.look) line.node.classList.add('is-shadow');
         for (const l of lines) { if (/foghorn/i.test(l)) playSound('horn'); await line.say(l); if (!alive()) return; }
         await line.choose([{ label: 'Hang up', value: 1 }]);
@@ -106,7 +128,7 @@
       update((c) => { c.exhibits.push(x.id); c.hold = c.hold.filter((id) => id !== x.id); });
       playSound('slam'); setTimeout(() => playSound('good'), 260); shake([60, 40, 120]);
       const card = el(`div.gain${x.big ? '.is-big' : ''}`, {}, el('small', {}, 'On the record'), el('b', {}, x.title));
-      node.append(card); setTimeout(() => card.remove(), 2300);
+      node.querySelectorAll('.gain').forEach((n) => n.remove()); node.append(card); setTimeout(() => card.remove(), 2300);
       announce(before); desk.refresh();
     }
     function openings() { const c = s(); return new Set([...file.jobs.filter((j) => jobState(file, c, j) === 'open').map((j) => `Order: ${j.label}`), ...file.places.filter((p) => placeOpen(file, c, p)).map((p) => `Place: ${p.name}`)]); }
@@ -148,7 +170,7 @@
     async function combine(a, b) {
       if (talking || !over.hidden) { toast('One thing at a time. Somebody is talking to you.'); return; } talking = true; desk.close();
       const hit = readPair(file, s(), a, b); const on = createStage();
-      over.className = 'over is-call'; over.hidden = false; fill(over, on.node); on.scene('office', s().day);
+      over.className = 'over is-call'; over.hidden = false; fill(over, on.node); on.scene('office');
       const end = async (from, line) => { on.enter(who(from)); if (line) await on.say(line); await on.choose([{ label: 'Back to work', value: 1 }]); };
       if (hit.kind === 'none') await end(['rusk', 'lomax'][hash(a + b) % 2], file.replies.none[hash(b + a) % file.replies.none.length]);
       else if (hit.kind === 'known') await end('lomax', file.replies.known);
@@ -170,7 +192,7 @@
     /* ---------- At the window ---------- */
 
     async function interview(v, back) {
-      const w = who(v.person); stage.scene(v.office ? 'office' : 'window', s().day); stage.enter(w);
+      const w = who(v.person); stage.scene('office'); stage.enter(w);
       let patience = PATIENCE; const hearts = () => fill(stage.extra, el('span.hearts', { role: 'img', 'aria-label': `Patience ${patience} of ${PATIENCE}` }, Array.from({ length: PATIENCE }, (_, i) => el('i', { class: i < patience ? 'on' : '' })))); hearts();
       update((c) => { if (!c.visited.includes(`met:${v.person}`)) c.visited.push(`met:${v.person}`); }, true);
       if (v.hands) { addDocs(v.hands); }
@@ -242,28 +264,57 @@
       node.append(box);
     });
 
-    // An ordinary visitor: three small papers and two stamps.
-    async function check(n) {
-      const v = makeVisitor(file, s(), n); stage.scene('window', s().day); stage.node.classList.add('is-check'); stage.enter({ key: `${s().seed}/${s().day}/${n}`, look: v.look, name: '', role: '' });
-      await stage.say(v.say); if (!alive()) return;
-      const row = (k, val) => el('div', {}, el('small', {}, k), el('b', {}, val));
-      const papers = [
-        el('div.card-id', {}, face(`${s().seed}/${s().day}/${n}/id${v.flaw === 'face' ? 'x' : ''}`, v.id.look, { bg: '#9fb0a0' }), el('div', {}, row('Name', v.id.name), row('Born', v.id.born), row('Valid until', v.id.until)), v.shows.print ? thumb(v.id.print, { size: 40 }) : null),
-        el('div.card-slip', {}, el('strong', {}, 'VISITOR SLIP'), row('Name', v.slip.name), row('Reason', v.slip.why), row('Case', v.slip.caseNo), row('Dated', v.slip.date), v.shows.seal ? seal(v.slip.seal) : null)];
-      if (v.shows.print) papers.push(el('div.card-print', {}, thumb(v.print, { size: 40 }), el('small', {}, 'Thumb, today')));
-      const rules = el('ul.rules', {}, el('li.today', {}, `Today is ${day().short}`), file.rules.filter((r) => r.day <= s().day).sort((a, b) => b.day - a.day).map((r) => el('li', { class: r.day === s().day && s().day > 1 ? 'fresh' : '' }, r.text)), v.shows.list ? el('li', {}, `Excluded: ${file.exclusion.join(', ')}`) : null);
-      const sheets = el('div.papers', {}, papers); stage.show(sheets); stage.show(rules); stage.toTop(sheets);
-      const t0 = performance.now(); const fuse = el('i.fuse'); stage.extra.append(fuse);
-      const a = await stage.choose([{ label: 'Refuse', value: 'no', kind: 'no' }, { label: 'Let in', value: 'yes', kind: 'yes' }]);
-      if (!alive()) return;
-      fuse.remove();
-      const right = (a === 'yes') === !v.flaw; const quick = performance.now() - t0 < 20000;
-      if (right) { const pay = PAY.visitor + (quick ? 4 : 0); update((c) => { c.money += pay; }); playSound('good'); if (v.flaw) await stage.say(file.flaws[v.flaw].caught); await stage.say(`+$${pay}${quick ? '. Quick work.' : ''}`, { as: 'note' }); } else {
-        playSound('bad'); shake([80, 40, 80]); update((c) => { c.money = Math.max(0, c.money - 5); c.refused += 1; });
-        stage.show(el('div.citation', {}, el('b', {}, 'CITATION'), el('span', {}, v.flaw ? file.flaws[v.flaw].cite : file.replies.honest), el('small', {}, 'Fine: $5')));
-        await stage.choose([{ label: 'Tear it off', value: 1 }]);
+    /* ---------- The handover, and people with tips ---------- */
+
+    // The officer who had the case first goes through it with you, one witness at a time.
+    async function handover() {
+      stage.scene('office'); let last = '';
+      for (const [i, b] of file.handover.entries()) {
+        const w = who(b.who); if (last !== b.who) { if (last) await stage.leave(); stage.enter(w); last = b.who; } else stage.clear();
+        if (b.person) { const p = file.people[b.person]; stage.show(el('div.witness', {}, face(p.look, { alt: p.name, bg: '#56685f' }), el('div', {}, el('small', {}, b.title), el('b', {}, p.name), el('span', {}, p.role), (p.stats ?? []).map((t) => el('small', {}, t))))); playSound('paper'); update((c) => { if (!c.visited.includes(`met:${b.person}`)) c.visited.push(`met:${b.person}`); }, true); }
+        if (b.img) stage.show(picture(file.id, b.img, b.alt ?? ''));
+        for (const l of b.say) { await stage.say(l); if (!alive()) return; }
+        for (const id of b.docs ?? []) {
+          const d = byId(file.docs, id); addDocs([id]); const audio = d.blocks.find((x) => x.t === 'audio');
+          if (audio) { const own = d.blocks.filter((x) => audio.ids.includes(x.id)); stage.show(el('div.tape', {}, el('b', {}, d.title), createPlayer({ audio: audio.audio, label: audio.label, length: audio.length, cues: audio.cues, lines: own.map((x) => x.text) }, () => {}))); update((c) => { if (!c.read.includes(id)) c.read.push(id); }, true); } else stage.show(el('div.clip', {}, el('b', {}, `In your cabinet: ${d.title}`)));
+        }
+        await stage.choose([{ label: i === file.handover.length - 1 ? 'Ask the sergeant' : b.person ? 'Next witness' : 'Go on', value: 1 }]); stopPlayback(); if (!alive()) return;
       }
       await stage.leave();
+    }
+
+    // Somebody off the street with a story. Real, made up, or paid for.
+    async function tip(t) {
+      const R = file.tipReplies; const w = { name: t.name, role: t.role, look: t.look, voice: t.voice }; const key = `tip:${t.id}`;
+      stage.scene('office'); stage.enter(w); update((c) => { if (!c.seen.includes(key)) c.seen.push(key); }, true);
+      let patience = PATIENCE; const hearts = () => fill(stage.extra, el('span.hearts', { role: 'img', 'aria-label': `Patience ${patience} of ${PATIENCE}` }, Array.from({ length: PATIENCE }, (_, i) => el('i', { class: i < patience ? 'on' : '' })))); hearts();
+      for (const l of t.greet) { await stage.say(l); if (!alive()) return; }
+      const asked = new Set(); let open = false;
+      for (const l of t.lines) { const bubble = await stage.say(l.text); if (!alive()) return; bubble.classList.add('can-ask'); bubble.setAttribute('role', 'button'); bubble.tabIndex = 0; const go = () => { if (open && !asked.has(l.id)) { bubble.classList.add('is-asked'); stage.pick({ ask: l }); } }; bubble.addEventListener('click', go); bubble.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); }); }
+      await stage.say(R.intro, { as: 'note' });
+      const lastDay = Boolean(day().last); let cracked = false; let verdict = '';
+      while (!verdict && alive()) {
+        open = true;
+        const a = await stage.choose([{ label: R.look, value: 'look' }, { label: R.prove, value: 'prove' }, { label: R.refuse, value: 'no', kind: 'no' }, ...(lastDay ? [] : [{ label: R.hold, value: 'hold', kind: 'hold' }]), { label: R.accept, value: 'yes', kind: 'yes' }]);
+        open = false; if (!alive()) return;
+        if (a?.ask) { asked.add(a.ask.id); await stage.say(a.ask.ask); } else if (a === 'look') await new Promise((go) => { computer.open(go); }); else if (a === 'prove') {
+          const ref = await desk.prove(t.name, t.lines.map((l) => l.text).join(' ')); if (!alive()) return; if (!ref) continue;
+          stage.show(el('div.clip.is-slam', {}, el('b', {}, allLines(file, s())[ref]))); playSound('slam'); shake(90);
+          if (t.breaks?.includes(ref)) { cracked = true; stage.react('hit'); await nap(500); for (const l of t.crack) { await stage.say(l); if (!alive()) return; } update((c) => c.seen.push(`cracked:${t.id}`)); verdict = 'no'; } else { patience -= 1; hearts(); playSound('bad'); if (patience) await stage.say(R.miss[hash(ref) % R.miss.length]); else { await stage.say(R.out); verdict = 'no'; } }
+        } else verdict = a;
+      }
+      if (!alive()) return;
+      const bubbles = stage.node.querySelectorAll('.can-ask'); stage.mark(bubbles[bubbles.length - 1], { yes: 'TAKEN', no: 'THROWN OUT', hold: 'TOMORROW' }[verdict], verdict); await nap(400);
+      update((c) => { c.stamps[key] = verdict; });
+      const pay = (n) => { update((c) => { c.money += n; }); return stage.say(R.fee.replace('{n}', n), { as: 'note' }); };
+      if (verdict === 'hold') { update((c) => c.later.push(`tip-${t.id}`)); await stage.say(R.held, { as: 'note' }); } else if (verdict === 'yes') {
+        await stage.say(t.yes);
+        if (t.kind === 'real') { playSound('good'); if (t.gives) { addDocs(t.gives); stage.show(...t.gives.map((d) => el('div.clip', {}, el('b', {}, `Handed over: ${byId(file.docs, d).title}`)))); } await stage.say(t.right ?? R.real, { as: 'note' }); await pay(PAY.visitor); } else update((c) => c.calls.push({ from: 'lomax', lines: t.fallout, for: t.id }));
+      } else {
+        if (!cracked && patience) await stage.say(t.no);
+        if (t.kind === 'real') update((c) => c.later.push(`missed:${t.id}`)); else { playSound('good'); await stage.say(t.kind === 'paid' && cracked ? R.goodpaid : R.good, { as: 'note' }); await pay(PAY.visitor + (cracked ? 8 : 0)); if (cracked && s().trust < TRUST) trust(1); }
+      }
+      desk.refresh(); await nap(500); await stage.leave();
     }
 
     /* ---------- The day ---------- */
@@ -286,6 +337,8 @@
       let rang = false;
       for (const id of done) { if (await finish(id, !rang)) rang = true; if (!alive()) return; }
       const c = s();
+      for (const id of [...c.later]) { const t = id.startsWith('t-') ? byId(file.theories, id) : null; if (t && c.phase === 'day' && grounded(file, c, t)) update((x) => { x.later = x.later.filter((i) => i !== id); x.queue.splice(x.qi, 0, id); }); }
+      for (const id of c.later.filter((i) => i.startsWith('missed:'))) { const t = byId(file.tips, id.slice(7)); update((x) => { x.later = x.later.filter((i) => i !== id); }); for (const l of t.missed) { text('lomax', l); await nap(250); } }
       if (c.phase === 'day') {
         const at = c.qi; for (const [n, from, body, img] of file.texts[c.day] ?? []) if (n === at) { text(from, body, img); await nap(300); }
         const ring = day().ring; if (ring.after === at && !c.seen.includes(`ring${c.day}`)) { update((x) => x.seen.push(`ring${x.day}`), true); await call(ring.who ?? ring.from, ring.lines); }
@@ -301,18 +354,23 @@
     }
 
     async function runDay() {
-      field.hidden = true; stage.node.hidden = false;
-      if (!s().qi) await beat(); // Messages and calls before the first visitor.
+      field.hidden = true;
+      if (!s().qi && !s().beat) await beat(); // Messages and calls before the first visitor.
+      else if (!s().seen.includes(`start${s().day}`)) await beat();
+      update((c) => { if (!c.seen.includes(`start${c.day}`)) c.seen.push(`start${c.day}`); }, true);
       while (alive() && s().qi < s().queue.length) {
         const id = s().queue[s().qi]; hud();
-        stage.node.classList.remove('is-check');
-        if (id === 'r') await check(s().qi);
+        const t = id.startsWith('t-') ? byId(file.theories, id) : null;
+        // Nobody brings up a paper you have not seen. They come back when you have.
+        const early = t && !grounded(file, s(), t); const proven = t?.x && s().exhibits.includes(t.x);
+        if (id === 'r' || early || proven || (t && s().decided.includes(id))) { if (early) update((c) => { if (!c.later.includes(id)) c.later.push(id); }); if (proven && t.gives) addDocs(t.gives); update((c) => { c.qi += 1; }); continue; }
+        const guest = id.startsWith('tip-') ? byId(file.tips, id.slice(4)) : t ? who(t.who) : id === 'handover' ? who(file.handover[0].who) : who(id.startsWith('again:') ? id.slice(6) : byId(file.visits, id).person);
+        const known = t || id === 'handover' || s().visited.includes(`met:${guest.key}`);
+        if (!(id === 'v-pruett' && s().day === 1)) { playSound('knock'); await sit({ label: 'Open the door', look: guest.look }, known ? `${guest.name} is at the door.` : 'Somebody is knocking.'); if (!alive()) return; stand(); }
+        if (id === 'handover') await handover();
+        else if (id.startsWith('tip-')) await tip(guest);
         else if (id.startsWith('again:')) await interview(file.visits.find((v) => v.person === id.slice(6)), true);
-        else if (id.startsWith('t-')) {
-          const t = byId(file.theories, id);
-          // Somebody is early for a theory the player has already proven: say so and move on.
-          if (t.x && s().exhibits.includes(t.x)) { if (t.gives) addDocs(t.gives); } else if (!s().decided.includes(id)) { stage.scene('office', s().day); stage.enter(who(t.who)); await theory(stage, t, who(t.who)); if (!alive()) return; await nap(700); await stage.leave(); }
-        } else await interview(byId(file.visits, id));
+        else if (t) { stage.scene('office'); stage.enter(who(t.who)); await theory(stage, t, who(t.who)); if (!alive()) return; await nap(700); await stage.leave(); } else await interview(byId(file.visits, id));
         if (!alive()) return;
         update((c) => { c.qi += 1; c.ti = 0; });
         if (checkFall()) return;
@@ -323,14 +381,19 @@
     }
 
     let busy = false;
-    function runEvening() {
-      stage.node.hidden = true; field.hidden = false; hud();
+    async function runEvening() {
+      const text = s().hours ? file.evening.text : file.evening.done;
+      await sit({ label: s().hours || day().last ? 'Go out' : 'Go home', look: null }, text); if (!alive() || s().phase !== 'evening') return;
+      outside();
+    }
+    function outside() {
+      stand(); stage.node.hidden = true; field.hidden = false; hud();
       const c = s(); const last = day().last;
       const spots = file.places.filter((p) => placeOpen(file, c, p));
       const count = (p) => { const all = p.views.flatMap((v) => v.spots.filter((t) => t.text).map((t) => `${v.id}.${t.id}`)); return [all.filter((i) => c.spots.includes(i)).length, all.length]; };
-      fill(field, el('header', {}, el('h2', {}, last ? file.evening.last : file.evening.title), el('p', {}, c.hours ? file.evening.text : file.evening.done)),
+      fill(field, el('header', {}, el('button.btn.back', { type: 'button', onclick: () => { if (!busy) runEvening(); } }, 'Back to your desk'), el('h2', {}, last ? file.evening.last : file.evening.title), el('p', {}, c.hours ? file.evening.text : file.evening.done)),
         el('div.places', {}, spots.map((p) => { const [n, all] = count(p); const again = c.visited.includes(p.id); return el('button.place', { type: 'button', disabled: !again && !c.hours, onclick: () => go(p) }, picture(file.id, p.views[0].img ?? p.views[0].id, ''), el('b', {}, p.name), el('small', {}, again ? `${n} of ${all} seen. Go back any time.` : 'Takes an hour')); })),
-        el('div.evening-acts', {}, !last && !c.seen.includes(`late${c.day}`) ? el('button.btn', { type: 'button', disabled: c.money < PAY.hour, onclick: () => { if (busy || talking) return; update((x) => { x.money -= PAY.hour; x.hours += 1; x.seen.push(`late${x.day}`); }); runEvening(); } }, `Stay an hour later ($${PAY.hour})`) : null,
+        el('div.evening-acts', {}, !last && !c.seen.includes(`late${c.day}`) ? el('button.btn', { type: 'button', disabled: c.money < PAY.hour, onclick: () => { if (busy || talking) return; update((x) => { x.money -= PAY.hour; x.hours += 1; x.seen.push(`late${x.day}`); }); outside(); } }, `Stay an hour later ($${PAY.hour})`) : null,
           el('button.btn.is-hot', { type: 'button', onclick: async () => {
             if (busy || talking) return;
             if (last && await ask({ title: file.evening.surelast, body: [el('p', {}, file.evening.surelasttext)], buttons: [{ label: 'Keep working', value: false, primary: true }, { label: 'Let it go', value: true }] }) !== true) return;
@@ -352,7 +415,7 @@
     }
 
     async function runNight() {
-      field.hidden = true; const n = day().night; const c = s();
+      stand(); stage.node.hidden = true; field.hidden = true; const n = day().night; const c = s();
       const stop = startHum(); const lines = el('div.night-lines'); const acts = el('div.night-acts');
       const box = el('div.night', {}, n.img ? picture(file.id, n.img, '') : null, el('h2', {}, n.title), lines, acts); fill(over, box); over.hidden = false; over.className = 'over is-night';
       const lies = file.lies.filter((r) => c.stamps[r] === 'yes' && c.heard.includes(r)).length;
@@ -370,27 +433,25 @@
       if (!s().queue.length) {
         const late = Object.entries(s().jobs).filter(([, j]) => j.left > 0).map(([id]) => id);
         update((c) => {
-          c.queue = [...day().queue]; c.qi = 0; if (c.day === 1 && !c.docs.length) { c.seed = 1 + Math.floor(Math.random() * 1e5); c.docs.push(...file.docs.filter((d) => d.start).map((d) => d.id)); }
+          const back = c.later.filter((i) => i.startsWith('tip-')); c.later = c.later.filter((i) => !i.startsWith('tip-')); c.queue = [...day().queue]; c.queue.splice(1, 0, ...back); c.qi = 0; if (c.day === 1 && !c.docs.length) { c.seed = 1 + Math.floor(Math.random() * 1e5); }
           for (const d of file.docs) if (d.day && d.day <= c.day && !c.docs.includes(d.id)) c.docs.push(d.id);
           for (const id of late) { c.jobs[id].left = 0; if (id.startsWith('bring:')) c.queue.splice(1, 0, `again:${id.slice(6)}`); else { const j = jobOf(id); c.docs.push(...j.docs.filter((d) => !c.docs.includes(d))); for (const l of j.done) c.feed.push({ from: j.who, text: l, img: '', me: false }); c.unread += j.done.length; } }
         });
         update((c) => { c.morning = ''; c.morning = JSON.stringify(c); }, true); desk.refresh();
       }
-      stage.node.hidden = true; field.hidden = true; const b = day().brief; const left = file.days.length - s().day;
-      const fresh = file.rules.filter((r) => r.day === s().day);
+      stand(); stage.node.hidden = true; field.hidden = true; const b = day().brief; const left = file.days.length - s().day;
       fill(over, el('div.brief', {}, el('div.calendar', {}, el('small', {}, day().date.split(' ').slice(1).join(' ')), el('b', {}, b.title), el('em', {}, left ? `${left} ${left === 1 ? 'day' : 'days'} until the shredder` : 'The shredder comes today')), b.lines.map((l) => el('p', {}, l)),
-        fresh.length ? el('div.rulebox', {}, el('b', {}, s().day === 1 ? 'Who gets in' : 'New at the window'), el('ul', {}, fresh.map((r) => el('li', {}, r.text)))) : null,
-        el('button.btn.is-hot', { type: 'button', onclick: () => { over.hidden = true; fill(over); update((c) => { c.phase = 'day'; }); playSound('carriage'); next(); } }, 'Lift the blind'))); over.hidden = false; over.className = 'over is-brief';
+        el('button.btn.is-hot', { type: 'button', onclick: () => { over.hidden = true; fill(over); update((c) => { c.phase = 'day'; }); playSound('carriage'); next(); } }, 'Sit down'))); over.hidden = false; over.className = 'over is-brief';
     }
 
     /* ---------- Charging and endings ---------- */
 
-    function court() {
+    function court(first) {
       if (talking || (!over.hidden && !over.classList.contains('is-ringing') && s().phase === 'brief')) return;
       openCourt(node, { file, state: s, update, who, onFlag(person, out) { if (out === 'yes') { update((c) => c.flags.push(person)); playSound('slam'); playSound('good'); toast(`${who(person).name} is flagged.`, { tone: 'good' }); if (s().trust < TRUST) trust(1); } else if (trust(-1)) checkFall(); },
         onCharge(out) {
           if (out.result === 'won') { update((c) => { c.status = 'solved'; c.phase = 'over'; c.result = { kind: 'win', person: out.person, pieces: out.pieces, airtight: out.airtight }; }); next(); } else if (out.result === 'wrong') { update((c) => { c.result = { kind: 'wrong', person: out.person, pieces: out.pieces, airtight: false }; c.phase = 'over'; }); next(); } else if (trust(-1)) checkFall();
-        } });
+        } }, first ?? '');
     }
     function checkFall() { if (alive() && s().trust <= 0 && s().phase !== 'over') { lose('fired'); return true; } return s().phase === 'over'; }
     function lose(kind) { update((c) => { c.result = { kind, person: '', pieces: [], airtight: false }; c.phase = 'over'; }); next(); }
@@ -400,7 +461,7 @@
       const now = s(); let back; try { back = JSON.parse(now.morning); } catch { back = null; }
       if (!back) return;
       update((c) => {
-        const keep = ['docs', 'spots', 'exhibits', 'flags', 'heard', 'cards', 'nudged', 'read', 'reacts', 'visited', 'hold'];
+        const keep = ['docs', 'spots', 'exhibits', 'flags', 'heard', 'cards', 'nudged', 'read', 'reacts', 'visited', 'hold', 'web'];
         const merged = Object.fromEntries(keep.map((k) => [k, [...new Set([...(back[k] ?? []), ...c[k]])]]));
         const { feed, morning, stamps } = c; Object.assign(c, back, merged, { feed, morning, stamps, trust: Math.max(3, back.trust), retries: c.retries + 1, phase: 'brief', result: null, calls: [], unread: 0, status: 'open' });
       });
@@ -408,11 +469,11 @@
     }
 
     async function runOver() {
-      const r = s().result; const e = file.endings; stage.node.hidden = true; field.hidden = true; desk.close(); phone.close();
+      const r = s().result; const e = file.endings; stand(); stage.node.hidden = true; field.hidden = true; desk.close(); phone.close();
       const win = r.kind === 'win'; const stop = startHum();
       const lines = win ? e.win.lines : r.kind === 'wrong' ? [e.wrong.lines[r.person], e.wrong.tail] : e[r.kind].lines;
       const body = el('div.night-lines'); const acts = el('div.night-acts');
-      const box = el(`div.night.${win ? 'is-win' : 'is-lost'}`, {}, r.person ? face(`${file.id}/person-${r.person}`, file.people[r.person].look, { bg: '#3d4a44' }) : null, el('h2', {}, e[r.kind].title), body, acts); fill(over, box); over.hidden = false; over.className = 'over is-night';
+      const box = el(`div.night.${win ? 'is-win' : 'is-lost'}`, {}, r.person ? face(file.people[r.person].look, { bg: '#3d4a44' }) : null, el('h2', {}, e[r.kind].title), body, acts); fill(over, box); over.hidden = false; over.className = 'over is-night';
       playSound('boom');
       for (const l of lines) { body.append(el('p.pop', {}, l)); box.scrollTop = box.scrollHeight; await nap(prefs.motion ? 1500 : 0); if (!alive()) { stop(); return; } }
       stop();
@@ -431,6 +492,14 @@
       if (!alive()) return; hud();
       const go = { brief: runBrief, day: runDay, evening: runEvening, night: runNight, over: runOver }[s().phase];
       Promise.resolve(go()).catch((error) => { console.error(error); toast('Something went wrong. Your progress is saved. Refresh the page.', { tone: 'bad', ms: 9000 }); });
+    }
+    // A save from before the office: the handover has already happened, so its people and papers are known.
+    if ((s().day > 1 || s().qi) && !s().visited.some((v) => v.startsWith('met:'))) {
+      update((c) => {
+        const known = [...file.handover.map((b) => b.person).filter(Boolean), ...file.visits.filter((v) => v.claims.some((l) => c.heard.includes(`${v.id}.${l.id}`))).map((v) => v.person)];
+        c.visited.push(...new Set(known.map((p) => `met:${p}`)));
+        for (const d of file.handover.flatMap((b) => b.docs ?? [])) if (!c.docs.includes(d)) c.docs.push(d);
+      }, true);
     }
     next();
     return { stage, desk, phone };

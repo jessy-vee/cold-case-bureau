@@ -251,7 +251,7 @@
         const art = picture ? el('img.intro-art', { src: picture.url, alt: '' }) : kind.paint(random(hash(`${file.id}/${n}`)));
         art.classList.add('intro-art');
         const slide = el('div.intro-slide', {}, art);
-        if (beat.slide === 'polaroid' && !picture) slide.append(el('div.intro-polaroid', {}, el('figure.polaroid', {}, CCB.face(`${file.id}/victim`, file.victim.look, { bg: '#5b6a62' }), el('figcaption', {}, file.victim.name))));
+        if (beat.slide === 'polaroid' && !picture) slide.append(el('div.intro-polaroid', {}, el('figure.polaroid', {}, CCB.face(file.victim.look, { bg: '#5b6a62' }), el('figcaption', {}, file.victim.name))));
         const old = slides.lastElementChild;
         slides.append(slide);
         live.redraw();

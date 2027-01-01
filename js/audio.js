@@ -86,13 +86,12 @@
       burst({ length: 0.16, type: 'lowpass', freq: 2400, to: 280, level: 0.8 });
       burst({ at: 0.07, length: 0.3, type: 'bandpass', freq: 1900, to: 700, q: 0.7, level: 0.13, attack: 0.03 });
     },
-    // One syllable of pixel speech. `voice` is a pitch.
-    blip(voice = 220) {
-      const t = ctx.currentTime; const osc = ctx.createOscillator(); const gain = ctx.createGain();
-      osc.type = 'square'; osc.frequency.value = voice * (0.92 + Math.random() * 0.18);
-      gain.gain.setValueAtTime(0.028, t); gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.055);
-      osc.connect(gain).connect(ctx.destination); osc.start(t); osc.stop(t + 0.06);
-    },
+    // Somebody knocks on the office door.
+    knock() { for (const [at, l] of [[0, 0.5], [0.17, 0.42], [0.34, 0.55]]) { burst({ at, length: 0.07, type: 'bandpass', freq: 330, to: 170, q: 1.6, level: l }); burst({ at, length: 0.03, type: 'lowpass', freq: 900, level: l * 0.4 }); } },
+    door() { burst({ length: 0.5, type: 'bandpass', freq: 420, to: 780, q: 12, level: 0.05, attack: 0.15 }); burst({ at: 0.45, length: 0.12, type: 'lowpass', freq: 500, to: 90, level: 0.5 }); },
+    drawer() { burst({ length: 0.34, type: 'bandpass', freq: 500, to: 1100, q: 1.2, level: 0.16, attack: 0.1 }); burst({ at: 0.3, length: 0.07, type: 'lowpass', freq: 700, level: 0.5 }); },
+    thunder() { burst({ length: 2.8, type: 'lowpass', freq: 190, to: 40, level: 0.5, attack: 0.25 }); },
+    boot() { [180, 240, 360].forEach((f, i) => burst({ at: i * 0.05, length: 0.05, type: 'bandpass', freq: f * 6, q: 18, level: 0.12 })); },
     ring() { for (let i = 0; i < 14; i += 1) { const t = ctx.currentTime + i * 0.055 + (i > 6 ? 0.12 : 0); const o = ctx.createOscillator(); const g = ctx.createGain(); o.type = 'square'; o.frequency.value = i % 2 ? 880 : 1108; g.gain.setValueAtTime(0.045, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.07); } },
     buzz() { for (const at of [0, 0.16]) burst({ at, length: 0.11, type: 'lowpass', freq: 240, level: 0.35, attack: 0.02 }); },
     slam() { thud(160, 30, 0.3, 1); burst({ length: 0.14, type: 'lowpass', freq: 3200, to: 260, level: 0.9 }); },
@@ -106,6 +105,31 @@
   function playSound(kind, value) {
     if (!prefs.sound) return;
     try { ready(); sounds[kind](value); } catch { /* Sound is optional. */ }
+  }
+
+  // Babble: what people sound like while their words appear. Nothing is spoken.
+  // Each letter pair becomes one syllable: a buzz at the speaker's pitch pushed
+  // through two filters shaped like the vowel. voice: { f: pitch, v: 1 to 5 }.
+  const VOWELS = { a: [820, 1250], e: [520, 1900], i: [330, 2300], o: [500, 900], u: [350, 760], y: [400, 2000] };
+  const GRAIN = { 1: ['sawtooth', 1.06, 0.085], 2: ['triangle', 1, 0.1], 3: ['sawtooth', 0.97, 0.105], 4: ['triangle', 1.03, 0.12], 5: ['sawtooth', 0.93, 0.125] };
+  let bus = null;
+  function babble(voice, letters, { lift = 0, far = false } = {}) {
+    if (!prefs.sound || !prefs.babble) return;
+    try {
+      ready();
+      if (!bus) { bus = ctx.createDynamicsCompressor(); bus.threshold.value = -22; bus.ratio.value = 5; const up = ctx.createGain(); up.gain.value = 1.5; bus.connect(up).connect(ctx.destination); }
+      const [type, bend, length] = GRAIN[voice.v] ?? GRAIN[2];
+      const t = ctx.currentTime + 0.005; const c = letters.toLowerCase();
+      const vowel = VOWELS[[...c].find((x) => VOWELS[x])] ?? VOWELS[['e', 'a', 'o'][c.charCodeAt(0) % 3]];
+      const f = voice.f * (1 + lift) * (0.9 + ((c.charCodeAt(0) * 7) % 20) / 100);
+      const osc = ctx.createOscillator(); osc.type = type; osc.frequency.setValueAtTime(f * bend, t); osc.frequency.linearRampToValueAtTime(f, t + length);
+      const out = ctx.createGain(); out.gain.setValueAtTime(0.0001, t); out.gain.exponentialRampToValueAtTime(far ? 0.85 : 0.3, t + 0.014); out.gain.setValueAtTime(far ? 0.85 : 0.3, t + length * 0.55); out.gain.exponentialRampToValueAtTime(0.0001, t + length);
+      const size = voice.f > 160 ? 1.14 : 0.96;
+      vowel.forEach((freq, i) => { const b = ctx.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = freq * size; b.Q.value = far ? 6 : 5; const g = ctx.createGain(); g.gain.value = i ? 0.5 : 1; osc.connect(b).connect(g).connect(out); });
+      const low = ctx.createBiquadFilter(); low.type = 'lowpass'; low.frequency.value = far ? 10 : 420; const lg = ctx.createGain(); lg.gain.value = 0.34; osc.connect(low).connect(lg).connect(out);
+      if ('stkpcfhx'.includes(c[0])) burst({ length: 0.03, type: 'highpass', freq: 3200, level: 0.03 });
+      out.connect(bus); osc.start(t); osc.stop(t + length + 0.02);
+    } catch { /* Sound is optional. */ }
   }
 
   // Low tension hum under the case intro. Returns a function that fades it out.
@@ -174,5 +198,5 @@
     if (ctx) setRain();
   });
 
-  Object.assign(CCB, { playSound, startHum });
+  Object.assign(CCB, { playSound, babble, startHum });
 })();

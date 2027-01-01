@@ -10,16 +10,19 @@
   function createDesk(host) {
     const { file } = host;
     const list = el('div.drawer'); const top = el('div.desk-top'); const tray = el('div.tray');
-    const node = el('section.desk', { 'aria-label': 'Case file' }, el('header.desk-bar', {}, el('b', {}, 'CASE FILE'), el('button.btn.desk-close', { type: 'button', onclick: () => close() }, 'Close')), el('div.desk-body', {}, list, top), tray);
-    let picked = []; let proof = null; let z = 1;
+    const node = el('section.desk', { 'aria-label': 'Case file' }, el('header.desk-bar', {}, el('b', {}, 'Filing cabinet'), el('button.btn.desk-close', { type: 'button', onclick: () => close() }, 'Close')), el('div.desk-body', {}, list, top), tray);
+    let picked = []; let proof = null; let z = 1; const opened = new Set(['2019 file']); const shut = new Set();
 
     // Papers made from what the player has done, next to the ones in the case.
     function papers() {
       const s = host.state();
       const out = [];
       if (s.exhibits.length) out.push({ id: '@proof', kind: 'proof', group: 'Proven', title: `On record (${s.exhibits.length})`, ref: 'What you can take to court' });
-      if (s.heard.length) out.push({ id: '@said', kind: 'said', group: 'Proven', title: 'What they told you', ref: 'At the window, word for word' });
-      if (s.cards.length) out.push({ id: '@cards', kind: 'prints', group: 'Proven', title: 'Visitor print cards', ref: 'Taken at the window' });
+      if (s.heard.length) out.push({ id: '@said', kind: 'said', group: 'Said to you', title: 'What they told you', ref: 'In your office, word for word' });
+      if (s.cards.length) out.push({ id: '@cards', kind: 'prints', group: 'Said to you', title: 'Thumbprints', ref: 'Taken in your office' });
+      const tips = file.tips.filter((p) => s.stamps[`tip:${p.id}`] || s.seen.includes(`cracked:${p.id}`));
+      if (tips.length) out.push({ id: '@tips', kind: 'said', group: 'Said to you', title: 'Tips', ref: 'People who came in off the street' });
+      if (s.web.some((id) => file.web.find((w) => w.id === id)?.lines.length)) out.push({ id: '@web', kind: 'table', group: 'Said to you', title: 'From the computer', ref: 'Printed by you' });
       for (const p of file.places) if (p.views.some((v) => v.spots.some((t) => t.text && s.spots.includes(`${v.id}.${t.id}`)))) out.push({ id: `@place-${p.id}`, kind: 'scene', group: 'Scenes', title: p.name, ref: p.when, place: p });
       for (const d of file.docs) if (s.docs.includes(d.id)) out.push(d);
       return out;
@@ -29,9 +32,13 @@
     function drawList() {
       const groups = new Map();
       for (const d of papers()) { if (!groups.has(d.group)) groups.set(d.group, []); groups.get(d.group).push(d); }
-      const order = ['Proven', 'Lab', 'Found', 'Brought in', 'Records', 'Warrants', 'Her phone', 'Scenes', 'Inside', '2019 file'];
-      fill(list, [...groups].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])).map(([name, docs]) => el('section', {}, el('h3', {}, name),
-        docs.map((d) => el('button.tab', { type: 'button', 'data-id': d.id, 'data-kind': d.kind, onclick: () => openPaper(d.id) }, el('i', { 'aria-hidden': 'true' }, ICONS[d.kind] ?? '▤'), el('span', {}, d.title), isNew(d.id) ? el('em', {}, 'NEW') : null)))));
+      const order = ['Proven', 'Said to you', 'Lab', 'Found', 'Brought in', 'Records', 'Warrants', 'Her phone', 'Scenes', 'Inside', '2019 file'];
+      // Every group is a drawer. Drawers with something new in them slide open by themselves.
+      fill(list, [...groups].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])).map(([name, docs]) => {
+        const fresh = docs.filter((d) => isNew(d.id)).length; const isOpen = shut.has(name) ? false : opened.has(name) || fresh > 0 || groups.size < 3;
+        return el(`section.cab${isOpen ? '.is-open' : ''}`, {}, el('button.cab-front', { type: 'button', 'aria-expanded': String(isOpen), onclick: () => { if (isOpen) { shut.add(name); opened.delete(name); } else { shut.delete(name); opened.add(name); } playSound('drawer'); drawList(); } }, el('span', {}, name), el('small', {}, docs.length), fresh ? el('em', {}, `${fresh} NEW`) : null),
+          isOpen ? el('div.cab-in', {}, docs.map((d) => el('button.tab', { type: 'button', 'data-id': d.id, 'data-kind': d.kind, onclick: () => openPaper(d.id) }, el('i', { 'aria-hidden': 'true' }, ICONS[d.kind] ?? '▤'), el('span', {}, d.title), isNew(d.id) ? el('em', {}, 'NEW') : null))) : null);
+      }));
     }
 
     /* ---------- Lines ---------- */
@@ -96,6 +103,8 @@
         return [el('p.question', {}, c.q), line(ref, [el('span', {}, c.text), st ? el(`i.mini.${st}`, {}, { yes: 'BELIEVED', no: 'DOUBTED', hold: 'ON HOLD' }[st]) : null])];
       })]);
       if (doc.id === '@cards') return [el('div.prints', {}, s.cards.map((id) => line(`card-${id}.pr-${id}`, [thumb(file.people[id].print), el('small', {}, file.people[id].name)], '.print')))];
+      if (doc.id === '@tips') return file.tips.filter((p) => s.stamps[`tip:${p.id}`] || s.seen.includes(`cracked:${p.id}`)).flatMap((p) => { const st = s.stamps[`tip:${p.id}`]; const own = allLines(file, s); return [el('h4', {}, p.name, ' ', st ? el(`i.mini.${st}`, {}, { yes: 'TAKEN', no: 'THROWN OUT', hold: 'COMING BACK' }[st]) : null), ...p.lines.map((l) => (own[`tip-${p.id}.${l.id}`] ? line(`tip-${p.id}.${l.id}`, l.text) : el('p.struck', {}, l.text))), p.cracked && own[`tip-${p.id}.${p.cracked.id}`] ? line(`tip-${p.id}.${p.cracked.id}`, p.cracked.text) : null].filter(Boolean); });
+      if (doc.id === '@web') return file.web.filter((w) => s.web.includes(w.id) && w.lines.length).flatMap((w) => [el('h4', {}, w.title), ...w.lines.map((l) => line(`web-${w.id}.${l.id}`, l.text))]);
       if (doc.place) return doc.place.views.flatMap((v) => { const seen = v.spots.filter((t) => t.text && s.spots.includes(`${v.id}.${t.id}`)); return seen.length ? [picture(file.id, v.img ?? v.id, v.name), ...seen.map((t) => line(`place-${doc.place.id}.${t.id}`, t.text))] : []; });
       doc.blocks.forEach(add);
       // Print cards sit next to each other, like a card.
@@ -165,7 +174,7 @@
     const prove = (name, text) => new Promise((done) => { proof = { name, text, done }; picked = []; open(); });
     const openSource = (ref) => {
       const [id] = ref.split('.');
-      open(id.startsWith('place-') ? `@${id}` : id.startsWith('card-') ? '@cards' : file.docs.some((d) => d.id === id) ? id : '@said');
+      open(id.startsWith('place-') ? `@${id}` : id.startsWith('card-') ? '@cards' : id.startsWith('tip-') ? '@tips' : id.startsWith('web-') ? '@web' : file.docs.some((d) => d.id === id) ? id : '@said');
     };
     const refresh = () => {
       drawList();
@@ -176,10 +185,7 @@
     const unread = () => papers().filter((d) => isNew(d.id)).length;
     refresh();
     if (wide.matches) { const first = papers().find((d) => d.id === '@proof') ?? papers().at(-1); if (first) setTimeout(() => { if (node.isConnected && !top.children.length) openPaper(first.id); }, 0); }
-    return { node, open, close, prove, openSource, refresh, unread, clip: (ref, onopen) => el('button.clip', { type: 'button', onclick: () => { onopen?.(); openSource(ref); } }, el('b', {}, sourceOf(file, ref)), el('span', {}, allLines(file, host.state())[ref] ?? lineOf(file, ref))) };
+    return { node, open, close, prove, openSource, refresh, unread, clip: (ref, onopen) => el('button.clip', { type: 'button', onclick: () => { onopen?.(); openSource(ref); } }, el('b', {}, sourceOf(file, ref)), el('span', {}, allLines(file, host.state())[ref] ?? '')) };
   }
-  // A line the player has not opened yet, when somebody else brings it up.
-  function lineOf(file, ref) { const [d, i] = ref.split('.'); const b = file.docs.find((x) => x.id === d)?.blocks.find((x) => x.id === i); return b ? lineText(file, b) : ''; }
-
   Object.assign(CCB, { createDesk });
 })();

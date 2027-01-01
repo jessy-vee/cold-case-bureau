@@ -3,7 +3,7 @@
   const CCB = (window.CCB ??= {});
   const KEY = 'ccb.prefs';
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const prefs = { motion: !calm, sound: true, ambience: true, voice: true, buzz: true };
+  const prefs = { motion: !calm, sound: true, babble: true, ambience: true, voice: true, buzz: true };
   try {
     const stored = JSON.parse(localStorage.getItem(KEY) ?? '{}');
     for (const key of Object.keys(prefs)) if (typeof stored[key] === 'boolean') prefs[key] = stored[key];
