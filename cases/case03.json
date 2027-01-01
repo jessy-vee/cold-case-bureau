@@ -1,0 +1,3589 @@
+{
+ "schema": 2,
+ "countdown": {
+  "until": "the court sits",
+  "today": "The court sits at noon",
+  "wait": "Wait for one o'clock"
+ },
+ "id": "case03",
+ "number": "H-1214",
+ "title": "The Blue Coat",
+ "kind": "A KIDNAPPING",
+ "location": "Harbourgate",
+ "summary": "A girl taken from a winter fair, a ransom paid, and nothing for six years. Then a drawing. Friday she is declared dead.",
+ "culprit": "miriam",
+ "lies": [
+  "v-daniel.money",
+  "v-sofia.hand",
+  "v-sofia.boy",
+  "v-mark.night",
+  "v-mark.note",
+  "v-miriam.home",
+  "v-miriam2.button",
+  "v-petr.scarf",
+  "v-gail.letter",
+  "v-tom.film"
+ ],
+ "victim": {
+  "name": "Pippa Hale",
+  "detail": "Missing since 7. Would be 13",
+  "look": "case03/cast/pippa"
+ },
+ "intro": {
+  "beats": [
+   {
+    "text": "Harbourgate. December. The Winter Fair opens at six.",
+    "slide": "skyline",
+    "camera": "in",
+    "fx": [
+     "rain"
+    ]
+   },
+   {
+    "text": "A girl in a blue coat climbs onto a white horse. The horse comes round. It is empty.",
+    "slide": "streetlamp",
+    "camera": "left",
+    "fx": [
+     "flicker"
+    ]
+   },
+   {
+    "text": "A ransom is paid. Nobody comes home. Six years of nothing.",
+    "slide": "evidence",
+    "camera": "right",
+    "fx": []
+   },
+   {
+    "text": "This week her mother opened an envelope, and found a drawing.",
+    "slide": "polaroid",
+    "camera": "in",
+    "fx": [
+     "flash"
+    ]
+   }
+  ]
+ },
+ "people": {
+  "daniel": {
+   "name": "Daniel Hale",
+   "role": "Pippa's father",
+   "stats": [
+    "Boatbuilder, 44",
+    "186 cm",
+    "Wedding ring still on"
+   ],
+   "print": {
+    "type": "loop",
+    "seed": 201
+   },
+   "look": "case03/cast/daniel",
+   "voice": {
+    "f": 100,
+    "v": 2
+   }
+  },
+  "mark": {
+   "name": "Mark Hale",
+   "role": "Pippa's uncle",
+   "stats": [
+    "Salesman, 40",
+    "182 cm",
+    "Nicotine fingers"
+   ],
+   "print": {
+    "type": "whorl",
+    "seed": 212
+   },
+   "look": "case03/cast/mark",
+   "voice": {
+    "f": 126,
+    "v": 1
+   }
+  },
+  "sofia": {
+   "name": "Sofia Lind",
+   "role": "The nanny",
+   "stats": [
+    "Care worker, 28",
+    "167 cm",
+    "Bites nails"
+   ],
+   "print": {
+    "type": "arch",
+    "seed": 223
+   },
+   "look": "case03/cast/sofia",
+   "voice": {
+    "f": 215,
+    "v": 2
+   }
+  },
+  "petr": {
+   "name": "Petr Novak",
+   "role": "Ran the carousel",
+   "stats": [
+    "Fairground hand, 51",
+    "178 cm",
+    "Anchor tattoo"
+   ],
+   "print": {
+    "type": "double",
+    "seed": 234
+   },
+   "look": "case03/cast/petr",
+   "voice": {
+    "f": 92,
+    "v": 5
+   }
+  },
+  "gail": {
+   "name": "Gail Fenton",
+   "role": "Daniel's former bookkeeper",
+   "stats": [
+    "Bookkeeper, 56",
+    "163 cm",
+    "Reading glasses"
+   ],
+   "print": {
+    "type": "loop",
+    "seed": 245
+   },
+   "look": "case03/cast/gail",
+   "voice": {
+    "f": 182,
+    "v": 4
+   }
+  },
+  "tom": {
+   "name": "Tom Bell",
+   "role": "Newspaper photographer",
+   "stats": [
+    "Photographer, 38",
+    "180 cm",
+    "Camera strap mark"
+   ],
+   "print": {
+    "type": "whorl",
+    "seed": 256
+   },
+   "look": "case03/cast/tom",
+   "voice": {
+    "f": 138,
+    "v": 0
+   }
+  },
+  "miriam": {
+   "name": "Miriam Cole",
+   "role": "Organised the search",
+   "stats": [
+    "School nurse, 47",
+    "168 cm",
+    "Keeps one poster"
+   ],
+   "print": {
+    "type": "arch",
+    "seed": 267
+   },
+   "look": "case03/cast/miriam",
+   "voice": {
+    "f": 196,
+    "v": 5
+   }
+  }
+ },
+ "docs": [
+  {
+   "id": "vanish",
+   "kind": "report",
+   "group": "The night",
+   "title": "Missing child report",
+   "ref": "Harbourgate, 14 December 2019",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "fair",
+     "alt": "A winter fairground at night: a lit carousel and stalls."
+    },
+    {
+     "t": "p",
+     "id": "gone",
+     "text": "Pippa Hale, 7, last seen at the carousel of the Winter Fair, Saturday 14 December 2019, 18:05."
+    },
+    {
+     "t": "p",
+     "id": "coat",
+     "text": "Wearing a blue wool coat with four brass anchor buttons."
+    },
+    {
+     "t": "p",
+     "id": "inhaler",
+     "text": "Has severe asthma. Takes Verrolin 40, a rare inhaler, twice a day."
+    },
+    {
+     "t": "p",
+     "id": "called",
+     "text": "Reported missing by the nanny, S. Lind, at 18:20."
+    },
+    {
+     "t": "note",
+     "text": "Officer in charge: DS N. Brandt."
+    }
+   ]
+  },
+  {
+   "id": "ransom",
+   "kind": "report",
+   "group": "The night",
+   "title": "The ransom note",
+   "ref": "Found in the letterbox, 16 December",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "note",
+     "alt": "A note made of letters cut from a newspaper."
+    },
+    {
+     "t": "p",
+     "id": "note",
+     "text": "200,000 IN THE BANDSTAND LOCKER. FRIDAY. NO POLICE OR SHE IS GONE."
+    },
+    {
+     "t": "p",
+     "id": "paper",
+     "text": "Letters cut from the Racing Herald, a betting paper."
+    },
+    {
+     "t": "p",
+     "id": "thumb",
+     "text": "One thumbprint in the glue. Never run."
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "kind": "report",
+   "group": "The night",
+   "title": "Ransom drop log",
+   "ref": "Bandstand, 20 December",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "left",
+     "text": "200,000 left in the locker at 21:00. Police watched the front."
+    },
+    {
+     "t": "p",
+     "id": "empty",
+     "text": "At 23:00 the locker was empty. There is a hatch at the back. Pippa was not returned."
+    },
+    {
+     "t": "p",
+     "id": "time",
+     "text": "The drop time was known to the family and to DS Brandt only."
+    }
+   ]
+  },
+  {
+   "id": "drawing",
+   "kind": "report",
+   "group": "This week",
+   "title": "The drawing",
+   "ref": "Posted to Pippa's mother",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "drawing",
+     "alt": "A child's crayon drawing of a striped lighthouse and a girl in a blue coat."
+    },
+    {
+     "t": "p",
+     "id": "house",
+     "text": "A crayon drawing: a red and white lighthouse, a yellow door, a girl in a blue coat."
+    },
+    {
+     "t": "p",
+     "id": "signed",
+     "text": "Signed in the corner: PIP, AGE 13. Posted last Saturday."
+    },
+    {
+     "t": "p",
+     "id": "mark",
+     "text": "The postmark is smudged. Somewhere on the north coast."
+    }
+   ]
+  },
+  {
+   "id": "envelope",
+   "kind": "report",
+   "group": "This week",
+   "title": "Lab sheet: the envelope",
+   "ref": "Ines Quill",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "stair",
+     "text": "Under the flap: a clear adult thumbprint. Not the mother's, not the postman's."
+    },
+    {
+     "t": "print",
+     "id": "thumb",
+     "latent": "miriam"
+    }
+   ]
+  },
+  {
+   "id": "posters",
+   "kind": "report",
+   "group": "Records",
+   "title": "Print shop order book",
+   "ref": "Quay Copy, December 2019",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "order",
+     "text": "500 posters, MISSING: PIPPA HALE. Ordered by M. Cole. 14 December, 16:10."
+    },
+    {
+     "t": "p",
+     "id": "photo",
+     "text": "Customer supplied the photograph: Pippa in her blue coat."
+    }
+   ]
+  },
+  {
+   "id": "statements",
+   "kind": "report",
+   "group": "Records",
+   "title": "First statements",
+   "ref": "Taken by DS Brandt",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "father",
+     "text": "D. Hale: \"I was giving the opening speech from six.\""
+    },
+    {
+     "t": "p",
+     "id": "nurse",
+     "text": "M. Cole: \"I was at home all evening. I heard it on the radio at nine.\""
+    },
+    {
+     "t": "p",
+     "id": "nanny",
+     "text": "S. Lind: \"I never let go of her hand.\""
+    }
+   ]
+  },
+  {
+   "id": "insurance",
+   "kind": "table",
+   "group": "Records",
+   "title": "Hale Boats, accounts",
+   "ref": "Company papers",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Item",
+      "Amount"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "debt",
+     "cells": [
+      "1 Dec 2019",
+      "Bank demand, Hale Boats",
+      "180,000"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "policy",
+     "cells": [
+      "3 Nov 2019",
+      "Child cover added to family policy",
+      "250,000"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "claim",
+     "cells": [
+      "2 Jan 2025",
+      "Application to declare P. Hale dead",
+      "D. Hale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speech",
+   "kind": "photo",
+   "group": "Records",
+   "title": "Newspaper photo, the opening",
+   "ref": "Harbourgate Echo",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "stage",
+     "alt": "A man speaking at a microphone on a small stage under lights.",
+     "spots": [
+      {
+       "id": "man",
+       "x": 36,
+       "y": 8,
+       "w": 19,
+       "h": 72,
+       "text": "Daniel Hale at the microphone."
+      },
+      {
+       "id": "clock",
+       "x": 58,
+       "y": 12,
+       "w": 14,
+       "h": 26,
+       "text": "The stage clock says 18:07."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slips",
+   "kind": "table",
+   "group": "Records",
+   "title": "Betting shop slips",
+   "ref": "Dock Street",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Time",
+      "Customer",
+      "Stake"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "night",
+     "cells": [
+      "14 Dec 2019",
+      "17:40 to 19:30",
+      "M. Hale",
+      "12 slips"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "lost",
+     "cells": [
+      "13 Dec 2019",
+      "Markers owed",
+      "M. Hale",
+      "61,000"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "paid",
+     "cells": [
+      "21 Dec 2019",
+      "Markers cleared in cash",
+      "M. Hale",
+      "61,000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cctv",
+   "kind": "photo",
+   "group": "Records",
+   "title": "Toilet block camera",
+   "ref": "Harbourgate fair",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "cctv",
+     "alt": "A grainy still of a young woman outside a fairground toilet block.",
+     "spots": [
+      {
+       "id": "woman",
+       "x": 36,
+       "y": 24,
+       "w": 15,
+       "h": 56,
+       "text": "Sofia Lind, on her phone, crying. No child with her."
+      },
+      {
+       "id": "clock",
+       "x": 61,
+       "y": 5,
+       "w": 15,
+       "h": 18,
+       "text": "Stamped 18:03."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ride",
+   "kind": "table",
+   "group": "Records",
+   "title": "Carousel ride log",
+   "ref": "Novak Amusements",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Time",
+      "Rides",
+      "Operator"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "six",
+     "cells": [
+      "18:00 to 19:00",
+      "14 rides, no break",
+      "P. Novak"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "scarf",
+     "cells": [
+      "Lost box",
+      "Child's striped scarf, kept in P. Novak's cabin",
+      "P. Novak"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "record",
+     "cells": [
+      "2004",
+      "Conviction: theft of copper wire",
+      "P. Novak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "letter",
+   "kind": "report",
+   "group": "Records",
+   "title": "Letter to Hale Boats",
+   "ref": "From G. Fenton",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "threat",
+     "text": "\"You took my job and my pension. One day you will know what it is to lose what you love.\""
+    },
+    {
+     "t": "p",
+     "id": "ferry",
+     "text": "Ferry manifest: G. Fenton boarded the 16:00 boat to Holland on 14 December 2019. Returned 22 December."
+    }
+   ]
+  },
+  {
+   "id": "negatives",
+   "kind": "photo",
+   "group": "Records",
+   "title": "Tom Bell's negatives",
+   "ref": "Kept from police",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "negatives",
+     "alt": "A strip of film negatives on a light box.",
+     "spots": [
+      {
+       "id": "frame",
+       "x": 7,
+       "y": 32,
+       "w": 29,
+       "h": 36,
+       "text": "A blue coat, and beside it the hem of a green raincoat."
+      },
+      {
+       "id": "mirror",
+       "x": 64,
+       "y": 32,
+       "w": 29,
+       "h": 36,
+       "text": "Tom Bell and his flash in the hall of mirrors, 18:05 on the funfair clock."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "id": "kept",
+     "text": "Twenty frames of the fair. Bell told police his film was spoiled."
+    }
+   ]
+  },
+  {
+   "id": "register",
+   "kind": "table",
+   "group": "North coast",
+   "title": "Skerry school register",
+   "ref": "Skerry Primary",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Joined",
+      "Pupil",
+      "Parent"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "lily",
+     "cells": [
+      "7 Jan 2020",
+      "Lily Cole, 7",
+      "Miriam Cole"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "note",
+     "cells": [
+      "Record",
+      "No previous school. Birth paper seen, photocopy",
+      "Miriam Cole"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "kind": "report",
+   "group": "North coast",
+   "title": "Death notice",
+   "ref": "Harbourgate Echo, March 2018",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "lily",
+     "text": "COLE, Lily Anne, aged 6. Taken from us after a short illness. Her mother Miriam asks for privacy."
+    }
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "kind": "table",
+   "group": "North coast",
+   "title": "Skerry chemist",
+   "ref": "Prescription book",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Since",
+      "Patient",
+      "Medicine"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "verr",
+     "cells": [
+      "Jan 2020, monthly",
+      "Lily Cole",
+      "Verrolin 40"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "who",
+     "cells": [
+      "Collected by",
+      "M. Cole",
+      "Cash"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "button",
+   "kind": "report",
+   "group": "North coast",
+   "title": "Sick bay cabinet, item list",
+   "ref": "Harbourgate Primary",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "tin",
+     "text": "In a locked tin left behind by the nurse: one brass anchor button, blue wool thread attached."
+    },
+    {
+     "t": "p",
+     "id": "key",
+     "text": "Only the school nurse held the key. M. Cole left in January 2020."
+    }
+   ]
+  },
+  {
+   "id": "tapes",
+   "kind": "table",
+   "group": "Inside",
+   "title": "Evidence tape register",
+   "ref": "Harbourgate police",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Tape",
+      "Signed out"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "gate",
+     "cells": [
+      "15 Dec 2019",
+      "Fair east gate camera",
+      "N. Brandt"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "back",
+     "cells": [
+      "Returned",
+      "Never",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calls",
+   "kind": "table",
+   "group": "Inside",
+   "title": "Incident room call sheet",
+   "ref": "2020",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Caller",
+      "Note"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "teacher",
+     "cells": [
+      "4 Feb 2020",
+      "Skerry teacher: new girl calls herself Pip",
+      "CRANK. NFA. N.B."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "radio",
+     "cells": [
+      "8 Feb 2020",
+      "Man says aliens",
+      "NFA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brandtbank",
+   "kind": "table",
+   "group": "Inside",
+   "title": "DS Brandt's payments",
+   "ref": "By warrant",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "From",
+      "Amount"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "cash",
+     "cells": [
+      "21 Dec 2019",
+      "Cash deposit, source \"M.H.\"",
+      "20,000"
+     ]
+    }
+   ]
+  }
+ ],
+ "visits": [
+  {
+   "id": "v-daniel",
+   "person": "daniel",
+   "greet": [
+    "Daniel Hale. I hear my wife showed you a drawing.",
+    "Anybody can buy crayons."
+   ],
+   "claims": [
+    {
+     "id": "where",
+     "q": "Where were you when she vanished?",
+     "text": "On the stage, doing the opening speech.",
+     "doubt": "Ask anyone who was there. I was where I said."
+    },
+    {
+     "id": "dead",
+     "q": "Why declare her dead on Friday?",
+     "text": "So her mother can stop waiting at the window.",
+     "doubt": "You think I want to sign it? Six years. I want it to stop."
+    },
+    {
+     "id": "money",
+     "q": "Was the business in trouble?",
+     "text": "No. We were doing well that year.",
+     "doubt": "The business is my business."
+    }
+   ],
+   "leave": "Friday at noon. The judge will not move it for a drawing."
+  },
+  {
+   "id": "v-sofia",
+   "person": "sofia",
+   "greet": [
+    "Sofia. I was her nanny. I have not been able to keep a job since."
+   ],
+   "claims": [
+    {
+     "id": "hand",
+     "q": "Were you holding her hand?",
+     "text": "I never let go of her. Someone pulled her from me.",
+     "doubt": "I said it because they looked at me as if I had killed her."
+    },
+    {
+     "id": "boy",
+     "q": "Was anyone with you?",
+     "text": "Nobody. Just me and Pippa.",
+     "doubt": "My life is not in your file."
+    }
+   ],
+   "leave": "I see blue coats everywhere."
+  },
+  {
+   "id": "v-mark",
+   "person": "mark",
+   "greet": [
+    "Uncle Mark. Whatever my brother says, I was the fun one."
+   ],
+   "claims": [
+    {
+     "id": "night",
+     "q": "Were you at the fair?",
+     "text": "All evening. Looking for her with everyone else.",
+     "doubt": "I had a drink. That is all I had."
+    },
+    {
+     "id": "note",
+     "q": "Who wrote the ransom note?",
+     "text": "Some animal. If I knew, I would break his hands.",
+     "doubt": "I have never cut a letter out of anything in my life."
+    }
+   ],
+   "leave": "Don't go upsetting the family more than you have."
+  },
+  {
+   "id": "v-miriam",
+   "person": "miriam",
+   "greet": [
+    "Miriam Cole. I was the school nurse. I ran the search, such as it was.",
+    "I brought you a poster. I kept one. I could not bear to throw them all away."
+   ],
+   "claims": [
+    {
+     "id": "home",
+     "q": "Where were you when she vanished?",
+     "text": "At home. I heard it on the nine o'clock radio and I went straight to the printer.",
+     "doubt": "I remember it exactly. The radio. Nine o'clock."
+    },
+    {
+     "id": "pip",
+     "q": "What was Pippa like?",
+     "text": "A quiet little thing. She does not like thunder.",
+     "doubt": "Did I say does? I meant did. Of course I meant did."
+    },
+    {
+     "id": "move",
+     "q": "Why did you leave Harbourgate?",
+     "text": "My daughter is buried here. I could not walk past the school.",
+     "doubt": "A person is allowed to move house."
+    }
+   ],
+   "leave": "Let her rest, detective. Sometimes that is the kind thing.",
+   "hands": [
+    "statements"
+   ]
+  },
+  {
+   "id": "v-petr",
+   "person": "petr",
+   "greet": [
+    "Novak. I ran the horses. You people already took my cabin apart once."
+   ],
+   "claims": [
+    {
+     "id": "saw",
+     "q": "Did you see her?",
+     "text": "Blue coat. White horse. Then the horse was empty.",
+     "doubt": "I see a hundred children a night."
+    },
+    {
+     "id": "scarf",
+     "q": "Did you keep anything of hers?",
+     "text": "No. Nothing of that girl.",
+     "doubt": "Things get left. I keep them in case."
+    }
+   ],
+   "leave": "Ask the woman in green. Nobody ever asks about her."
+  },
+  {
+   "id": "v-gail",
+   "person": "gail",
+   "greet": [
+    "Gail Fenton. Daniel sacked me. Let us start there, since you will."
+   ],
+   "claims": [
+    {
+     "id": "letter",
+     "q": "Did you threaten him?",
+     "text": "I wrote a sharp letter. Not a threat.",
+     "doubt": "I was angry. I had a right to be."
+    },
+    {
+     "id": "away",
+     "q": "Where were you that weekend?",
+     "text": "Abroad. I was on the boat before that child left her house.",
+     "doubt": "Holland. My sister. Ring her."
+    }
+   ],
+   "leave": "He cooks his books, by the way. I cooked them for him."
+  },
+  {
+   "id": "v-tom",
+   "person": "tom",
+   "greet": [
+    "Tom Bell, the Echo. I shot the fair that night."
+   ],
+   "claims": [
+    {
+     "id": "film",
+     "q": "Where are your pictures?",
+     "text": "Spoiled. The whole roll. Light leak.",
+     "doubt": "Film gets spoiled. It happens."
+    },
+    {
+     "id": "fair",
+     "q": "Did you see anything?",
+     "text": "Only through the lens, and the lens was on the mayor.",
+     "doubt": "Why would I lie about a thing like that?"
+    }
+   ],
+   "leave": "If a picture turns up, I want the credit."
+  },
+  {
+   "id": "v-miriam2",
+   "person": "miriam",
+   "greet": [
+    "Me again. I made you a cake. You look like someone who forgets to eat."
+   ],
+   "claims": [
+    {
+     "id": "button",
+     "q": "Did you ever have one of her coat buttons?",
+     "text": "A button? No. Never.",
+     "doubt": "Children lose buttons. I sew them back.",
+     "needs": [
+      "doc:button"
+     ]
+    }
+   ],
+   "leave": "I am going away for a while. Friday. Do look after yourself."
+  }
+ ],
+ "again": {
+  "daniel": "Make it quick. I have a boat on the slip.",
+  "sofia": "Have you found something? Please say.",
+  "mark": "You again. Buy me a drink at least.",
+  "petr": "What now.",
+  "gail": "I have the ledgers if you want them.",
+  "tom": "Got a picture for me?",
+  "miriam": "Of course. Anything for Pippa."
+ },
+ "exhibits": [
+  {
+   "id": "x-alive",
+   "title": "Someone still needs her medicine",
+   "text": "Pippa needs Verrolin 40. A child in Skerry has collected it every month since January 2020.",
+   "pairs": [
+    [
+     [
+      "vanish.inhaler"
+     ],
+     [
+      "pharmacy.verr"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "physical": 2,
+     "opportunity": 1
+    }
+   },
+   "big": true,
+   "hint": "What could Pippa not live without? Who has been buying it?",
+   "art": "room-desk"
+  },
+  {
+   "id": "x-lily",
+   "title": "Lily Cole died in 2018",
+   "text": "Miriam's daughter died in March 2018. A Lily Cole of the same age started school in Skerry three weeks after Pippa vanished.",
+   "pairs": [
+    [
+     [
+      "death.lily"
+     ],
+     [
+      "register.lily",
+      "register.note"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "motive": 2,
+     "opportunity": 1
+    }
+   },
+   "big": true,
+   "hint": "The school register has a name you may have read in an old newspaper.",
+   "art": "cottage"
+  },
+  {
+   "id": "x-posters",
+   "title": "Posters before she was gone",
+   "text": "Miriam ordered 500 MISSING posters at 16:10. Pippa was not missing until 18:05.",
+   "pairs": [
+    [
+     [
+      "posters.order",
+      "posters.photo"
+     ],
+     [
+      "vanish.gone",
+      "vanish.called",
+      "v-miriam.home"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "motive": 1,
+     "opportunity": 3
+    }
+   },
+   "big": true,
+   "hint": "Check what time the posters were ordered.",
+   "art": "fair-gate"
+  },
+  {
+   "id": "x-present",
+   "title": "She still says \"does\"",
+   "text": "Everyone says Pippa liked, was, had. Miriam says she does not like thunder.",
+   "pairs": [
+    [
+     [
+      "v-miriam.pip"
+     ],
+     [
+      "statements.nurse",
+      "vanish.gone",
+      "drawing.signed"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "motive": 1
+    }
+   },
+   "hint": "Listen to how Miriam talks about her.",
+   "art": "drawing"
+  },
+  {
+   "id": "x-button",
+   "title": "A brass anchor",
+   "text": "One of the four buttons from Pippa's coat was locked in the school nurse's tin.",
+   "pairs": [
+    [
+     [
+      "vanish.coat"
+     ],
+     [
+      "button.tin",
+      "button.key"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "physical": 3
+    }
+   },
+   "big": true,
+   "hint": "Her coat had something you could count.",
+   "art": "sickbay-tin"
+  },
+  {
+   "id": "x-print",
+   "title": "A thumb under the flap",
+   "text": "The print inside the drawing's envelope is Miriam Cole's.",
+   "pairs": [
+    [
+     [
+      "envelope.thumb"
+     ],
+     [
+      "card-miriam.pr-miriam"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "physical": 3
+    }
+   },
+   "big": true,
+   "hint": "Lift the envelope print and compare it with the cards.",
+   "art": "print:miriam"
+  },
+  {
+   "id": "x-notyet",
+   "title": "She was never at home",
+   "text": "Miriam said she was home until nine. Tom Bell's frame shows a green raincoat beside the blue coat.",
+   "pairs": [
+    [
+     [
+      "statements.nurse",
+      "v-miriam.home"
+     ],
+     [
+      "negatives.frame"
+     ]
+    ]
+   ],
+   "w": {
+    "miriam": {
+     "opportunity": 2
+    }
+   },
+   "hint": "Somebody photographed the fair and hid it.",
+   "art": "negatives"
+  },
+  {
+   "id": "x-daniel-money",
+   "title": "Cover added in November",
+   "text": "Daniel added 250,000 of child cover weeks before, with a bank demand on his desk. He says business was good.",
+   "pairs": [
+    [
+     [
+      "v-daniel.money",
+      "insurance.debt"
+     ],
+     [
+      "insurance.policy",
+      "insurance.claim"
+     ]
+    ]
+   ],
+   "w": {
+    "daniel": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "Look at the boatyard's accounts.",
+   "art": "note"
+  },
+  {
+   "id": "x-daniel-clear",
+   "title": "At the microphone",
+   "text": "At 18:07 Daniel was on the stage in front of three hundred people.",
+   "pairs": [
+    [
+     [
+      "speech.man",
+      "speech.clock"
+     ],
+     [
+      "vanish.gone",
+      "v-daniel.where"
+     ]
+    ]
+   ],
+   "clears": [
+    "daniel"
+   ],
+   "hint": "A newspaper photographed the opening."
+  },
+  {
+   "id": "x-mark-note",
+   "title": "Cut from the Racing Herald",
+   "text": "The note was cut from a betting paper, and Mark paid off 61,000 in cash the day after the drop.",
+   "pairs": [
+    [
+     [
+      "ransom.paper",
+      "ransom.note"
+     ],
+     [
+      "slips.paid",
+      "slips.lost"
+     ]
+    ]
+   ],
+   "w": {
+    "mark": {
+     "motive": 3,
+     "physical": 2
+    }
+   },
+   "inside": {},
+   "big": true,
+   "hint": "Who reads the Racing Herald, and who came into money?",
+   "art": "note"
+  },
+  {
+   "id": "x-mark-clear",
+   "title": "In the betting shop",
+   "text": "Mark was placing slips from 17:40 to 19:30. He sent the note, but he did not take her.",
+   "pairs": [
+    [
+     [
+      "v-mark.night",
+      "slips.night"
+     ],
+     [
+      "vanish.gone",
+      "vanish.called"
+     ]
+    ]
+   ],
+   "clears": [
+    "mark"
+   ],
+   "hint": "The betting shop stamps a time on every slip.",
+   "art": "drop-locker"
+  },
+  {
+   "id": "x-sofia-hand",
+   "title": "She let go",
+   "text": "Sofia swears she never let go. At 18:03 she was alone by the toilets, on her phone.",
+   "pairs": [
+    [
+     [
+      "v-sofia.hand",
+      "statements.nanny",
+      "v-sofia.boy"
+     ],
+     [
+      "cctv.woman"
+     ]
+    ]
+   ],
+   "w": {
+    "sofia": {
+     "motive": 2,
+     "opportunity": 3
+    }
+   },
+   "hint": "The toilet block had a camera.",
+   "art": "cctv"
+  },
+  {
+   "id": "x-sofia-clear",
+   "title": "Alone and crying",
+   "text": "The camera shows Sofia alone from 18:03 to 18:12. She lost the child, she did not give her away.",
+   "pairs": [
+    [
+     [
+      "cctv.woman",
+      "cctv.clock"
+     ],
+     [
+      "vanish.called"
+     ]
+    ]
+   ],
+   "clears": [
+    "sofia"
+   ],
+   "hint": "Look at the time on the toilet camera and the time she raised the alarm."
+  },
+  {
+   "id": "x-petr-scarf",
+   "title": "A scarf in his cabin",
+   "text": "Novak says he kept nothing of hers. A child's striped scarf was in his cabin, and he has a record.",
+   "pairs": [
+    [
+     [
+      "v-petr.scarf"
+     ],
+     [
+      "ride.scarf",
+      "ride.record"
+     ]
+    ]
+   ],
+   "w": {
+    "petr": {
+     "physical": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "Fairground men keep a lost box.",
+   "art": "fair-horse"
+  },
+  {
+   "id": "x-petr-clear",
+   "title": "Fourteen rides, no break",
+   "text": "Novak ran the carousel without a break from six to seven.",
+   "pairs": [
+    [
+     [
+      "ride.six"
+     ],
+     [
+      "vanish.gone",
+      "v-petr.saw"
+     ]
+    ]
+   ],
+   "clears": [
+    "petr"
+   ],
+   "hint": "Rides are logged."
+  },
+  {
+   "id": "x-gail-threat",
+   "title": "Lose what you love",
+   "text": "Gail wrote that Daniel would learn what it is to lose what he loves.",
+   "pairs": [
+    [
+     [
+      "v-gail.letter"
+     ],
+     [
+      "letter.threat"
+     ]
+    ]
+   ],
+   "w": {
+    "gail": {
+     "motive": 3,
+     "opportunity": 2
+    }
+   },
+   "hint": "Daniel kept her letter.",
+   "art": "note"
+  },
+  {
+   "id": "x-gail-clear",
+   "title": "On the four o'clock boat",
+   "text": "Gail sailed for Holland two hours before Pippa vanished.",
+   "pairs": [
+    [
+     [
+      "letter.ferry",
+      "v-gail.away"
+     ],
+     [
+      "vanish.gone"
+     ]
+    ]
+   ],
+   "clears": [
+    "gail"
+   ],
+   "hint": "Ferries keep a passenger list."
+  },
+  {
+   "id": "x-tom-film",
+   "title": "The film was never spoiled",
+   "text": "Bell told police his roll was ruined. He kept twenty frames.",
+   "pairs": [
+    [
+     [
+      "v-tom.film",
+      "v-tom.fair"
+     ],
+     [
+      "negatives.kept"
+     ]
+    ]
+   ],
+   "w": {
+    "tom": {
+     "motive": 2,
+     "physical": 2,
+     "opportunity": 1
+    }
+   },
+   "hint": "Photographers keep negatives.",
+   "art": "negatives"
+  },
+  {
+   "id": "x-tom-clear",
+   "title": "Caught in his own mirror",
+   "text": "At 18:05 Bell is in his own picture, alone in the hall of mirrors.",
+   "pairs": [
+    [
+     [
+      "negatives.mirror"
+     ],
+     [
+      "vanish.gone",
+      "v-tom.fair"
+     ]
+    ]
+   ],
+   "clears": [
+    "tom"
+   ],
+   "hint": "Look at every frame, not just the coat."
+  },
+  {
+   "id": "f-tape",
+   "title": "The gate tape",
+   "text": "Brandt signed out the east gate camera tape the next morning and never returned it.",
+   "pairs": [
+    [
+     [
+      "tapes.gate"
+     ],
+     [
+      "tapes.back",
+      "vanish.gone"
+     ]
+    ]
+   ],
+   "inside": {
+    "brandt": 2
+   },
+   "hint": "Evidence tapes are signed for.",
+   "art": "fair-gate"
+  },
+  {
+   "id": "f-teacher",
+   "title": "Marked CRANK",
+   "text": "A Skerry teacher rang in February 2020 about a girl who calls herself Pip. Brandt wrote CRANK.",
+   "pairs": [
+    [
+     [
+      "calls.teacher"
+     ],
+     [
+      "register.lily",
+      "vanish.gone"
+     ]
+    ]
+   ],
+   "inside": {
+    "brandt": 3
+   },
+   "w": {
+    "miriam": {
+     "opportunity": 1
+    }
+   },
+   "big": true,
+   "hint": "Somebody rang the incident room about a new girl.",
+   "art": "cottage"
+  },
+  {
+   "id": "f-cut",
+   "title": "His share of the ransom",
+   "text": "Brandt banked 20,000 marked M.H. the day after the drop. He told Mark when the police would be watching the front.",
+   "pairs": [
+    [
+     [
+      "brandtbank.cash"
+     ],
+     [
+      "drop.time",
+      "drop.empty"
+     ]
+    ]
+   ],
+   "inside": {
+    "brandt": 3
+   },
+   "hint": "Who knew the drop time, and who came into money?",
+   "art": "drop"
+  }
+ ],
+ "remarks": [
+  {
+   "pairs": [
+    [
+     [
+      "drawing.house"
+     ],
+     [
+      "register.lily"
+     ]
+    ]
+   ],
+   "text": "There is a lighthouse at Skerry, chief."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "ransom.thumb"
+     ],
+     [
+      "drop.left"
+     ]
+    ]
+   ],
+   "text": "Nobody ran that print at the time."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "posters.photo"
+     ],
+     [
+      "vanish.coat"
+     ]
+    ]
+   ],
+   "text": "The photograph shows the coat she wore that night."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "v-miriam.move"
+     ],
+     [
+      "register.lily"
+     ]
+    ]
+   ],
+   "text": "She moved to Skerry that January."
+  }
+ ],
+ "reacts": {
+  "daniel": {
+   "x-daniel-money": "I needed the money. I did not need it like that.",
+   "x-daniel-clear": "Three hundred people. Yes.",
+   "x-alive": "Alive? Do not say that to me unless you are sure."
+  },
+  "mark": {
+   "x-mark-note": "All right. I sent it. She was already gone. I thought, somebody should get something.",
+   "x-mark-clear": "There. I never touched her."
+  },
+  "sofia": {
+   "x-sofia-hand": "Nine minutes. I had nine minutes of fighting with a boy on the phone.",
+   "x-sofia-clear": "I have hated myself for nine minutes for six years."
+  },
+  "petr": {
+   "x-petr-scarf": "That scarf was a boy's. Nobody asked his mother.",
+   "x-petr-clear": "Fourteen rides. My arm still remembers."
+  },
+  "gail": {
+   "x-gail-threat": "I meant his yard. I meant his precious boats.",
+   "x-gail-clear": "I was seasick. Ask the purser."
+  },
+  "tom": {
+   "x-tom-film": "I was saving them for an anniversary piece. God help me.",
+   "x-tom-clear": "I forgot I was in that one."
+  },
+  "miriam": {
+   "x-alive": "Lots of children have weak chests.",
+   "x-lily": "Lily is my daughter. You will not say she is not.",
+   "x-posters": "The shop clock must be wrong.",
+   "x-present": "A slip of the tongue.",
+   "x-button": "I found it. I find things.",
+   "x-print": "She wanted to write to someone. I let her draw.",
+   "x-notyet": "Half this town owns a green coat.",
+   "f-teacher": "Teachers hear all sorts."
+  }
+ },
+ "reactGives": {},
+ "places": [
+  {
+   "id": "fair",
+   "name": "The Winter Fair",
+   "when": "Police negatives, 14 December 2019",
+   "day": 1,
+   "views": [
+    {
+     "id": "fair",
+     "name": "Whole ground",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 25,
+       "y": 46,
+       "w": 24,
+       "h": 30,
+       "text": "",
+       "go": "fair-horse"
+      },
+      {
+       "id": "go2",
+       "x": 77,
+       "y": 32,
+       "w": 22,
+       "h": 40,
+       "text": "",
+       "go": "fair-gate"
+      }
+     ]
+    },
+    {
+     "id": "fair-horse",
+     "name": "The white horse",
+     "spots": [
+      {
+       "id": "mitten",
+       "x": 44,
+       "y": 61,
+       "w": 23,
+       "h": 27,
+       "text": "One blue mitten on the floor by the white horse. The horse faces the east side."
+      }
+     ]
+    },
+    {
+     "id": "fair-gate",
+     "name": "East gate",
+     "spots": [
+      {
+       "id": "cam",
+       "x": 61,
+       "y": 9,
+       "w": 15,
+       "h": 18,
+       "text": "A camera looks straight down at the east gate."
+      },
+      {
+       "id": "post",
+       "x": 60,
+       "y": 40,
+       "w": 14,
+       "h": 26,
+       "text": "A post with a MISSING poster already taped to it, dry, though it rained from five."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "room",
+   "name": "Pippa's room",
+   "when": "Her mother has not changed it",
+   "day": 1,
+   "views": [
+    {
+     "id": "room",
+     "name": "Whole room",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 19,
+       "y": 35,
+       "w": 23,
+       "h": 18,
+       "text": "",
+       "go": "room-desk"
+      },
+      {
+       "id": "bed",
+       "x": 60,
+       "y": 44,
+       "w": 28,
+       "h": 18,
+       "text": "A bed made up with clean sheets. Somebody changes them every week."
+      }
+     ]
+    },
+    {
+     "id": "room-desk",
+     "name": "Her desk",
+     "spots": [
+      {
+       "id": "crayons",
+       "x": 25,
+       "y": 33,
+       "w": 36,
+       "h": 20,
+       "text": "Drawings of boats. She drew every roof red and every door yellow."
+      },
+      {
+       "id": "inhaler",
+       "x": 62,
+       "y": 32,
+       "w": 14,
+       "h": 23,
+       "text": "A spare inhaler, Verrolin 40, long out of date."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "name": "The bandstand",
+   "when": "Police negatives, 20 December 2019",
+   "day": 1,
+   "needs": [
+    "doc:drop"
+   ],
+   "views": [
+    {
+     "id": "drop",
+     "name": "The bandstand",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 43,
+       "y": 47,
+       "w": 22,
+       "h": 26,
+       "text": "",
+       "go": "drop-locker"
+      }
+     ]
+    },
+    {
+     "id": "drop-locker",
+     "name": "The locker",
+     "spots": [
+      {
+       "id": "hatch",
+       "x": 40,
+       "y": 53,
+       "w": 26,
+       "h": 43,
+       "text": "A hatch at the back of the locker, opened from the dark side. Cigarette ends below it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sickbay",
+   "name": "The old sick bay",
+   "when": "Harbourgate Primary",
+   "day": 3,
+   "needs": [
+    "x-posters",
+    "x-alive"
+   ],
+   "views": [
+    {
+     "id": "sickbay",
+     "name": "The room",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 55,
+       "y": 17,
+       "w": 20,
+       "h": 37,
+       "text": "",
+       "go": "sickbay-tin"
+      }
+     ]
+    },
+    {
+     "id": "sickbay-tin",
+     "name": "The cabinet",
+     "spots": [
+      {
+       "id": "tin",
+       "x": 30,
+       "y": 29,
+       "w": 24,
+       "h": 28,
+       "text": "A small tin. Inside, a brass anchor button on blue thread.",
+       "doc": "button"
+      },
+      {
+       "id": "photo",
+       "x": 60,
+       "y": 23,
+       "w": 16,
+       "h": 29,
+       "text": "A framed photograph of a little girl, turned to face the wall."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage",
+   "name": "The cottage at Skerry",
+   "when": "You drive up yourself",
+   "day": 4,
+   "needs": [
+    "x-lily",
+    "x-alive"
+   ],
+   "guide": "lomax",
+   "views": [
+    {
+     "id": "cottage",
+     "name": "From the lane",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 38,
+       "y": 43,
+       "w": 14,
+       "h": 35,
+       "text": "",
+       "go": "cottage-door"
+      }
+     ]
+    },
+    {
+     "id": "cottage-door",
+     "name": "Through the window",
+     "spots": [
+      {
+       "id": "marks",
+       "x": 31,
+       "y": 29,
+       "w": 14,
+       "h": 24,
+       "text": "Height marks on a door frame. The first is dated January 2020. The last is last week."
+      },
+      {
+       "id": "cases",
+       "x": 50,
+       "y": 56,
+       "w": 21,
+       "h": 29,
+       "text": "Two suitcases, packed and standing by the door."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "team": {
+  "rusk": {
+   "name": "Det. Mateo Rusk",
+   "role": "Your junior detective. Fast. Too fast.",
+   "calls": "boss",
+   "look": "team/rusk",
+   "voice": {
+    "f": 142,
+    "v": 1
+   }
+  },
+  "lomax": {
+   "name": "Officer Bea Lomax",
+   "role": "Patrol. Careful. Misses nothing.",
+   "calls": "chief",
+   "look": "team/lomax",
+   "voice": {
+    "f": 172,
+    "v": 2
+   }
+  },
+  "ines": {
+   "name": "Ines Quill",
+   "role": "Lab examiner, basement",
+   "calls": "boss",
+   "look": "team/ines",
+   "voice": {
+    "f": 230,
+    "v": 0
+   }
+  },
+  "drv": {
+   "name": "Dr. Ilse Vantongeren",
+   "role": "Medical examiner",
+   "calls": "detective",
+   "look": "team/drv",
+   "voice": {
+    "f": 160,
+    "v": 4
+   }
+  },
+  "sandoval": {
+   "name": "Claire Sandoval",
+   "role": "Prosecutor. She has to win it.",
+   "calls": "chief",
+   "look": "team/sandoval",
+   "voice": {
+    "f": 186,
+    "v": 3
+   }
+  },
+  "brandt": {
+   "name": "DS Neil Brandt",
+   "role": "Led the first search",
+   "look": "team/brandt",
+   "voice": {
+    "f": 106,
+    "v": 3
+   }
+  },
+  "ashe": {
+   "name": "PC June Ashe",
+   "role": "Family liaison, then and now",
+   "look": "team/ashe",
+   "voice": {
+    "f": 204,
+    "v": 1
+   }
+  }
+ },
+ "theories": [
+  {
+   "id": "t-drv1",
+   "who": "drv",
+   "greet": [
+    "Detective. About the inhaler."
+   ],
+   "say": [
+    "A child with that chest does not last a winter without Verrolin. If she is alive, someone is buying it.",
+    "It is rare enough that a chemist remembers every box."
+   ],
+   "cites": [
+    "vanish.inhaler"
+   ],
+   "sound": true,
+   "yes": "Then let us find the chemist.",
+   "no": "Very well. I will pretend I did not hope."
+  },
+  {
+   "id": "t-rusk1",
+   "who": "rusk",
+   "greet": [
+    "Boss! It is the carousel man."
+   ],
+   "say": [
+    "He has a record. He had a scarf. Carousel men, boss."
+   ],
+   "cites": [
+    "v-petr.saw"
+   ],
+   "sound": false,
+   "yes": "Bringing the cuffs!",
+   "no": "Copper wire is not children. Right.",
+   "fallout": [
+    "Chief, Novak's whole fair is outside our door with a brass band."
+   ]
+  },
+  {
+   "id": "t-lomax1",
+   "who": "lomax",
+   "greet": [
+    "Chief. The posters."
+   ],
+   "say": [
+    "I was a probationer that night. Those posters were on every post by seven.",
+    "Nobody prints five hundred posters in an hour in this town."
+   ],
+   "cites": [
+    "vanish.gone",
+    "vanish.called"
+   ],
+   "gives": [
+    "posters"
+   ],
+   "sound": true,
+   "yes": "I will find the order book.",
+   "no": "As you like, chief. It still bothers me."
+  },
+  {
+   "id": "t-sandoval1",
+   "who": "sandoval",
+   "greet": [
+    "Claire Sandoval. The father files on Friday."
+   ],
+   "say": [
+    "A ransom and no child. In law that is a murder. Stop looking for a living girl."
+   ],
+   "cites": [
+    "drop.empty"
+   ],
+   "sound": false,
+   "yes": "I will draft it as a death.",
+   "no": "Then bring me a living fact, not a crayon.",
+   "fallout": [
+    "It is Claire. You let me tell a judge she is dead. I will not do that twice."
+   ]
+  },
+  {
+   "id": "t-ines1",
+   "who": "ines",
+   "greet": [
+    "Boss. The drawing."
+   ],
+   "say": [
+    "New crayons, new paper. This was drawn this month, by an older child, and an adult sealed it. The flap has a thumb."
+   ],
+   "cites": [
+    "drawing.signed"
+   ],
+   "gives": [
+    "envelope"
+   ],
+   "sound": true,
+   "yes": "I will lift it properly.",
+   "no": "It is not going anywhere."
+  },
+  {
+   "id": "t-rusk2",
+   "who": "rusk",
+   "greet": [
+    "Boss. Uncle."
+   ],
+   "say": [
+    "He wrote the ransom note. Note equals kidnap. Done."
+   ],
+   "cites": [
+    "ransom.paper",
+    "slips.paid"
+   ],
+   "sound": false,
+   "yes": "Booking him!",
+   "no": "A man can rob a family that is already robbed. Ugh.",
+   "fallout": [
+    "The betting shop stamps put him at a counter all evening, chief."
+   ]
+  },
+  {
+   "id": "t-lomax2",
+   "who": "lomax",
+   "greet": [
+    "Chief. Skerry."
+   ],
+   "say": [
+    "Striped lighthouse, north coast. There is only one, and it is at Skerry. Somebody moved there that January."
+   ],
+   "cites": [
+    "drawing.house",
+    "register.lily"
+   ],
+   "sound": true,
+   "x": "x-lily",
+   "yes": "I will ring the school quietly.",
+   "no": "It is a long drive to be wrong."
+  },
+  {
+   "id": "t-sandoval2",
+   "who": "sandoval",
+   "greet": [
+    "Brandt says it is the father."
+   ],
+   "say": [
+    "He says the money tells you everything, and I should sign today."
+   ],
+   "cites": [
+    "insurance.policy"
+   ],
+   "sound": false,
+   "yes": "Drafting.",
+   "no": "Money is a reason, not a deed. Noted.",
+   "fallout": [
+    "The father was on a stage in front of three hundred people. We look like fools."
+   ]
+  },
+  {
+   "id": "t-rusk3",
+   "who": "rusk",
+   "greet": [
+    "Boss. I have a real one."
+   ],
+   "say": [
+    "Whoever took her did not want money. No demand came from them. The note was someone else."
+   ],
+   "cites": [
+    "ransom.paper",
+    "drop.empty"
+   ],
+   "sound": true,
+   "trust": true,
+   "yes": "So we want somebody who wants a child.",
+   "no": "Okay. Think about it, though."
+  },
+  {
+   "id": "t-sandoval3",
+   "who": "sandoval",
+   "greet": [
+    "It is Friday. I stand up at noon."
+   ],
+   "say": [
+    "Give me two or three things nobody can explain away. One that says why, one that says when, or one they touched."
+   ],
+   "cites": [],
+   "speech": true,
+   "yes": "I will stall the judge.",
+   "no": "I will stall the judge."
+  }
+ ],
+ "decoys": [
+  {
+   "id": "d-policy",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "insurance.claim"
+     ],
+     [
+      "drawing.signed"
+     ]
+    ]
+   ],
+   "say": "Father wants her dead on paper. Done.",
+   "no": "Wanting it to end is not ending it.",
+   "fallout": [
+    "The claim form was filled in by her mother's solicitor too, chief."
+   ]
+  },
+  {
+   "id": "d-sofia",
+   "who": "lomax",
+   "pairs": [
+    [
+     [
+      "statements.nanny"
+     ],
+     [
+      "vanish.called"
+     ]
+    ]
+   ],
+   "say": "She raised the alarm late.",
+   "no": "Fifteen minutes of looking first. Fair.",
+   "fallout": [
+    "Any parent looks before they ring, chief."
+   ]
+  },
+  {
+   "id": "d-petr",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "ride.record"
+     ],
+     [
+      "vanish.gone"
+     ]
+    ]
+   ],
+   "say": "Record plus fair. Arrest.",
+   "no": "A twenty year old theft. Okay.",
+   "fallout": [
+    "The union has a lawyer, boss."
+   ]
+  },
+  {
+   "id": "d-gail",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "letter.threat"
+     ],
+     [
+      "ransom.note"
+     ]
+    ]
+   ],
+   "say": "Angry letter, angry note.",
+   "no": "She types. The note was glued.",
+   "fallout": [
+    "She was at sea, boss."
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "j-drop",
+   "who": "lomax",
+   "label": "Pull the ransom drop log",
+   "docs": [
+    "drop"
+   ],
+   "done": [
+    "Found it, chief. The police watched the front only."
+   ]
+  },
+  {
+   "id": "j-envelope",
+   "who": "ines",
+   "label": "Examine the envelope",
+   "docs": [
+    "envelope"
+   ],
+   "done": [
+    "A thumb, boss. A lovely one."
+   ]
+  },
+  {
+   "id": "j-posters",
+   "who": "lomax",
+   "label": "Find the print shop order book",
+   "docs": [
+    "posters"
+   ],
+   "day": 2,
+   "needs": [
+    "heard:v-miriam.home"
+   ],
+   "done": [
+    "Quay Copy never throws anything out. Read the time, chief."
+   ]
+  },
+  {
+   "id": "j-insurance",
+   "who": "sandoval",
+   "label": "Warrant: Hale Boats accounts",
+   "docs": [
+    "insurance"
+   ],
+   "needs": [
+    "heard:v-daniel.money"
+   ],
+   "done": [
+    "Signed. He did not mention the policy."
+   ]
+  },
+  {
+   "id": "j-speech",
+   "who": "lomax",
+   "label": "Ask the Echo for the opening photo",
+   "docs": [
+    "speech"
+   ],
+   "needs": [
+    "heard:v-daniel.where"
+   ],
+   "done": [
+    "From the archive, chief."
+   ]
+  },
+  {
+   "id": "j-slips",
+   "who": "rusk",
+   "label": "Collect the betting slips",
+   "docs": [
+    "slips"
+   ],
+   "needs": [
+    "heard:v-mark.night"
+   ],
+   "done": [
+    "Boss! The bookie keeps everything. Especially debts."
+   ]
+  },
+  {
+   "id": "j-cctv",
+   "who": "ines",
+   "label": "Clean up the toilet block camera",
+   "docs": [
+    "cctv"
+   ],
+   "needs": [
+    "heard:v-sofia.hand"
+   ],
+   "done": [
+    "I got the clock readable, boss."
+   ]
+  },
+  {
+   "id": "j-ride",
+   "who": "lomax",
+   "label": "Get the carousel log",
+   "docs": [
+    "ride"
+   ],
+   "needs": [
+    "heard:v-petr.saw"
+   ],
+   "done": [
+    "His daughter kept the logs. Neat as a pin."
+   ]
+  },
+  {
+   "id": "j-letter",
+   "who": "lomax",
+   "label": "Get the letter and the ferry list",
+   "docs": [
+    "letter"
+   ],
+   "needs": [
+    "heard:v-gail.letter"
+   ],
+   "done": [
+    "Both, chief."
+   ]
+  },
+  {
+   "id": "j-negatives",
+   "who": "sandoval",
+   "label": "Warrant: Bell's darkroom",
+   "docs": [
+    "negatives"
+   ],
+   "day": 3,
+   "needs": [
+    "heard:v-tom.film"
+   ],
+   "done": [
+    "He cried. Then he showed us the drawer."
+   ]
+  },
+  {
+   "id": "j-death",
+   "who": "drv",
+   "label": "Check the 2018 records on Lily Cole",
+   "docs": [
+    "death"
+   ],
+   "day": 3,
+   "needs": [
+    "doc:register",
+    "heard:v-miriam.move"
+   ],
+   "done": [
+    "I signed that certificate myself, detective. I had forgotten."
+   ]
+  },
+  {
+   "id": "j-register",
+   "who": "lomax",
+   "label": "Ask Skerry school for its register",
+   "docs": [
+    "register"
+   ],
+   "day": 3,
+   "needs": [
+    "doc:drawing"
+   ],
+   "done": [
+    "A quiet call, chief. One new girl in January 2020."
+   ]
+  },
+  {
+   "id": "j-pharmacy",
+   "who": "drv",
+   "label": "Trace Verrolin 40 on the north coast",
+   "docs": [
+    "pharmacy"
+   ],
+   "day": 3,
+   "needs": [
+    "doc:drawing"
+   ],
+   "done": [
+    "One chemist. One patient. Every month."
+   ]
+  },
+  {
+   "id": "j-button",
+   "who": "rusk",
+   "label": "Open the old sick bay cabinet",
+   "docs": [
+    "button"
+   ],
+   "day": 3,
+   "needs": [
+    "x-posters",
+    "x-alive"
+   ],
+   "done": [
+    "Boss. There is a tin. I think you should see it."
+   ]
+  },
+  {
+   "id": "j-tapes",
+   "who": "lomax",
+   "label": "Check the evidence tape register",
+   "docs": [
+    "tapes"
+   ],
+   "day": 2,
+   "done": [
+    "One line, chief. Read who signed."
+   ]
+  },
+  {
+   "id": "j-calls",
+   "who": "lomax",
+   "label": "Read the old call sheets",
+   "docs": [
+    "calls"
+   ],
+   "day": 3,
+   "needs": [
+    "doc:tapes",
+    "doc:register"
+   ],
+   "done": [
+    "Chief... sit down for this one."
+   ]
+  },
+  {
+   "id": "j-bank",
+   "who": "sandoval",
+   "label": "Warrant: Brandt's bank",
+   "docs": [
+    "brandtbank"
+   ],
+   "day": 3,
+   "needs": [
+    "f-teacher",
+    "f-tape",
+    "x-mark-note"
+   ],
+   "done": [
+    "A judge signed it at midnight. She did not ask why."
+   ]
+  }
+ ],
+ "bring": {
+  "label": "Bring in",
+  "who": "lomax",
+  "done": "Chief, {name} is downstairs. I'll send them up next."
+ },
+ "inside": {
+  "need": 3,
+  "pieces": 2,
+  "right": [
+   "brandt"
+  ],
+  "people": [
+   "brandt",
+   "ashe",
+   "drv"
+  ],
+  "extra": {},
+  "yes": {
+   "brandt": "Internal Affairs reads it all. \"Brandt,\" she says. \"We'll take it from here.\""
+  },
+  "no": "\"This doesn't say what you think it says,\" says Internal Affairs.",
+  "weak": "\"I need two things, in writing, with a name on them.\"",
+  "name": "Ruth Amory",
+  "role": "Internal Affairs",
+  "look": "team/amory",
+  "voice": {
+   "f": 160,
+   "v": 4
+  },
+  "intro": "Somebody in the police helped this case go cold. Internal Affairs wants a name and two things in writing."
+ },
+ "texts": {
+  "1": [
+   [
+    1,
+    "rusk",
+    "boss the mum has kept the porch light on for six years"
+   ],
+   [
+    3,
+    "ashe",
+    "Please do not promise her anything. I have watched people promise her things."
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "unknown",
+    "She is happy. Why would you want to spoil that?"
+   ],
+   [
+    4,
+    "rusk",
+    "the search lady is so nice. she knows everyone"
+   ]
+  ],
+  "3": [
+   [
+    2,
+    "brandt",
+    "I ran that search. Do not make me read about it in the paper."
+   ],
+   [
+    4,
+    "unknown",
+    "Please stop. Please."
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "lomax",
+    "Chief, Skerry constable says a car was being loaded last night."
+   ],
+   [
+    3,
+    "unknown",
+    "There is a ferry on Friday."
+   ]
+  ],
+  "5": [
+   [
+    0,
+    "lomax",
+    "It is Friday, chief."
+   ],
+   [
+    2,
+    "ashe",
+    "Her mother is on the courthouse steps. She is holding the drawing."
+   ]
+  ]
+ },
+ "handover": [
+  {
+   "who": "lomax",
+   "say": [
+    "Morning, chief. Harbourgate. A girl of seven, gone from a winter fair six years ago.",
+    "Her mother had a drawing in the post on Monday. Her father goes to court on Friday to have her declared dead."
+   ],
+   "img": "drawing",
+   "alt": "A child's crayon drawing of a striped lighthouse.",
+   "docs": [
+    "drawing"
+   ]
+  },
+  {
+   "who": "brandt",
+   "say": [
+    "Brandt. I led the search. I slept in my car for a week, so do not look at me like that.",
+    "Pippa Hale, carousel, five past six. Blue coat. We never found a hair."
+   ],
+   "img": "fair",
+   "alt": "A winter fairground at night.",
+   "docs": [
+    "vanish"
+   ]
+  },
+  {
+   "who": "brandt",
+   "title": "The money",
+   "say": [
+    "Two days on, a note. Two hundred thousand in a locker. We watched it. Somebody still got it.",
+    "No child. You know what that means. Let the man bury her."
+   ],
+   "docs": [
+    "ransom"
+   ]
+  },
+  {
+   "who": "ashe",
+   "title": "The family",
+   "say": [
+    "June Ashe, family liaison. The drawing has a yellow door. She always drew yellow doors.",
+    "I never told a soul that. Question the sergeant, or wait. The computer knows Harbourgate and the coast."
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "id": "rosa",
+   "day": 1,
+   "name": "Rosa Quint",
+   "role": "Sells balloons",
+   "look": "case03/cast/rosa",
+   "kind": "real",
+   "voice": {
+    "f": 190,
+    "v": 4
+   },
+   "greet": [
+    "Rosa. Balloons. I was at the east gate that night.",
+    "I told a sergeant. He wrote nothing down."
+   ],
+   "lines": [
+    {
+     "id": "green",
+     "text": "A woman in a green raincoat walked her out. The girl was not crying.",
+     "ask": "Walking nicely. Holding hands. Like they knew each other."
+    },
+    {
+     "id": "coat",
+     "text": "She did up the top button of the blue coat for her.",
+     "ask": "Only three buttons to do. One was already gone, maybe."
+    }
+   ],
+   "gives": [],
+   "yes": "Six years. Thank you.",
+   "no": "He did not write it down either.",
+   "right": "A woman she knew, in a green coat.",
+   "missed": [
+    "Chief, the balloon seller saw her leave. We showed her the door."
+   ]
+  },
+  {
+   "id": "orb",
+   "day": 1,
+   "name": "Madame Orb",
+   "role": "Medium",
+   "look": "case03/cast/orb",
+   "kind": "fake",
+   "voice": {
+    "f": 176,
+    "v": 5
+   },
+   "greet": [
+    "The child speaks to me. From the water."
+   ],
+   "lines": [
+    {
+     "id": "sea",
+     "text": "She is beneath the harbour. She has been there since that night.",
+     "ask": "Beneath. Cold. The crystal is very clear."
+    }
+   ],
+   "breaks": [
+    "drawing.signed",
+    "web-orb.show"
+   ],
+   "crack": [
+    "She drew a picture last week? The spirits did not mention crayons."
+   ],
+   "yes": "The spirits thank you.",
+   "no": "A closed mind.",
+   "fallout": [
+    "Chief, Rusk has two divers in the harbour on her say. In December."
+   ]
+  },
+  {
+   "id": "dunn",
+   "day": 2,
+   "name": "Carl Dunn",
+   "role": "Private investigator",
+   "look": "case03/cast/dunn",
+   "kind": "paid",
+   "voice": {
+    "f": 112,
+    "v": 3
+   },
+   "greet": [
+    "Dunn. Private. I have your man. It is Novak."
+   ],
+   "lines": [
+    {
+     "id": "car",
+     "text": "I saw Novak carry a child to his van at ten past six.",
+     "ask": "Over the shoulder. Clear as day. I remember the time."
+    }
+   ],
+   "breaks": [
+    "ride.six",
+    "web-dunn.fee"
+   ],
+   "crack": [
+    "Fourteen rides? Well. A nervous man paid me two hundred to say it.",
+    "Nicotine on his fingers. Asked me not to mention him."
+   ],
+   "cracked": {
+    "id": "nicotine",
+    "text": "A man with nicotine fingers paid an investigator to blame Novak."
+   },
+   "yes": "My invoice is in the post.",
+   "no": "Your loss.",
+   "fallout": [
+    "Chief, Novak was on the horses. Dunn sold us a story."
+   ]
+  },
+  {
+   "id": "amir",
+   "day": 2,
+   "name": "Amir Sadiq",
+   "role": "Coast bus driver",
+   "look": "case03/cast/amir",
+   "kind": "real",
+   "voice": {
+    "f": 128,
+    "v": 2
+   },
+   "greet": [
+    "I drive the Skerry bus. I saw your poster on the news again."
+   ],
+   "lines": [
+    {
+     "id": "pip",
+     "text": "A girl on my bus writes PIP on the window. Her mother tells her to stop.",
+     "ask": "Every time. The mother rubs it out with her sleeve."
+    },
+    {
+     "id": "stop",
+     "text": "They get off at the lighthouse stop.",
+     "ask": "Green raincoat, the mother. Even in summer."
+    }
+   ],
+   "yes": "I have a daughter. I had to come.",
+   "no": "All right. I have a route to run.",
+   "right": "PIP on the window, at the lighthouse stop.",
+   "missed": [
+    "Chief, the bus driver. PIP on a window. We sent him back to his bus."
+   ]
+  },
+  {
+   "id": "kai",
+   "day": 3,
+   "name": "Jade Moor",
+   "role": "Says she is Pippa",
+   "look": "case03/cast/jade",
+   "kind": "fake",
+   "voice": {
+    "f": 236,
+    "v": 1
+   },
+   "greet": [
+    "It is me. I am Pippa. I came home."
+   ],
+   "lines": [
+    {
+     "id": "chest",
+     "text": "I never had any trouble with my chest. I do cross country.",
+     "ask": "County champion. No puffers. Never."
+    },
+    {
+     "id": "age",
+     "text": "I am thirteen.",
+     "ask": "Nearly. In a way."
+    }
+   ],
+   "breaks": [
+    "vanish.inhaler",
+    "web-jade.page"
+   ],
+   "crack": [
+    "...I saw the reward on the internet. I am nineteen."
+   ],
+   "yes": "Can I see my room?",
+   "no": "Cold.",
+   "fallout": [
+    "Chief, you let me ring the mother. Please never let me do that again."
+   ]
+  },
+  {
+   "id": "edie",
+   "day": 3,
+   "name": "Edie Crane",
+   "role": "Skerry teacher",
+   "look": "case01/cast/crane",
+   "kind": "real",
+   "voice": {
+    "f": 182,
+    "v": 4
+   },
+   "greet": [
+    "I taught at Skerry. I rang your incident room in 2020.",
+    "A man told me to stop wasting police time."
+   ],
+   "lines": [
+    {
+     "id": "first",
+     "text": "Her first week she said: my name is Pip, not Lily. Then she cried.",
+     "ask": "Her mother said it was a pet name for a pretend friend."
+    },
+    {
+     "id": "door",
+     "text": "She draws every door yellow.",
+     "ask": "Every one. I used to run out of yellow."
+    }
+   ],
+   "yes": "Bless you. I have kept one of her pictures.",
+   "no": "Then I will not trouble you again.",
+   "right": "A teacher rang six years ago. Who took that call?",
+   "missed": [
+    "Chief, the teacher. She kept the pictures. She has gone home."
+   ]
+  },
+  {
+   "id": "vince",
+   "day": 4,
+   "name": "Vince Lowe",
+   "role": "Has a photograph",
+   "look": "case03/cast/vince",
+   "kind": "paid",
+   "voice": {
+    "f": 140,
+    "v": 3
+   },
+   "greet": [
+    "Sergeant... a friend asked me to bring this. The nanny, handing a kid into a car."
+   ],
+   "lines": [
+    {
+     "id": "time",
+     "text": "Taken at five past six, by the toilets.",
+     "ask": "Five past. My friend was very exact."
+    }
+   ],
+   "breaks": [
+    "cctv.woman",
+    "web-vince.court"
+   ],
+   "crack": [
+    "The camera has her alone? Then the picture is... of someone else.",
+    "A police sergeant gave me fifty to walk it in."
+   ],
+   "cracked": {
+    "id": "sergeant",
+    "text": "A police sergeant paid a man to bring a photograph blaming the nanny."
+   },
+   "yes": "Job done, then.",
+   "no": "Suit yourself.",
+   "fallout": [
+    "It is Claire. That photograph is of a woman in Spain. Who gave it to you?"
+   ]
+  },
+  {
+   "id": "nan",
+   "day": 4,
+   "name": "Ida Brook",
+   "role": "Lives by the lighthouse",
+   "look": "case03/cast/ida",
+   "kind": "real",
+   "voice": {
+    "f": 170,
+    "v": 2
+   },
+   "greet": [
+    "I live across from the yellow door at Skerry."
+   ],
+   "lines": [
+    {
+     "id": "car",
+     "text": "She has been loading the car two nights. The girl does not want to go.",
+     "ask": "Crying on the step. The mother saying: on Friday, on the boat."
+    }
+   ],
+   "yes": "Be quick, won't you.",
+   "no": "Then God help that child.",
+   "right": "They leave on Friday, by boat.",
+   "missed": [
+    "Chief, the neighbour. She says there are suitcases. We turned her away."
+   ]
+  },
+  {
+   "id": "rex",
+   "day": 5,
+   "name": "Rex Hollow",
+   "role": "Brings a confession",
+   "look": "case03/cast/rex",
+   "kind": "paid",
+   "voice": {
+    "f": 132,
+    "v": 3
+   },
+   "greet": [
+    "Signed confession. From Daniel Hale. He wants it over."
+   ],
+   "lines": [
+    {
+     "id": "letter",
+     "text": "It says: I, Daniel Hale, took my own daughter from the carousel at five past six.",
+     "ask": "Signed and dated, Detective."
+    }
+   ],
+   "breaks": [
+    "speech.clock",
+    "speech.man",
+    "web-rex.firm"
+   ],
+   "crack": [
+    "He was on a stage? Then somebody wants this finished before noon more than you do.",
+    "A woman in green gave me the envelope at the ferry office."
+   ],
+   "cracked": {
+    "id": "green",
+    "text": "A woman in a green coat paid to have a false confession delivered from the ferry office."
+   },
+   "yes": "Wise.",
+   "no": "As you like.",
+   "fallout": [
+    "It is Claire. He was at a microphone. Who gave you this?"
+   ]
+  }
+ ],
+ "tipReplies": {
+  "intro": "Tap anything they say to ask about it. Look them up. Then take the tip, or throw it out.",
+  "accept": "Take it",
+  "refuse": "Throw it out",
+  "hold": "Come back tomorrow",
+  "look": "Look it up",
+  "prove": "Show them proof",
+  "good": "Good call, chief. That one was made up.",
+  "goodpaid": "They were paid to say it, chief. Somebody out there is worried about you.",
+  "real": "That one's real, chief.",
+  "held": "We told them to come back tomorrow, chief.",
+  "miss": [
+   "That doesn't say I'm lying.",
+   "So what has that got to do with me?",
+   "You are mixing me up with somebody else."
+  ],
+  "out": "I don't have to sit here for this.",
+  "fee": "The Bureau pays ${n} for a day well spent."
+ },
+ "web": [
+  {
+   "id": "skerry",
+   "term": "Skerry",
+   "title": "Skerry",
+   "src": "Coast guide",
+   "lines": [
+    {
+     "id": "s",
+     "text": "Fishing village, north coast. Red and white lighthouse, 1871. One school, one chemist."
+    }
+   ],
+   "also": [
+    "lighthouse"
+   ]
+  },
+  {
+   "id": "verrolin",
+   "term": "Verrolin",
+   "title": "Verrolin 40",
+   "src": "Medicine register",
+   "lines": [
+    {
+     "id": "v",
+     "text": "Rare inhaler. Dispensed to fewer than forty children in the country."
+    }
+   ]
+  },
+  {
+   "id": "miriam",
+   "term": "Miriam Cole",
+   "title": "Miriam Cole",
+   "src": "Nursing register",
+   "lines": [
+    {
+     "id": "m",
+     "text": "School nurse, Harbourgate, 2011 to 2020. No current post listed."
+    }
+   ],
+   "needs": [
+    "met:miriam"
+   ]
+  },
+  {
+   "id": "daniel",
+   "term": "Daniel Hale",
+   "title": "Daniel Hale",
+   "src": "Company pages",
+   "lines": [
+    {
+     "id": "d",
+     "text": "Director of Hale Boats, Harbourgate."
+    }
+   ]
+  },
+  {
+   "id": "mark",
+   "term": "Mark Hale",
+   "title": "Mark Hale",
+   "src": "Court list",
+   "lines": [
+    {
+     "id": "c",
+     "text": "Two judgments for gambling debts, 2018 and 2019."
+    }
+   ]
+  },
+  {
+   "id": "sofia",
+   "term": "Sofia Lind",
+   "title": "Sofia Lind",
+   "src": "Agency page",
+   "lines": [
+    {
+     "id": "a",
+     "text": "Registered child carer until 2020."
+    }
+   ]
+  },
+  {
+   "id": "petr",
+   "term": "Petr Novak",
+   "title": "Petr Novak",
+   "src": "Showmen's guild",
+   "lines": [
+    {
+     "id": "g",
+     "text": "Carousel operator, member since 1998."
+    }
+   ]
+  },
+  {
+   "id": "gail",
+   "term": "Gail Fenton",
+   "title": "Gail Fenton",
+   "src": "Tribunal record",
+   "lines": [
+    {
+     "id": "t",
+     "text": "Claim against Hale Boats for unfair dismissal, 2019. Lost."
+    }
+   ]
+  },
+  {
+   "id": "tom",
+   "term": "Tom Bell",
+   "title": "Tom Bell",
+   "src": "Harbourgate Echo",
+   "lines": [
+    {
+     "id": "e",
+     "text": "Staff photographer. Winner, regional press award 2018."
+    }
+   ]
+  },
+  {
+   "id": "rosa",
+   "term": "Rosa Quint",
+   "title": "Rosa Quint",
+   "src": "Market licences",
+   "lines": [
+    {
+     "id": "r",
+     "text": "Street trader licence since 2007. No complaints."
+    }
+   ],
+   "tip": "rosa"
+  },
+  {
+   "id": "orb",
+   "term": "Madame Orb",
+   "title": "Madame Orb",
+   "src": "Pier listing",
+   "lines": [
+    {
+     "id": "show",
+     "text": "Readings £10. Closed Mondays. Previously traded as a window cleaner."
+    }
+   ],
+   "tip": "orb"
+  },
+  {
+   "id": "dunn",
+   "term": "Carl Dunn",
+   "title": "Carl Dunn",
+   "src": "Trading standards",
+   "lines": [
+    {
+     "id": "fee",
+     "text": "No licence. Warned for selling statements to insurers."
+    }
+   ],
+   "tip": "dunn"
+  },
+  {
+   "id": "amir",
+   "term": "Skerry bus",
+   "title": "Coast bus",
+   "src": "Timetable",
+   "lines": [
+    {
+     "id": "b",
+     "text": "Route 7. Driver on the school run since 2016: A. Sadiq."
+    }
+   ],
+   "tip": "amir",
+   "also": [
+    "amir sadiq"
+   ]
+  },
+  {
+   "id": "jade",
+   "term": "Jade Moor",
+   "title": "Jade Moor",
+   "src": "Social page",
+   "lines": [
+    {
+     "id": "page",
+     "text": "Born 2006. Asking friends how to claim a reward."
+    }
+   ],
+   "tip": "kai"
+  },
+  {
+   "id": "edie",
+   "term": "Edie Crane",
+   "title": "Edie Crane",
+   "src": "School newsletter",
+   "lines": [
+    {
+     "id": "n",
+     "text": "Retired after thirty years at Skerry Primary."
+    }
+   ],
+   "tip": "edie"
+  },
+  {
+   "id": "vince",
+   "term": "Vince Lowe",
+   "title": "Vince Lowe",
+   "src": "Court list",
+   "lines": [
+    {
+     "id": "court",
+     "text": "Fined twice for giving false statements."
+    }
+   ],
+   "tip": "vince"
+  },
+  {
+   "id": "ida",
+   "term": "Ida Brook",
+   "title": "Ida Brook",
+   "src": "Electoral roll",
+   "lines": [
+    {
+     "id": "e",
+     "text": "Lives opposite 3 Lamp Row, Skerry."
+    }
+   ],
+   "tip": "nan"
+  },
+  {
+   "id": "rex",
+   "term": "Rex Hollow",
+   "title": "Rex Hollow",
+   "src": "Company register",
+   "lines": [
+    {
+     "id": "firm",
+     "text": "Delivers documents for cash. No questions."
+    }
+   ],
+   "tip": "rex"
+  }
+ ],
+ "computer": {
+  "title": "HARBOURGATE PUBLIC RECORDS",
+  "hint": "Type a name, a place, a medicine. Anything you have read.",
+  "none": [
+   "Nothing under that name.",
+   "No record. Check the spelling.",
+   "The computer thinks about it, and says no."
+  ],
+  "file": "In your own file",
+  "again": "You have this one."
+ },
+ "voice": {
+  "daniel": {
+   "f": 100,
+   "v": 2
+  },
+  "mark": {
+   "f": 126,
+   "v": 1
+  },
+  "sofia": {
+   "f": 215,
+   "v": 2
+  },
+  "petr": {
+   "f": 92,
+   "v": 5
+  },
+  "gail": {
+   "f": 182,
+   "v": 4
+  },
+  "tom": {
+   "f": 138,
+   "v": 0
+  },
+  "miriam": {
+   "f": 196,
+   "v": 5
+  },
+  "rusk": {
+   "f": 142,
+   "v": 1
+  },
+  "lomax": {
+   "f": 172,
+   "v": 2
+  },
+  "ines": {
+   "f": 230,
+   "v": 0
+  },
+  "drv": {
+   "f": 160,
+   "v": 4
+  },
+  "sandoval": {
+   "f": 186,
+   "v": 3
+  },
+  "brandt": {
+   "f": 106,
+   "v": 3
+  },
+  "ashe": {
+   "f": 204,
+   "v": 1
+  }
+ },
+ "days": [
+  {
+   "n": 1,
+   "date": "Mon 8 Dec 2025",
+   "short": "8 Dec 2025",
+   "brief": {
+    "title": "Monday",
+    "lines": [
+     "Harbourgate. Pippa Hale was seven when she vanished from the Winter Fair.",
+     "A drawing arrived this week, signed PIP, AGE 13.",
+     "On Friday at noon a judge declares her dead, and everyone stops looking."
+    ]
+   },
+   "queue": [
+    "handover",
+    "v-daniel",
+    "t-drv1",
+    "v-sofia",
+    "tip-rosa",
+    "t-rusk1",
+    "tip-orb"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "sandoval",
+    "lines": [
+     "Claire Sandoval. A drawing is not a child.",
+     "If she is alive, I want something I can swear to by Friday."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "drawing",
+    "title": "23:30. Your flat.",
+    "lines": [
+     "The telephone rings. No one speaks.",
+     "Far off, a child is humming.",
+     "A woman says \"Go to sleep now,\" and the line goes dead."
+    ]
+   },
+   "next": "Tomorrow: the woman who ran the search."
+  },
+  {
+   "n": 2,
+   "date": "Tue 9 Dec 2025",
+   "short": "9 Dec 2025",
+   "brief": {
+    "title": "Tuesday",
+    "lines": [
+     "The family has heard you are asking questions.",
+     "So has somebody else."
+    ]
+   },
+   "queue": [
+    "v-miriam",
+    "v-mark",
+    "tip-dunn",
+    "t-lomax1",
+    "v-petr",
+    "tip-amir",
+    "t-sandoval1"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "unknown",
+    "lines": [
+     "\"She has a good life,\" says a woman's voice, muffled.",
+     "\"Why can't you leave a good life alone?\""
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "note",
+    "title": "22:10. Your office.",
+    "lines": [
+     "A card is under your door.",
+     "STOP LOOKING. SHE IS LOVED."
+    ]
+   },
+   "next": "Tomorrow: the film that was spoiled."
+  },
+  {
+   "n": 3,
+   "date": "Wed 10 Dec 2025",
+   "short": "10 Dec 2025",
+   "brief": {
+    "title": "Wednesday",
+    "lines": [
+     "Two days left.",
+     "From today, everyone you question leaves a thumbprint."
+    ]
+   },
+   "queue": [
+    "v-gail",
+    "tip-kai",
+    "t-ines1",
+    "v-tom",
+    "tip-edie",
+    "t-rusk2",
+    "t-lomax2"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "brandt",
+    "lines": [
+     "Brandt. You have been in my tape register.",
+     "Careers end like this. I am telling you as a friend."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "cottage",
+    "title": "01:15. The coast road.",
+    "lines": [
+     "Lomax is parked up the lane from a yellow door.",
+     "One upstairs light. A small shape at the window.",
+     "Then the curtain is pulled across."
+    ]
+   },
+   "next": "Tomorrow: somebody is packing."
+  },
+  {
+   "n": 4,
+   "date": "Thu 11 Dec 2025",
+   "short": "11 Dec 2025",
+   "brief": {
+    "title": "Thursday",
+    "lines": [
+     "Brandt has been to the prosecutor.",
+     "Tomorrow is Friday."
+    ]
+   },
+   "queue": [
+    "tip-vince",
+    "v-miriam2",
+    "tip-nan",
+    "t-sandoval2",
+    "t-rusk3"
+   ],
+   "ring": {
+    "after": 2,
+    "who": "ashe",
+    "lines": [
+     "June. Her mother asked me if she should let him sign.",
+     "I did not know what to tell her. Do you?"
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "fair",
+    "title": "20:00. The fairground.",
+    "lines": [
+     "The winter fair is back.",
+     "The carousel goes round with one white horse empty.",
+     "The Friday boat sails at one."
+    ]
+   },
+   "next": "Tomorrow: noon."
+  },
+  {
+   "n": 5,
+   "date": "Fri 12 Dec 2025",
+   "short": "12 Dec 2025",
+   "brief": {
+    "title": "Friday",
+    "lines": [
+     "The court sits at noon. The boat sails at one.",
+     "Whatever you have, it has to be enough."
+    ]
+   },
+   "queue": [
+    "tip-rex",
+    "t-sandoval3"
+   ],
+   "ring": {
+    "after": 0,
+    "who": "unknown",
+    "lines": [
+     "\"We will be gone by tonight,\" the voice says.",
+     "\"She will forget you ever looked.\""
+    ]
+   },
+   "hours": 3,
+   "last": true
+  }
+ ],
+ "court": {
+  "intro": "Claire Sandoval takes one name. Give her up to five things from your record. Two or three hard ones beat five soft ones. If she says no, it costs you.",
+  "open": "You put the folder on the prosecutor's desk. She reads standing up.",
+  "none": "\"There is nothing in here,\" she says.",
+  "need": {
+   "motive": "\"Why would they? You have not told me why.\"",
+   "opportunity": "\"Where were they at five past six?\"",
+   "physical": "\"Give me something a jury can hold.\"",
+   "more": "\"Each of these has an innocent answer. I need something harder.\""
+  },
+  "reject": "\"Not yet.\"",
+  "cleared": "\"Your own file says they could not have. Did you read it?\"",
+  "accept": "She reads it twice. Then she reaches for the telephone.",
+  "yes": "\"Two things I can hold and one name,\" she says. \"Get me that girl.\""
+ },
+ "endings": {
+  "win": {
+   "title": "FOUND",
+   "lines": [
+    "The constable reaches the quay at twelve forty. A green raincoat, two suitcases, and a girl of thirteen holding a crayon box.",
+    "Miriam Cole lost a daughter, and decided the world owed her one. She printed the posters first, so she would be the one leading the search.",
+    "The girl asks if her mum still has the red front door. Nobody told her. She remembered.",
+    "The judge tears up the application. A porch light in Harbourgate goes off for the first time in six years."
+   ]
+  },
+  "wrong": {
+   "title": "THE TRIAL COLLAPSES",
+   "lines": {
+    "daniel": "Three hundred people saw him at a microphone. The jury goes home. The boat sails at one.",
+    "mark": "He is a thief, and the jury can tell a thief from a kidnapper. The boat sails at one.",
+    "sofia": "A camera has her crying alone. The boat sails at one.",
+    "petr": "Fourteen rides without a break. The boat sails at one.",
+    "gail": "The purser remembers her being sick. The boat sails at one.",
+    "tom": "He is in his own mirror. The boat sails at one."
+   },
+   "tail": "Far up the coast, a girl watches the land go, and forgets a little more."
+  },
+  "fired": {
+   "title": "DISMISSED",
+   "lines": [
+    "Three folders, three refusals. Bodnar takes your keys.",
+    "On Friday the judge signs."
+   ]
+  },
+  "late": {
+   "title": "ONE O'CLOCK",
+   "lines": [
+    "The boat's horn sounds at Skerry quay.",
+    "You are not there."
+   ]
+  },
+  "retry": "Go back to this morning. Everything you found stays found.",
+  "inside": {
+   "both": "Brandt hands in his badge without looking at you.",
+   "one": "Brandt hands in his badge without looking at you.",
+   "none": "Nobody asks who took the tape. Brandt retires with a clock and a speech."
+  }
+ },
+ "partner": {
+  "who": "lomax",
+  "ask": "I'm stuck. What would you do?",
+  "broke": "I'd help, boss, but the canteen wants paying first.",
+  "job": "We haven't done this yet, chief: {job}. Send somebody.",
+  "place": "Nobody's properly looked at {place}, chief.",
+  "none": "Who was alone with them, chief? Then look at what they touched.",
+  "search": "Have you typed this into the computer, chief? {term}."
+ },
+ "replies": {
+  "lomax": "On my way, chief.",
+  "rusk": "Already in the car, boss.",
+  "ines": "Give me a minute, boss.",
+  "sandoval": "I will find a judge who owes me one.",
+  "drv": "I have it in a drawer.",
+  "hold": "I'll leave it with you. It's in your phone when you want it.",
+  "no": "Your call. I'll leave it out of the file.",
+  "caught": "Good catch. That one would have sunk you in court.",
+  "none": [
+   "I don't see it, chief. Those two can both be true.",
+   "Maybe I'm tired, boss.",
+   "They don't touch each other. Not yet."
+  ],
+  "known": "We've got that one on record already, chief.",
+  "pushback": "Say what you mean.",
+  "miss": [
+   "What's that got to do with it?",
+   "Is that it? That's your proof?",
+   "You're guessing."
+  ],
+  "out": "I'm done. Talk to somebody else.",
+  "shrug": [
+   "Never seen that before.",
+   "You'd have to ask somebody else."
+  ],
+  "cornered": [
+   "...I want to think about what I say next.",
+   "Where did you get that?"
+  ]
+ },
+ "voices": {
+  "x-alive": "drv",
+  "x-lily": "lomax",
+  "x-posters": "lomax",
+  "x-present": "sandoval",
+  "x-button": "rusk",
+  "x-print": "ines",
+  "x-notyet": "ines"
+ },
+ "prints": {
+  "say": "You think that's the same thumb? Put your name on it and I'll log it, boss.",
+  "no": "Good. Keep looking.",
+  "yes": "Logged. Your signature.",
+  "fallout": [
+   "Boss, that print you signed for. It isn't the same thumb."
+  ]
+ },
+ "guides": {
+  "fair": "lomax",
+  "room": "ashe",
+  "drop": "rusk",
+  "sickbay": "rusk",
+  "cottage": "lomax"
+ },
+ "evening": {
+  "title": "After hours",
+  "text": "The evening is yours. Each place takes an hour.",
+  "done": "You are out of hours. Read the file, give orders, or go home.",
+  "last": "The last evening",
+  "surelast": "Let the clock run out?",
+  "surelasttext": "The boat sails at one. You can still open CHARGE and name someone.",
+  "lies": "Lies you have stamped BELIEVED so far: {n}.",
+  "nolies": "Nothing you have believed so far is a lie."
+ },
+ "cover": "fair",
+ "convict": {
+  "total": 6,
+  "kinds": 2
+ }
+}

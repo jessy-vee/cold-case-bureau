@@ -2,11 +2,11 @@
 // Google Drive shows up on the next refresh. The cache is only the fallback.
 // Voices are fetched after the rest, and a missing one never blocks installing.
 // Bump VERSION when a file is added to or removed from PRECACHE.
-const VERSION = 'ccb-v7';
+const VERSION = 'ccb-v8';
 const TAILWIND = 'https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.js';
 const PRECACHE = [
   './', 'index.html', 'manifest.json', 'css/app.css', 'vendor/gsap.min.js',
-  'cases/case01.json', 'cases/case02.json', 'js/config.js', 'js/ui.js', 'js/prefs.js', 'js/audio.js',
+  'cases/case01.json', 'cases/case02.json', 'cases/case03.json', 'js/config.js', 'js/ui.js', 'js/prefs.js', 'js/audio.js',
   'js/faces.js', 'js/player.js', 'js/assets.js', 'js/art.js', 'js/state.js',
   'js/rules.js', 'js/stage.js', 'js/papers.js', 'js/scenes.js', 'js/phone.js',
   'js/rooms.js', 'js/office.js', 'js/computer.js', 'js/records.js', 'js/court.js',
@@ -37,6 +37,13 @@ const PRECACHE = [
   'assets/case02/cast/mack.webp', 'assets/case02/cast/marek.webp', 'assets/case02/cast/nora.webp', 'assets/case02/cast/olu.webp', 'assets/case02/cast/poole.webp',
   'assets/case02/cast/ross.webp', 'assets/case02/cast/sid.webp', 'assets/case02/cast/simon.webp', 'assets/case02/cast/tomas.webp', 'assets/case02/cast/vic.webp',
   'assets/team/carver.webp', 'assets/team/dawes.webp',
+  'assets/case03/cctv.webp', 'assets/case03/cottage-door.webp', 'assets/case03/cottage.webp', 'assets/case03/drawing.webp', 'assets/case03/drop-locker.webp',
+  'assets/case03/drop.webp', 'assets/case03/fair-gate.webp', 'assets/case03/fair-horse.webp', 'assets/case03/fair.webp', 'assets/case03/negatives.webp',
+  'assets/case03/note.webp', 'assets/case03/room-desk.webp', 'assets/case03/room.webp', 'assets/case03/sickbay-tin.webp', 'assets/case03/sickbay.webp',
+  'assets/case03/stage.webp', 'assets/case03/cast/amir.webp', 'assets/case03/cast/daniel.webp', 'assets/case03/cast/dunn.webp', 'assets/case03/cast/gail.webp',
+  'assets/case03/cast/ida.webp', 'assets/case03/cast/jade.webp', 'assets/case03/cast/mark.webp', 'assets/case03/cast/miriam.webp', 'assets/case03/cast/orb.webp',
+  'assets/case03/cast/petr.webp', 'assets/case03/cast/pippa.webp', 'assets/case03/cast/rex.webp', 'assets/case03/cast/rosa.webp', 'assets/case03/cast/sofia.webp',
+  'assets/case03/cast/tom.webp', 'assets/case03/cast/vince.webp', 'assets/team/ashe.webp', 'assets/team/brandt.webp',
   'icons/apple-touch-icon.png',
 ];
 

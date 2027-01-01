@@ -1,5 +1,10 @@
 {
  "schema": 2,
+ "countdown": {
+  "until": "Friday night",
+  "today": "He rings at nine tonight",
+  "wait": "Wait for nine o'clock"
+ },
  "id": "case02",
  "number": "W-0315",
  "title": "The Lantern Line",

@@ -3,7 +3,7 @@
   const CCB = (window.CCB ??= {});
   Object.assign(CCB, {
     TOTAL_CASES: 10,
-    AVAILABLE_CASES: ['case01', 'case02'], // Add an id once its /cases/<id>.json exists. Also add the file to sw.js.
+    AVAILABLE_CASES: ['case01', 'case02', 'case03'], // Add an id once its /cases/<id>.json exists. Also add the file to sw.js.
     STORAGE_KEY: 'ccb.save',
     BACKUP_KEY: 'ccb.save.backup',
     SAVE_APP: 'cold-case-bureau',

@@ -400,7 +400,7 @@
             if (!last && c.hours && await ask({ title: 'Go home early?', body: [el('p', {}, `You still have ${c.hours} ${c.hours === 1 ? 'hour' : 'hours'} to look around.`)], buttons: [{ label: 'Stay', value: false, primary: true }, { label: 'Go home', value: true }] }) !== true) return;
             if (last) { lose('late'); return; }
             update((x) => { x.phase = 'night'; }); next();
-          } }, last ? 'Wait for six o\'clock' : 'Go home')));
+          } }, last ? file.countdown?.wait ?? 'Wait for six o\'clock' : 'Go home')));
       async function go(p) {
         if (busy || talking) return;
         const first = !s().visited.includes(p.id); const before = openings();
@@ -440,7 +440,7 @@
         update((c) => { c.morning = ''; c.morning = JSON.stringify(c); }, true); desk.refresh();
       }
       stand(); stage.node.hidden = true; field.hidden = true; const b = day().brief; const left = file.days.length - s().day;
-      fill(over, el('div.brief', {}, el('div.calendar', {}, el('small', {}, day().date.split(' ').slice(1).join(' ')), el('b', {}, b.title), el('em', {}, left ? `${left} ${left === 1 ? 'day' : 'days'} until the shredder` : 'The shredder comes today')), b.lines.map((l) => el('p', {}, l)),
+      fill(over, el('div.brief', {}, el('div.calendar', {}, el('small', {}, day().date.split(' ').slice(1).join(' ')), el('b', {}, b.title), el('em', {}, left ? `${left} ${left === 1 ? 'day' : 'days'} until ${file.countdown?.until ?? 'the shredder'}` : file.countdown?.today ?? 'The shredder comes today')), b.lines.map((l) => el('p', {}, l)),
         el('button.btn.is-hot', { type: 'button', onclick: () => { over.hidden = true; fill(over); update((c) => { c.phase = 'day'; }); playSound('carriage'); next(); } }, 'Sit down'))); over.hidden = false; over.className = 'over is-brief';
     }
 
