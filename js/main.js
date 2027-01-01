@@ -2,7 +2,7 @@
 (() => {
   const CCB = (window.CCB ??= {});
   const {
-    AVAILABLE_CASES, renderBoard, loadCase, exportSave, importSave, canStore, getSave, onChange, closeWorkstation, openWorkstation, el, fill, formatTime, toast, getCase, updateCase, playIntro, stopIntro, buildScene, prefs, setPref, applyPrefs, cloudReady, online,
+    AVAILABLE_CASES, renderBoard, loadCase, exportSave, importSave, canStore, getSave, onChange, closeGame, openGame, el, fill, formatTime, toast, getCase, updateCase, playIntro, stopIntro, prefs, setPref, applyPrefs, cloudReady, online,
   } = CCB;
 
   const root = document.getElementById('app');
@@ -14,22 +14,20 @@
     const mine = visit;
     const id = location.hash.slice(1);
     stopIntro();
-    const overlay = document.getElementById('overlay');
-    if (overlay.open) overlay.close();
+    closeGame();
     try {
       if (AVAILABLE_CASES.includes(id)) {
         const file = await loadCase(id);
         if (mine !== visit) return;
         const fresh = !getCase(id).introSeen;
         if (fresh) {
-          // The desk is built underneath while the intro plays over it.
-          const intro = playIntro(file, () => updateCase(id, (c) => { c.introSeen = true; }, { quiet: true }));
-          openWorkstation(root, file);
-          await intro;
-        } else openWorkstation(root, file);
+          await playIntro(file, () => updateCase(id, (c) => { c.introSeen = true; }));
+          if (mine !== visit) return;
+          openGame(root, file);
+        } else openGame(root, file);
         document.title = `${file.title} | Cold Case Bureau`;
       } else {
-        closeWorkstation();
+        closeGame();
         document.title = 'Cold Case Bureau';
         await renderBoard(root);
       }
@@ -71,7 +69,6 @@
     if (reason === 'replaced' && started) route();
   });
 
-  buildScene();
   applyPrefs();
   drawSaveStatus();
   cloudReady.then(() => { started = true; route(); });
@@ -79,11 +76,11 @@
   // Room and sound settings.
   const settings = document.getElementById('settings');
   const CHOICES = [
-    ['desk', 'Detective desk', 'Off shows a plain, faster view.'],
-    ['motion', 'Movement', 'Rain, camera drift, stamps and sliding pages.'],
-    ['sound', 'Sound effects', 'Stamps, paper and typewriter.'],
+    ['motion', 'Movement', 'Typing text, shakes and camera moves.'],
+    ['sound', 'Sound effects', 'Stamps, ringing and voices.'],
     ['ambience', 'Rain sound', 'Quiet rain while you work.'],
     ['voice', 'Voice in the intro', 'Plays the briefing recordings.'],
+    ['buzz', 'Vibration', 'The phone buzzes in your hand.'],
   ];
   function drawSettings() {
     fill(settings, CHOICES.map(([key, label, hint]) => el('label.setting', {},

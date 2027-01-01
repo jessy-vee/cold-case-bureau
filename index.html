@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cold Case Bureau</title>
-  <meta name="claude:search" content="A noir cold case detective game. Compare police reports, phone records and voice recordings side by side, catch the lies, stamp documents and charge a suspect. Similar to Papers, Please.">
-  <meta name="description" content="Compare documents, catch the lies, close the case.">
+  <meta name="claude:search" content="A pixel cold case detective game. Question suspects at your window, catch the lies, run a team from your phone, search crime scenes and charge the killer in five days.">
+  <meta name="description" content="Seven suspects. Five days. Catch the lie and prove it.">
   <meta name="theme-color" content="#161c1b">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -23,22 +23,23 @@
   <script defer src="js/ui.js"></script>
   <script defer src="js/prefs.js"></script>
   <script defer src="js/audio.js"></script>
-  <script defer src="js/portrait.js"></script>
+  <script defer src="js/faces.js"></script>
   <script defer src="js/player.js"></script>
   <script defer src="js/assets.js"></script>
-  <script defer src="js/motion.js"></script>
-  <script defer src="js/scene.js"></script>
+  <script defer src="js/art.js"></script>
   <script defer src="js/state.js"></script>
-  <script defer src="js/engine.js"></script>
+  <script defer src="js/rules.js"></script>
+  <script defer src="js/stage.js"></script>
+  <script defer src="js/papers.js"></script>
+  <script defer src="js/scenes.js"></script>
+  <script defer src="js/phone.js"></script>
+  <script defer src="js/court.js"></script>
   <script defer src="js/intro.js"></script>
   <script defer src="js/caseLoader.js"></script>
-  <script defer src="js/documents.js"></script>
-  <script defer src="js/lightbox.js"></script>
-  <script defer src="js/dossier.js"></script>
   <script defer src="js/cloud.js"></script>
   <script defer src="js/saveFile.js"></script>
   <script defer src="js/board.js"></script>
-  <script defer src="js/workstation.js"></script>
+  <script defer src="js/game.js"></script>
   <script defer src="js/main.js"></script>
 </head>
 <body>
@@ -46,7 +47,7 @@
     <button id="home-btn" class="brand" type="button" aria-label="Cold Case Bureau, go to case board">
       <span>Cold Case</span> <span>Bureau</span>
     </button>
-    <p id="case-status" class="case-status" aria-live="polite"></p>
+    <span class="grow"></span>
     <div class="save-group" role="group" aria-label="Detective save">
       <span id="save-status" class="save-status"></span>
       <button id="export-btn" class="btn btn-save" type="button" title="Export Detective Save (.json)">Export<span class="wide"> save</span></button>
@@ -63,7 +64,6 @@
   <noscript><p class="paper notice-paper">Cold Case Bureau needs JavaScript turned on.</p></noscript>
 
   <div id="settings" class="settings" popover></div>
-  <dialog id="overlay" class="overlay"></dialog>
   <dialog id="dialog" class="dialog"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>

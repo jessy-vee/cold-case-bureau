@@ -1,27 +1,16 @@
 // Game-wide settings. No story text here: that lives in /cases/*.json.
 (() => {
   const CCB = (window.CCB ??= {});
-
-  const TOTAL_CASES = 10;
-
-  // Add an id here once its /cases/<id>.json exists. Also add the file to sw.js.
-  const AVAILABLE_CASES = ['case01'];
-
-  const STORAGE_KEY = 'ccb.save';
-  const BACKUP_KEY = 'ccb.save.backup';
-  const SAVE_APP = 'cold-case-bureau';
-  const SAVE_VERSION = 1;
-
-  const PENALTY = { miss: 4, hint: 6, referral: 15, stamp: 5 };
-
-  const RANKS = [
-    { min: 90, label: 'Commendation' },
-    { min: 70, label: 'Solid work' },
-    { min: 45, label: 'Case made' },
-    { min: 0, label: 'Barely held up' },
-  ];
-
   Object.assign(CCB, {
-    TOTAL_CASES, AVAILABLE_CASES, STORAGE_KEY, BACKUP_KEY, SAVE_APP, SAVE_VERSION, PENALTY, RANKS,
+    TOTAL_CASES: 10,
+    AVAILABLE_CASES: ['case01'], // Add an id once its /cases/<id>.json exists. Also add the file to sw.js.
+    STORAGE_KEY: 'ccb.save',
+    BACKUP_KEY: 'ccb.save.backup',
+    SAVE_APP: 'cold-case-bureau',
+    SAVE_VERSION: 2, // 2: the rebuilt game. Progress from version 1 does not fit it and starts fresh.
+    TRUST: 5, // Five refusals, bad approvals or wrong flags and the day is lost.
+    PATIENCE: 3, // Wrong papers put in front of one person before they walk out.
+    JOB_BEATS: 2, // Visitors (or evening hours) an order takes.
+    PAY: { visitor: 12, day: 30, home: 25, hour: 25, nudge: 10 },
   });
 })();

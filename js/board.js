@@ -1,67 +1,20 @@
-// The case board: the drawer of files shown when the game opens.
+// The title screen and the shelf of cases.
 (() => {
   const CCB = (window.CCB ??= {});
-  const {
-    AVAILABLE_CASES, TOTAL_CASES, credibility, finalScore, loadCase, getSave, resetCase, ask, el, stampMark, playIntro,
-  } = CCB;
-
-  let installPrompt = null;
-  window.addEventListener('beforeinstallprompt', (event) => {
-    event.preventDefault();
-    installPrompt = event;
-    document.getElementById('install-btn')?.removeAttribute('hidden');
-  });
-
-  function folder(file) {
-    const progress = getSave().cases[file.id];
-    const solved = progress?.status === 'solved';
-    const started = Boolean(progress);
-    let status = 'Not started';
-    if (solved) {
-      const score = finalScore(file, progress);
-      status = `Solved. ${score.rank}, ${score.total} of 100.`;
-    } else if (started) {
-      status = `Open. ${progress.found.length} of ${file.findings.length} findings. Credibility ${credibility(progress)}.`;
-    }
-
-    return el('article.folder', {},
-      el('p.folder-tab', {}, `Case ${file.number}`),
-      solved ? stampMark('verified', 'Solved', file.id) : null,
-      el('h2', {}, file.title),
-      el('p.folder-meta', {}, `${file.location}. Opened ${file.openedOn}, reopened ${file.reopenedOn}.`),
-      el('p.folder-summary', {}, file.summary),
-      el('p.folder-status', {}, status),
-      el('div.folder-actions.gap-2', {},
-        el('a.btn.btn-primary', { href: `#${file.id}` }, solved ? 'Review the file' : started ? 'Continue' : 'Open the file'),
-      started ? el('button.btn', { type: 'button', onclick: () => playIntro(file) }, 'Watch the intro') : null,
-        started ? el('button.btn', {
-          type: 'button',
-          onclick: async () => {
-            const answer = await ask({
-              title: 'Start this case again?',
-              body: [el('p', {}, 'Your findings, stamps and notes for this case will be erased. Export a save first if you want to keep them.')],
-              buttons: [{ label: 'Keep my progress', value: 'no', primary: true }, { label: 'Erase and restart', value: 'yes' }],
-            });
-            if (answer === 'yes') resetCase(file.id);
-          },
-        }, 'Start again') : null));
-  }
+  const { el, fill, getCase, resetCase, ask, loadCase, AVAILABLE_CASES, TOTAL_CASES, picture, face, toast } = CCB;
 
   async function renderBoard(root) {
     const files = await Promise.all(AVAILABLE_CASES.map(loadCase));
-    const empty = Array.from({ length: TOTAL_CASES }, (_, i) => `case${String(i + 1).padStart(2, '0')}`)
-      .filter((id) => !AVAILABLE_CASES.includes(id));
-
-    root.replaceChildren(el('div.board', {},
-      el('div.board-files', {}, files.map(folder)),
-      el('aside.drawer', { 'aria-label': 'Files not available yet' },
-        empty.map((id) => el('p.drawer-tab', {}, el('span', {}, `Case ${id.slice(4)}`), el('span', {}, 'Not filed yet'))),
-        el('p.drawer-tab', {}, el('span', {}, 'Endless cases'), el('span', {}, 'Not built yet'))),
-      el('footer.board-foot.gap-2', {},
-        el('button.btn', { id: 'install-btn', type: 'button', hidden: !installPrompt, onclick: () => installPrompt?.prompt() }, 'Install as an app'),)));
+    const fresh = async (file) => { if (await ask({ title: 'Start this case again?', body: [el('p', {}, 'Everything you found in it is lost.')], buttons: [{ label: 'Keep it', value: false, primary: true }, { label: 'Start again', value: true }] })) { resetCase(file.id); toast('The case is back on the shelf.'); renderBoard(root); } };
+    fill(root, el('div.title', {},
+      el('header', {}, el('h1', {}, 'COLD CASE', el('br'), 'BUREAU'), el('p', {}, 'Window 3. Your team. Five days.')),
+      files.map((file) => {
+        const c = getCase(file.id); const begun = c.introSeen; const won = c.status === 'solved';
+        return el('article.shelf', {}, el('div.shelf-art', {}, picture(file.id, file.cover ?? 'slip', ''), el('div.shelf-faces', {}, Object.entries(file.people).map(([id, p]) => face(`${file.id}/person-${id}`, p.look, { bg: null })))),
+          el('div.shelf-text', {}, el('small', {}, `Case ${file.number}. ${file.location}`), el('h2', {}, file.title), el('p', {}, file.summary),
+            el('div.shelf-acts', {}, el('a.btn.is-hot', { href: `#${file.id}` }, won ? 'Open the solved file' : begun ? `Continue, ${file.days[c.day - 1].brief.title}` : 'Take the case'), begun ? el('button.btn', { type: 'button', onclick: () => fresh(file) }, 'Start again') : null)));
+      }),
+      el('p.locked', {}, `Cases ${AVAILABLE_CASES.length + 1} to ${TOTAL_CASES} are still sealed.`)));
   }
-
-  Object.assign(CCB, {
-    renderBoard,
-  });
+  Object.assign(CCB, { renderBoard });
 })();

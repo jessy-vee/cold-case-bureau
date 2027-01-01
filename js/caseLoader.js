@@ -2,9 +2,7 @@
 // instead of a broken puzzle.
 (() => {
   const CCB = (window.CCB ??= {});
-  const {
-    listItems, isUnlocked, splitRef, INTRO_SLIDES,
-  } = CCB;
+  const { INTRO_SLIDES } = CCB;
 
   const cache = new Map();
 
@@ -33,89 +31,45 @@
   async function loadCase(id) {
     if (cache.has(id)) return cache.get(id);
     const file = location.protocol === 'file:' ? await loadTwin(id) : await loadJson(id);
+    CCB.PHOTOS = new Set([...(CCB.PHOTOS ?? []), ...(file.photos ?? []).map((id) => `${file.id}/person-${id}`)]);
     const problems = validateCase(file);
     if (problems.length) throw new Error(`cases/${id}.json has mistakes: ${problems.join(' ')}`);
     cache.set(id, file);
     return file;
   }
 
+  // Every problem in the file, in words. Empty when the case is playable.
   function validateCase(file) {
-    const problems = [];
-    for (const key of ['id', 'title', 'briefing', 'intro', 'suspects', 'documents', 'findings', 'charge', 'endings']) {
-      if (!file[key]) problems.push(`Missing "${key}".`);
+    const bad = []; const say = (text) => bad.push(text);
+    const beats = file.intro?.beats ?? [];
+    if (beats.length < 3 || beats.length > 4) say('The intro needs 3 or 4 beats.');
+    for (const b of beats) { if (b.text.length > 170) say('An intro beat is over 170 characters.'); if (!INTRO_SLIDES.includes(b.slide)) say(`Unknown slide "${b.slide}".`); }
+    const exhibits = new Set(file.exhibits.map((x) => x.id)); const docs = new Set(file.docs.map((d) => d.id)); const people = new Set(Object.keys(file.people)); const staff = new Set(Object.keys(file.team));
+    const views = file.places.flatMap((p) => p.views); const viewIds = new Set(views.map((v) => v.id));
+    const refs = new Set(Object.keys(file.people).map((id) => `card-${id}.pr-${id}`));
+    const add = (ref) => { if (refs.has(ref)) say(`"${ref}" appears twice.`); refs.add(ref); };
+    for (const d of file.docs) for (const b of d.blocks) { if (b.id) add(`${d.id}.${b.id}`); for (const t of b.spots ?? []) add(`${d.id}.${t.id}`); }
+    for (const v of file.visits) { if (!people.has(v.person)) say(`Visit "${v.id}" has no person.`); for (const q of v.claims) add(`${v.id}.${q.id}`); }
+    for (const p of file.places) for (const v of p.views) for (const t of v.spots) { if (t.text) add(`place-${p.id}.${t.id}`); if (t.go && !viewIds.has(t.go)) say(`Spot "${t.id}" goes to unknown view "${t.go}".`); if (t.doc && !docs.has(t.doc)) say(`Spot "${t.id}" gives unknown paper "${t.doc}".`); }
+    const need = (owner, list = []) => { for (const n of list) { const [kind, a, b] = n.split(':'); const ok = kind === 'doc' ? docs.has(a) : kind === 'spot' ? views.some((v) => v.spots.some((t) => `${v.id}.${t.id}` === a)) : kind === 'place' ? file.places.some((p) => p.id === a) : kind === 'react' ? people.has(a) && exhibits.has(b) : exhibits.has(n); if (!ok) say(`${owner} needs unknown "${n}".`); } };
+    for (const x of [...file.exhibits, ...file.decoys, ...file.remarks]) for (const ref of x.pairs.flat(2)) if (!refs.has(ref)) say(`${x.id ?? 'A remark'} points to unknown line "${ref}".`);
+    for (const t of file.theories) { for (const ref of t.cites) if (!refs.has(ref)) say(`${t.id} cites unknown line "${ref}".`); if (!staff.has(t.who)) say(`${t.id} has no speaker.`); if (!t.sound && !t.speech && !t.fallout) say(`${t.id} is wrong but costs nothing.`); if (t.x && !exhibits.has(t.x)) say(`${t.id} proves unknown "${t.x}".`); }
+    for (const j of file.jobs) { need(j.id, j.needs); for (const d of j.docs) if (!docs.has(d)) say(`${j.id} brings unknown paper "${d}".`); if (!staff.has(j.who)) say(`${j.id} has nobody to do it.`); }
+    for (const p of file.places) need(p.id, p.needs);
+    for (const v of file.visits) for (const q of v.claims) need(`${v.id}.${q.id}`, q.needs);
+    const ids = new Set([...file.visits.map((v) => v.id), ...file.theories.map((t) => t.id), 'r']);
+    for (const d of file.days) for (const q of d.queue) if (!ids.has(q)) say(`Day ${d.n} waits for unknown "${q}".`);
+    for (const [who, list] of Object.entries(file.reacts)) for (const id of Object.keys(list)) if (!people.has(who) || !exhibits.has(id)) say(`Reaction ${who}/${id} is unknown.`);
+    // A fair puzzle: everyone innocent can look guilty enough and can be cleared, and the killer can be convicted more than one way.
+    const strength = (id) => CCB.weigh(file, id, file.exhibits.map((x) => x.id)).total;
+    for (const id of people) {
+      if (strength(id) < file.convict.total - 1) say(`Too little points at ${id} to be a real suspect.`);
+      const cleared = file.exhibits.some((x) => x.clears?.includes(id));
+      if (id === file.culprit ? cleared : !cleared) say(id === file.culprit ? 'The killer can be cleared.' : `Nothing ever clears ${id}.`);
+      if (id !== file.culprit && !file.endings.wrong.lines[id]) say(`No ending for charging ${id}.`);
     }
-    if (problems.length) return problems;
-
-    const beats = file.intro.beats ?? [];
-    if (beats.length < 3 || beats.length > 4) problems.push('The intro needs 3 or 4 beats.');
-    beats.forEach((beat, i) => {
-      if (!beat.text || beat.text.length > 170) problems.push(`Intro beat ${i + 1} needs text of 170 characters or fewer.`);
-      if (!INTRO_SLIDES.includes(beat.slide)) problems.push(`Intro beat ${i + 1} has unknown slide "${beat.slide}".`);
-    });
-
-    const refs = new Set();
-    const docIds = new Set();
-    const findingIds = new Set(file.findings.map((f) => f.id));
-    if (findingIds.size !== file.findings.length) problems.push('Two findings share an id.');
-
-    for (const doc of file.documents) {
-      if (docIds.has(doc.id) || /[.@]/.test(doc.id)) problems.push(`Document id "${doc.id}" is repeated or contains "." or "@".`);
-      docIds.add(doc.id);
-      if (doc.stamp && !['verified', 'disputed'].includes(doc.stamp.expected)) problems.push(`Bad stamp on "${doc.id}".`);
-      for (const need of doc.requires ?? []) if (!findingIds.has(need)) problems.push(`"${doc.id}" requires unknown finding "${need}".`);
-      let items = [];
-      try { items = listItems(doc); } catch (error) { problems.push(`"${doc.id}": ${error.message}.`); }
-      for (const item of items) {
-        const ref = `${doc.id}.${item.id}`;
-        if (refs.has(ref)) problems.push(`"${ref}" appears twice.`);
-        refs.add(ref);
-      }
-    }
-    const pairs = [
-      ...file.findings.flatMap((f) => f.pairs.map((p) => [f.id, p])),
-      ...(file.remarks ?? []).map((r) => ['remark', r.pair]),
-    ];
-    const seen = new Map();
-    for (const [owner, pair] of pairs) {
-      for (const ref of pair) if (!refs.has(ref)) problems.push(`${owner} points to unknown line "${ref}".`);
-      const key = [...pair].sort().join('|');
-      if (seen.has(key)) problems.push(`${owner} and ${seen.get(key)} use the same pair ${key}.`);
-      seen.set(key, owner);
-    }
-
-    // Every finding must be reachable from the documents open at the start.
-    const found = [];
-    for (let grew = true; grew;) {
-      const open = new Set(file.documents.filter((d) => isUnlocked(d, found)).map((d) => d.id));
-      const next = file.findings.filter((f) => !found.includes(f.id)
-        && f.pairs.some((p) => p.every((ref) => open.has(splitRef(ref).docId))));
-      found.push(...next.map((f) => f.id));
-      grew = next.length > 0;
-    }
-    for (const id of findingIds) if (!found.includes(id)) problems.push(`Finding "${id}" can never be reached.`);
-
-    const suspects = new Set(file.suspects.map((s) => s.id));
-    if (!suspects.has(file.charge.culprit)) problems.push('The culprit is not in the suspect list.');
-    for (const id of suspects) if (id !== file.charge.culprit && !file.endings.wrong?.[id]) problems.push(`No "wrong" ending for "${id}".`);
-    if (!file.endings.solved || !file.endings.weak) problems.push('Missing "solved" or "weak" ending.');
-    const clips = new Set();
-    const recordings = file.documents.flatMap((d) => [d.recording, ...(d.apps ?? []).flatMap((a) => (a.calls ?? []).map((c) => c.recording))]).filter(Boolean);
-    for (const { audio, label } of recordings) {
-      if (!label || !new RegExp(`^${file.id}-(call|witness)-[a-z0-9-]+$`).test(audio)) problems.push(`Recording "${audio}" needs a label and a name like ${file.id}-call-01.`);
-      if (clips.has(audio)) problems.push(`Recording "${audio}" is used twice.`);
-      clips.add(audio);
-    }
-    const people = new Set([...suspects, 'victim']);
-    for (const link of file.links ?? []) {
-      if (!people.has(link.from) || !people.has(link.to)) problems.push(`A link joins unknown people "${link.from}" and "${link.to}".`);
-      for (const need of link.requires ?? []) if (!findingIds.has(need)) problems.push(`A link requires unknown finding "${need}".`);
-    }
-    for (const s of file.suspects) if (s.statement && !docIds.has(s.statement)) problems.push(`"${s.id}" points to unknown statement "${s.statement}".`);
-    for (const slot of file.charge.slots) for (const id of slot.accepts) if (!findingIds.has(id)) problems.push(`Charge slot "${slot.id}" accepts unknown finding "${id}".`);
-    return problems;
+    return bad;
   }
 
-  Object.assign(CCB, {
-    loadCase, validateCase,
-  });
+  Object.assign(CCB, { loadCase, validateCase });
 })();

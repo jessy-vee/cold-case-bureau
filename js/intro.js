@@ -251,7 +251,7 @@
         const art = picture ? el('img.intro-art', { src: picture.url, alt: '' }) : kind.paint(random(hash(`${file.id}/${n}`)));
         art.classList.add('intro-art');
         const slide = el('div.intro-slide', {}, art);
-        if (beat.slide === 'polaroid' && !picture) slide.append(el('div.intro-polaroid', {}, CCB.polaroid(file.id, { ...file.victim, id: 'victim' }, file.victim.name)));
+        if (beat.slide === 'polaroid' && !picture) slide.append(el('div.intro-polaroid', {}, el('figure.polaroid', {}, CCB.face(`${file.id}/victim`, file.victim.look, { bg: '#5b6a62' }), el('figcaption', {}, file.victim.name))));
         const old = slides.lastElementChild;
         slides.append(slide);
         live.redraw();
@@ -326,7 +326,7 @@
           .set(box, { backgroundColor: 'rgba(0,0,0,0)' }, 0.1)
           .fromTo(folder, { xPercent: -50, yPercent: -50, y: -innerHeight * 1.1, scale: 1.9, rotation: 19 }, { y: 0, scale: 1, rotation: -3, duration: 0.42, ease: 'power4.in' }, 0.22)
           .add(() => playSound('folder'))
-          .to([document.getElementById('scene'), app], { keyframes: { y: [0, 13, -7, 4, -1, 0], x: [0, -6, 5, -2, 0] }, duration: 0.42, ease: 'none', clearProps: 'transform' })
+          .to([app], { keyframes: { y: [0, 13, -7, 4, -1, 0], x: [0, -6, 5, -2, 0] }, duration: 0.42, ease: 'none', clearProps: 'transform' })
           .to(folder, { scale: 0.965, duration: 0.06, yoyo: true, repeat: 1 }, '<')
           .to(folder, { y: innerHeight * 0.2, scale: 1.5, autoAlpha: 0, rotation: 2, duration: 0.42, ease: 'power2.in' }, '+=0.45');
       }

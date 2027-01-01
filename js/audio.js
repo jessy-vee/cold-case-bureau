@@ -86,12 +86,26 @@
       burst({ length: 0.16, type: 'lowpass', freq: 2400, to: 280, level: 0.8 });
       burst({ at: 0.07, length: 0.3, type: 'bandpass', freq: 1900, to: 700, q: 0.7, level: 0.13, attack: 0.03 });
     },
+    // One syllable of pixel speech. `voice` is a pitch.
+    blip(voice = 220) {
+      const t = ctx.currentTime; const osc = ctx.createOscillator(); const gain = ctx.createGain();
+      osc.type = 'square'; osc.frequency.value = voice * (0.92 + Math.random() * 0.18);
+      gain.gain.setValueAtTime(0.028, t); gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.055);
+      osc.connect(gain).connect(ctx.destination); osc.start(t); osc.stop(t + 0.06);
+    },
+    ring() { for (let i = 0; i < 14; i += 1) { const t = ctx.currentTime + i * 0.055 + (i > 6 ? 0.12 : 0); const o = ctx.createOscillator(); const g = ctx.createGain(); o.type = 'square'; o.frequency.value = i % 2 ? 880 : 1108; g.gain.setValueAtTime(0.045, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.07); } },
+    buzz() { for (const at of [0, 0.16]) burst({ at, length: 0.11, type: 'lowpass', freq: 240, level: 0.35, attack: 0.02 }); },
+    slam() { thud(160, 30, 0.3, 1); burst({ length: 0.14, type: 'lowpass', freq: 3200, to: 260, level: 0.9 }); },
+    good() { [523, 659, 880].forEach((f, i) => { const t = ctx.currentTime + i * 0.08; const o = ctx.createOscillator(); const g = ctx.createGain(); o.type = 'square'; o.frequency.value = f; g.gain.setValueAtTime(0.05, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.16); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.18); }); },
+    bad() { [196, 147].forEach((f, i) => { const t = ctx.currentTime + i * 0.14; const o = ctx.createOscillator(); const g = ctx.createGain(); o.type = 'sawtooth'; o.frequency.value = f; g.gain.setValueAtTime(0.06, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.24); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.26); }); },
+    horn() { const t = ctx.currentTime; for (const f of [87, 110.5]) { const o = ctx.createOscillator(); const g = ctx.createGain(); const l = ctx.createBiquadFilter(); l.type = 'lowpass'; l.frequency.value = 320; o.type = 'sawtooth'; o.frequency.value = f; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.16, t + 0.5); g.gain.setValueAtTime(0.16, t + 2); g.gain.exponentialRampToValueAtTime(0.0001, t + 3.4); o.connect(l).connect(g).connect(ctx.destination); o.start(t); o.stop(t + 3.5); } },
+    heart() { thud(62, 34, 0.14, 0.8); setTimeout(() => { try { thud(54, 30, 0.14, 0.6); } catch { /* gone */ } }, 190); },
     switch() { burst({ length: 0.025, type: 'highpass', freq: 2500, level: 0.18 }); },
   };
 
-  function playSound(kind) {
+  function playSound(kind, value) {
     if (!prefs.sound) return;
-    try { ready(); sounds[kind](); } catch { /* Sound is optional. */ }
+    try { ready(); sounds[kind](value); } catch { /* Sound is optional. */ }
   }
 
   // Low tension hum under the case intro. Returns a function that fades it out.

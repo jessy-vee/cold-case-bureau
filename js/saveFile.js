@@ -48,10 +48,10 @@
 
   function describe(save) {
     const cases = Object.values(save.cases);
-    const found = cases.reduce((sum, c) => sum + c.found.length, 0);
+    const found = cases.reduce((sum, c) => sum + c.exhibits.length, 0);
     const solved = cases.filter((c) => c.status === 'solved').length;
     const when = save.updatedAt ? formatTime(save.updatedAt) : 'No progress yet';
-    return `${when}. ${found} ${found === 1 ? 'finding' : 'findings'}, ${solved} ${solved === 1 ? 'case' : 'cases'} solved.`;
+    return `${when}. ${found} ${found === 1 ? 'exhibit' : 'exhibits'}, ${solved} ${solved === 1 ? 'case' : 'cases'} solved.`;
   }
 
   async function importSave(file) {

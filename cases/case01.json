@@ -1,1018 +1,5531 @@
 {
-  "schema": 1,
-  "id": "case01",
-  "number": "19-1187",
-  "title": "The Slipway",
-  "location": "Port Calloway",
-  "openedOn": "16 Nov 2019",
-  "reopenedOn": "9 Feb 2026",
-  "difficulty": 1,
-  "summary": "A bookkeeper found dead at the foot of a boatyard slipway. Ruled an accident in nine days. Her phone stayed locked for six years.",
-  "briefing": { "from": "Lt. Agnes Bodnar, Cold Case Bureau" },
-  "victim": {
-    "name": "Renata Kilbride",
-    "detail": "34, bookkeeper, Tidewell Marine Salvage",
-    "look": { "build": 0.93, "jaw": 0.9, "hair": "long", "part": -0.2, "tone": 0.64, "hairTone": 0.09, "turn": -0.16, "age": 34 },
-    "stats": [
-      { "label": "Height", "value": "165 cm" },
-      { "label": "Build", "value": "Slight" },
-      { "label": "Hair", "value": "Dark brown" },
-      { "label": "Left wrist", "value": "Fitness band" }
+ "schema": 2,
+ "id": "case01",
+ "number": "19-1187",
+ "title": "The Slipway",
+ "location": "Port Calloway",
+ "summary": "A bookkeeper, dead on a slipway. Police called it a fall. Seven people had a reason to be glad, and somebody in your own building knew. You have five days.",
+ "culprit": "tolland",
+ "lies": [
+  "v-pruett.fell",
+  "v-pruett.ties",
+  "v-pruett.walked",
+  "v-celia.ward",
+  "v-celia.cross",
+  "v-owen.jo",
+  "v-owen.night",
+  "v-tolland.wrote",
+  "v-tolland.never",
+  "v-tolland.nospoke",
+  "v-harkell.gray",
+  "v-jo.owen",
+  "v-dembrow.straight",
+  "v-dembrow.quarrel",
+  "v-dembrow.bucket",
+  "v-tolland2.tea",
+  "v-tolland2.boat",
+  "v-tolland2.berth"
+ ],
+ "victim": {
+  "name": "Renata Kilbride",
+  "detail": "34, bookkeeper, Tidewell Marine Salvage",
+  "look": {
+   "build": 0.93,
+   "jaw": 0.9,
+   "hair": "long",
+   "hairColour": "dark",
+   "skin": 1,
+   "coat": "#5c4666",
+   "shirt": "#d9d2c4",
+   "age": 34,
+   "lips": true
+  }
+ },
+ "intro": {
+  "beats": [
+   {
+    "text": "Port Calloway. Six years ago a bookkeeper worked late at this boatyard. She never made it home.",
+    "slide": "streetlamp",
+    "camera": "in",
+    "length": 7.55,
+    "cues": [
+     0.6,
+     2.4,
+     6.35
     ]
-  },
-  "suspects": [
-    {
-      "id": "owen",
-      "name": "Owen Kilbride",
-      "detail": "Estranged husband. House sale in dispute.",
-      "statement": "st-owen",
-      "look": { "build": 1.08, "jaw": 1.1, "hair": "crop", "beard": true, "tone": 0.58, "hairTone": 0.1, "turn": -0.1, "age": 39 },
-      "stats": [
-        { "label": "Height", "value": "183 cm" },
-        { "label": "Weight", "value": "92 kg" },
-        { "label": "Hair", "value": "Black, beard" },
-        { "label": "Marks", "value": "Burn scar, right forearm" }
-      ]
-    },
-    {
-      "id": "harkell",
-      "name": "Desmond Harkell",
-      "detail": "Owner, Tidewell Marine Salvage.",
-      "statement": "st-harkell",
-      "look": { "build": 1.12, "jaw": 1.06, "hair": "bald", "glasses": true, "tone": 0.62, "turn": 0.1, "age": 61 },
-      "stats": [
-        { "label": "Height", "value": "177 cm" },
-        { "label": "Weight", "value": "101 kg" },
-        { "label": "Hair", "value": "None" },
-        { "label": "Marks", "value": "Walks with a cane" }
-      ]
-    },
-    {
-      "id": "sipe",
-      "name": "Joanne Sipe",
-      "detail": "Yard dispatcher. Victim's closest friend at work.",
-      "statement": "st-sipe",
-      "look": { "build": 0.96, "jaw": 0.94, "hair": "bun", "tone": 0.63, "hairTone": 0.22, "turn": 0.15, "age": 37 },
-      "stats": [
-        { "label": "Height", "value": "174 cm" },
-        { "label": "Weight", "value": "71 kg" },
-        { "label": "Hair", "value": "Fair, tied back" },
-        { "label": "Marks", "value": "Rope calluses, both palms" }
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "id": "incident",
-      "type": "report",
-      "group": "Original file",
-      "title": "Incident report",
-      "ref": "PCPD 19-1187",
-      "agency": "Port Calloway Police Department",
-      "stamp": { "expected": "disputed" },
-      "fields": [
-        { "label": "Date of report", "value": "25 Nov 2019" },
-        { "label": "Officer", "value": "Sgt. L. Pruett" },
-        { "label": "Disposition", "value": "Accidental death. Closed." }
-      ],
-      "sections": [
-        {
-          "heading": "Discovery",
-          "items": [
-            { "id": "found", "text": "Yard hand C. Dembrow found the deceased at 06:40 on Saturday 16 Nov 2019, face down on the lower slipway, head toward the water." },
-            { "id": "weather", "text": "Night was dry and cold. No rain since Wednesday. Body lay above the high tide line." }
-          ]
-        },
-        {
-          "heading": "Finding",
-          "items": [
-            { "id": "ruling", "text": "Deceased slipped in the dark and struck her head on the flat concrete edge of the slipway. No other party involved." },
-            { "id": "phone", "text": "Mobile phone found beside her right hand. Locked. Not examined." },
-            {
-              "id": "lasttext",
-              "text": "Friend J. Sipe produced a text from the deceased sent at 22:48, saying she was walking down to the slip. Time of fall taken as shortly after."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "autopsy",
-      "type": "report",
-      "group": "Original file",
-      "title": "Autopsy report",
-      "ref": "ME 2019-0442",
-      "agency": "Calloway County Medical Examiner",
-      "stamp": { "expected": "verified" },
-      "fields": [
-        { "label": "Examined", "value": "17 Nov 2019, 09:15" },
-        { "label": "Pathologist", "value": "Dr. I. Vantongeren" },
-        { "label": "Cause of death", "value": "Blunt force head injury" }
-      ],
-      "sections": [
-        {
-          "heading": "Time of death",
-          "items": [
-            { "id": "tod", "text": "Core temperature and rigor place death between 20:30 and 22:00 on 15 Nov 2019." }
-          ]
-        },
-        {
-          "heading": "Head",
-          "items": [
-            { "id": "wound", "text": "Depressed fracture, back of skull. Curved outline, 41 mm across. Zinc-rich metal residue in the wound, consistent with galvanised steel." },
-            { "id": "bleeding", "text": "Deep scalp laceration over the fracture. Would have bled heavily for several minutes at the place of injury." }
-          ]
-        },
-        {
-          "heading": "Clothing and effects",
-          "items": [
-            { "id": "heels", "text": "Backs of both boot heels freshly scraped. Flakes of grey floor enamel embedded in the rubber." },
-            { "id": "watch", "text": "Fitness band on left wrist, screen cracked. Bagged with effects. Data not requested." }
-          ]
-        },
-        {
-          "heading": "Manner",
-          "items": [
-            { "id": "manner", "text": "Undetermined. The shape of the fracture was raised with the investigating officer by phone. No follow-up received." }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "scene",
-      "type": "photos",
-      "group": "Original file",
-      "title": "Scene photos, roll A",
-      "ref": "PCPD photo log A",
-      "agency": "Port Calloway Police Department",
-      "photos": [
-        {
-          "id": "slip",
-          "alt": "Flash photograph of a concrete slipway before dawn, with a covered body and numbered evidence markers.",
-          "caption": "Lower slipway, facing the water. 16 Nov 2019, 06:55.",
-          "hotspots": [
-            { "id": "clean", "x": 70.5, "y": 58, "text": "Marker 1. Concrete around the head is pale and clean. No blood visible on the slip or its edge." },
-            { "id": "phonepos", "x": 89, "y": 65.1, "text": "Marker 2. Phone lying screen up, an arm's length from the right hand. Screen intact." },
-            { "id": "boots", "x": 5.5, "y": 54, "text": "Marker 3. Two faint parallel scrape lines lead from the yard to the boots." },
-            { "id": "uvclean", "x": 76, "y": 46.5, "uv": true, "text": "UV plate. Luminol stays dark around the head. No blood was ever here, washed or unwashed." }
-          ]
-        }
-      ],
-      "note": "The technician also shot UV plates with luminol. Nobody asked to see them."
-    },
-    {
-      "id": "vphone",
-      "type": "phone",
-      "group": "Lab returns",
-      "title": "Victim's phone clone",
-      "ref": "LAB 26-0093",
-      "agency": "State Digital Forensics Lab",
-      "owner": "Renata Kilbride",
-      "note": "Full extraction, 2 Feb 2026. Fitness band data synced to the phone automatically.",
-      "apps": [
-        {
-          "id": "messages",
-          "label": "Messages",
-          "kind": "threads",
-          "threads": [
-            {
-              "id": "t-jo",
-              "with": "Jo Sipe",
-              "messages": [
-                { "id": "m1", "dir": "in", "time": "14 Nov 12:10", "text": "Lunch? I'm starving and dispatch is dead" },
-                { "id": "m2", "dir": "out", "time": "14 Nov 12:11", "text": "cant, up to my neck. grayline again. tell you later jo" },
-                { "id": "m3", "dir": "in", "time": "14 Nov 12:13", "text": "You work too hard. It's only paper x" },
-                { "id": "gap", "dir": "note", "time": "15 Nov 19:48", "text": "Two messages deleted from this device. Sent 19:48, received 19:50. Content not recoverable." },
-                { "id": "last", "dir": "out", "time": "15 Nov 22:48", "text": "Heading down to the slip to clear my head, Joanne. Don't wait up." },
-                { "id": "m6", "dir": "in", "time": "15 Nov 22:50", "text": "Be careful down there! It gets slippery. x" }
-              ]
-            },
-            {
-              "id": "t-des",
-              "with": "D. Harkell (work)",
-              "messages": [
-                {
-                  "id": "d1",
-                  "dir": "out",
-                  "time": "14 Nov 16:05",
-                  "text": "can i have half an hour tomorrow. its grayline fittings. ive been through 14 months of invoices and i dont think the company exists"
-                },
-                { "id": "d2", "dir": "in", "time": "14 Nov 16:31", "text": "My office, Friday at 5. Bring it on paper. Don't put any more of this in writing." },
-                { "id": "d3", "dir": "out", "time": "14 Nov 16:32", "text": "ok" }
-              ]
-            },
-            {
-              "id": "t-owen",
-              "with": "Owen",
-              "messages": [
-                { "id": "o1", "dir": "in", "time": "15 Nov 18:22", "text": "Im driving over tonight. We are settling the house thing" },
-                { "id": "o2", "dir": "out", "time": "15 Nov 18:25", "text": "dont. i mean it owen. im at the yard till late anyway" },
-                { "id": "o3", "dir": "in", "time": "15 Nov 18:41", "text": "Fine. Forget it" }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "calls",
-          "label": "Calls",
-          "kind": "calls",
-          "calls": [
-            { "id": "c-sis", "with": "Sis", "time": "14 Nov 20:10", "status": "Outgoing, 11 min" },
-            {
-              "id": "c-owen", "with": "Owen", "time": "15 Nov 18:19", "status": "Missed. Voicemail left",
-              "recording": {
-                "audio": "case01-call-01", "label": "voicemail from Owen", "length": 14.76, "cues": [0, 4.8, 12.1],
-                "lines": [
-                  { "id": "vm-owen1", "text": "Ren, it's me. Pick up. I know you're looking at the phone." },
-                  { "id": "vm-owen2", "text": "I'm done doing this through lawyers. I'll drive over tonight and we'll settle the house, you and me." },
-                  { "id": "vm-owen3", "text": "Just... call me back, all right?" }
-                ]
-              }
-            },
-            { "id": "c-jo", "with": "Jo Sipe", "time": "15 Nov 19:47", "status": "Outgoing. Went to voicemail" },
-            {
-              "id": "c-des", "with": "D. Harkell (work)", "time": "15 Nov 22:31", "status": "Missed. Voicemail left",
-              "recording": {
-                "audio": "case01-call-02", "label": "voicemail from D. Harkell", "length": 30.12, "cues": [0, 8.2, 22.2],
-                "lines": [
-                  { "id": "vm-des1", "text": "Renata. Desmond Harkell. The Commission has only just let me out." },
-                  { "id": "vm-des2", "text": "I've been thinking about these Grayline invoices of yours. Monday morning we open the books together, you and I, with the door shut." },
-                  { "id": "vm-des3", "text": "Until then, not a word to anybody. Go home, girl. It's late." }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "id": "band",
-          "label": "Fitness band",
-          "kind": "log",
-          "columns": ["Time", "Pulse", "Steps"],
-          "rows": [
-            {
-              "id": "b1",
-              "cells": ["15 Nov 20:45", "74 bpm", "12"]
-            },
-            {
-              "id": "b2",
-              "cells": ["15 Nov 21:02", "91 bpm", "38"]
-            },
-            {
-              "id": "b3",
-              "cells": ["15 Nov 21:11", "128 bpm", "61"]
-            },
-            {
-              "id": "pulse",
-              "cells": ["15 Nov 21:14", "Last pulse recorded", "0"]
-            },
-            {
-              "id": "b5",
-              "cells": ["15 Nov 21:15 on", "No pulse", "0"]
-            }
-          ]
-        },
-        {
-          "id": "unlocks",
-          "label": "Unlock log",
-          "kind": "log",
-          "columns": ["Time", "Method", "Result"],
-          "rows": [
-            {
-              "id": "u1",
-              "cells": ["15 Nov 18:22", "Fingerprint", "Opened"]
-            },
-            {
-              "id": "u2",
-              "cells": ["15 Nov 19:47", "Fingerprint", "Opened"]
-            },
-            {
-              "id": "u3",
-              "cells": ["15 Nov 21:19", "Passcode, 3rd try", "Opened"]
-            },
-            {
-              "id": "u4",
-              "cells": ["15 Nov 22:46", "Passcode", "Opened"]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "st-sipe",
-      "type": "statement",
-      "group": "Statements",
-      "title": "Statement, Joanne Sipe",
-      "ref": "PCPD W-1",
-      "agency": "Taken by Sgt. L. Pruett, 16 Nov 2019",
-      "person": "Joanne Sipe, 37, yard dispatcher",
-      "stamp": { "expected": "disputed" },
-      "recording": { "audio": "case01-witness-sipe", "label": "Interview tape, Joanne Sipe", "length": 40.59, "cues": [0, 8.3, 18.3, 32.5] },
-      "exchanges": [
-        {
-          "q": "When did you last see Renata?",
-          "answers": [
-            { "id": "left", "text": "Half five, when I clocked off. She was still at her desk. She was always still at her desk." }
-          ]
-        },
-        {
-          "q": "And after that?",
-          "answers": [
-            { "id": "home", "text": "Home by six, and I never left the flat again. Soup, telly, bed." }
-          ]
-        },
-        {
-          "q": "Did you hear from her?",
-          "answers": [
-            {
-              "id": "text",
-              "text": "She texted me at 22:48. Said she was going down to the slip to clear her head. I told her to be careful. That was the last thing I ever said to her."
-            }
-          ]
-        },
-        {
-          "q": "Was she worried about work?",
-          "answers": [
-            { "id": "books", "text": "I couldn't tell you. I send boats out and I answer the radio. I have nothing to do with invoices or the accounts system." }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "st-owen",
-      "type": "statement",
-      "group": "Statements",
-      "title": "Statement, Owen Kilbride",
-      "ref": "PCPD W-2",
-      "agency": "Taken by Sgt. L. Pruett, 17 Nov 2019",
-      "person": "Owen Kilbride, 39, roofer, Fennick",
-      "stamp": { "expected": "disputed" },
-      "recording": { "audio": "case01-witness-owen", "label": "Interview tape, Owen Kilbride", "length": 16.93, "cues": [0, 8.4, 14.2] },
-      "exchanges": [
-        {
-          "q": "When were you last in touch with your wife?",
-          "answers": [
-            { "id": "contact", "text": "Week before, maybe more. We talk through lawyers now. I didn't call her, didn't text her." }
-          ]
-        },
-        {
-          "q": "Where were you on Friday night?",
-          "answers": [
-            { "id": "home", "text": "At home in Fennick. All night. On my own, so no, nobody can tell you that." }
-          ]
-        },
-        {
-          "q": "Did you want her hurt?",
-          "answers": [
-            { "id": "hurt", "text": "I wanted my half of the house. That's all I wanted." }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "st-harkell",
-      "type": "statement",
-      "group": "Statements",
-      "title": "Statement, Desmond Harkell",
-      "ref": "PCPD W-3",
-      "agency": "Taken by Sgt. L. Pruett, 18 Nov 2019",
-      "person": "Desmond Harkell, 61, company owner",
-      "stamp": { "expected": "disputed" },
-      "recording": { "audio": "case01-witness-harkell", "label": "Interview tape, Desmond Harkell", "length": 30.85, "cues": [0, 11.2, 21.9] },
-      "exchanges": [
-        {
-          "q": "Had she raised any problem with you?",
-          "answers": [
-            { "id": "noproblem", "text": "None. Not a word about the accounts. She was a quiet girl and the books were in order." }
-          ]
-        },
-        {
-          "q": "Where were you on Friday evening?",
-          "answers": [
-            { "id": "meeting", "text": "Harbour Commission. Seven o'clock until gone ten. Ask any of them, they had to listen to me." }
-          ]
-        },
-        {
-          "q": "Who has keys to the yard?",
-          "answers": [
-            { "id": "keys", "text": "Office staff have alarm codes. Everybody gets their own. The workshop is alarmed separately because of the tools." }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "harbr",
-      "type": "social",
-      "group": "Lab returns",
-      "title": "Harbr profile, @jo.sipe",
-      "ref": "Public capture",
-      "agency": "Harbr, captured 4 Feb 2026",
-      "stamp": { "expected": "disputed" },
-      "profile": { "name": "Jo Sipe", "handle": "@jo.sipe", "bio": "Boats, soup, bad telly. Port Calloway born and stuck." },
-      "posts": [
-        { "id": "p-memorial", "time": "18 Nov 2019, 09:02", "text": "Six years at the next desk. I don't know what I'll do without you Ren.", "likes": 212 },
-        {
-          "id": "p-couch",
-          "time": "15 Nov 2019, 21:31",
-          "text": "Soup's on RIGHT NOW and I am not moving from this couch tonight.",
-          "likes": 14,
-          "image": { "alt": "A bowl of soup on a tray in front of a lit television." }
-        },
-        { "id": "p-boat", "time": "2 Nov 2019, 14:20", "text": "New (to me) boat!! 22 feet of pure bad decisions. Don't ask what it cost.", "likes": 87 }
-      ]
-    },
-    {
-      "id": "scene-b",
-      "type": "photos",
-      "group": "Lab returns",
-      "title": "Scene photos, roll B",
-      "ref": "PCPD photo log B",
-      "agency": "Shot 16 Nov 2019. Never printed.",
-      "requires": ["body-moved"],
-      "photos": [
-        {
-          "id": "shop",
-          "alt": "Photograph of a boatyard workshop: a tool board with one empty outline above a painted floor.",
-          "caption": "Workshop, 90 metres from the slipway. 16 Nov 2019, 08:10.",
-          "hotspots": [
-            {
-              "id": "outline",
-              "x": 68,
-              "y": 26,
-              "text": "Tool board. Every tool hangs on its painted outline except one. Empty outline is labelled: bow shackle, galvanised, 41 mm."
-            },
-            { "id": "floor", "x": 37.9, "y": 82.7, "text": "Floor painted in grey enamel. One wide patch is cleaner and wetter than the rest." },
-            { "id": "bucket", "x": 14.8, "y": 76.1, "text": "Mop and bucket by the door. Water in the bucket is dark." },
-            { "id": "glow", "x": 54.6, "y": 81.2, "uv": true, "text": "UV plate. A wide smear of blood glows exactly where the floor was mopped." },
-            { "id": "trail", "x": 23.4, "y": 92.2, "uv": true, "text": "UV plate. A glowing drag trail leaves the smear and heads for the yard door." }
-          ]
-        }
-      ],
-      "note": "UV plates included. The luminol was dated and never logged."
-    },
-    {
-      "id": "alarm",
-      "type": "ledger",
-      "group": "Lab returns",
-      "title": "Workshop alarm log",
-      "ref": "Brightlock Security",
-      "agency": "Supplied by Brightlock Security, 6 Feb 2026",
-      "requires": ["body-moved"],
-      "note": "Codes on file: 01 D. Harkell. 04 R. Kilbride. 07 J. Sipe. 11 C. Dembrow.",
-      "columns": ["Time", "Event", "Code"],
-      "rows": [
-        {
-          "id": "a1",
-          "cells": ["15 Nov 17:12", "Armed", "11"]
-        },
-        {
-          "id": "disarm",
-          "cells": ["15 Nov 20:58", "Disarmed", "07"]
-        },
-        {
-          "id": "rearm",
-          "cells": ["15 Nov 22:54", "Armed", "07"]
-        },
-        {
-          "id": "a4",
-          "cells": ["16 Nov 06:31", "Disarmed", "11"]
-        }
-      ]
-    },
-    {
-      "id": "bank-owen",
-      "type": "ledger",
-      "group": "Warrants",
-      "title": "Bank log, Owen Kilbride",
-      "ref": "Warrant 26-W-031",
-      "agency": "Fennick Savings, account ending 8820",
-      "requires": ["owen-texts"],
-      "columns": ["Time", "Transaction", "Amount"],
-      "rows": [
-        {
-          "id": "k1",
-          "cells": ["15 Nov 19:34", "Fuel, Route 9 northbound", "-41.20"]
-        },
-        {
-          "id": "casino1",
-          "cells": ["15 Nov 20:51", "ATM, Copperline Casino, Dunmarrow (110 km north)", "-300.00"]
-        },
-        {
-          "id": "casino2",
-          "cells": ["15 Nov 22:17", "ATM, Copperline Casino, Dunmarrow (110 km north)", "-300.00"]
-        },
-        {
-          "id": "k4",
-          "cells": ["18 Nov 09:05", "Overdraft fee", "-35.00"]
-        }
-      ]
-    },
-    {
-      "id": "minutes",
-      "type": "report",
-      "group": "Warrants",
-      "title": "Harbour Commission minutes",
-      "ref": "PCHC 2019-11",
-      "agency": "Port Calloway Harbour Commission",
-      "requires": ["harkell-knew"],
-      "stamp": { "expected": "verified" },
-      "fields": [
-        { "label": "Date", "value": "15 Nov 2019" },
-        { "label": "Clerk", "value": "M. Oyelaran" }
-      ],
-      "sections": [
-        {
-          "heading": "Record",
-          "items": [
-            { "id": "start", "text": "Called to order 19:00. Present: Commissioners Ruiz, Tranter, Boyle. Public speaker: D. Harkell." },
-            { "id": "speak", "text": "Mr. Harkell spoke on dredging fees at 19:20, 20:45 and 21:30. The Chair asked him to be brief on each occasion." },
-            { "id": "end", "text": "Adjourned 22:25. Mr. Harkell signed the attendance book on leaving." }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ledger",
-      "type": "ledger",
-      "group": "Warrants",
-      "title": "Tidewell payments ledger",
-      "ref": "Warrant 26-W-034",
-      "agency": "Tidewell Marine Salvage, accounts system export",
-      "requires": ["harkell-knew"],
-      "note": "Grayline Fittings has no registered address, no phone line and no tax record.",
-      "columns": ["Date", "Payee", "Amount", "Approved by"],
-      "rows": [
-        {
-          "id": "l1",
-          "cells": ["3 Sep 2019", "Calloway Diesel", "2,218.40", "rkilbride"]
-        },
-        {
-          "id": "gray1",
-          "cells": ["1 Oct 2019", "Grayline Fittings", "4,850.00", "jsipe"]
-        },
-        {
-          "id": "l3",
-          "cells": ["9 Oct 2019", "Norrland Rope & Chain", "960.75", "rkilbride"]
-        },
-        {
-          "id": "gray2",
-          "cells": ["31 Oct 2019", "Grayline Fittings", "6,200.00", "jsipe"]
-        },
-        {
-          "id": "l5",
-          "cells": ["12 Nov 2019", "Port Calloway Water", "184.10", "rkilbride"]
-        }
-      ]
-    },
-    {
-      "id": "sphone",
-      "type": "phone",
-      "group": "Warrants",
-      "title": "Suspect's phone clone",
-      "ref": "Warrant 26-W-038",
-      "agency": "State Digital Forensics Lab",
-      "owner": "Joanne Sipe",
-      "note": "Restored from a 2019 cloud backup. She deleted messages from the handset, not from the backup.",
-      "requires": ["dead-text"],
-      "apps": [
-        {
-          "id": "messages",
-          "label": "Messages",
-          "kind": "threads",
-          "threads": [
-            {
-              "id": "t-ren",
-              "with": "Ren",
-              "messages": [
-                { "id": "s1", "dir": "in", "time": "15 Nov 19:48", "text": "still here. des swears he never signed off grayline. so who did. can you come look at something jo" },
-                { "id": "come", "dir": "out", "time": "15 Nov 19:50", "text": "Don't do anything til I get there. Meet me in the workshop, it's warmer x" },
-                { "id": "s3", "dir": "in", "time": "15 Nov 22:48", "text": "Heading down to the slip to clear my head, Joanne. Don't wait up." },
-                { "id": "s4", "dir": "out", "time": "15 Nov 22:50", "text": "Be careful down there! It gets slippery. x" }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "calls",
-          "label": "Calls",
-          "kind": "calls",
-          "calls": [
-            { "id": "c-pell", "with": "Pell's Used Boats", "time": "2 Nov 10:20", "status": "Outgoing, 6 min" },
-            {
-              "id": "c-ren", "with": "Ren", "time": "15 Nov 19:47", "status": "Missed. Voicemail left",
-              "recording": {
-                "audio": "case01-call-03", "label": "voicemail from Ren", "length": 17.16, "cues": [0, 5.8, 12.5],
-                "lines": [
-                  { "id": "vm-ren1", "text": "Jo, it's me. Are you there? No. Okay." },
-                  { "id": "vm-ren2", "text": "It's the Grayline thing. Somebody in this building is signing them off, and I think I can see how." },
-                  { "id": "vm-ren3", "text": "I just need another pair of eyes on it. Yours, preferably. I'll text you." }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "id": "wifi",
-          "label": "Wi-Fi history",
-          "kind": "log",
-          "columns": ["Time", "Network", "Event"],
-          "rows": [
-            {
-              "id": "w1",
-              "cells": ["15 Nov 17:49", "JoSipe_Home", "Joined"]
-            },
-            {
-              "id": "w2",
-              "cells": ["15 Nov 20:31", "JoSipe_Home", "Left"]
-            },
-            {
-              "id": "yard",
-              "cells": ["15 Nov 20:52", "TIDEWELL-YARD", "Joined"]
-            },
-            {
-              "id": "w4",
-              "cells": ["15 Nov 23:03", "TIDEWELL-YARD", "Left"]
-            }
-          ]
-        },
-        {
-          "id": "gallery",
-          "label": "Photo data",
-          "kind": "log",
-          "columns": ["File", "Taken", "Posted"],
-          "rows": [
-            {
-              "id": "g1",
-              "cells": ["IMG_2207 (boat)", "2 Nov 2019, 14:11", "2 Nov 2019, 14:20"]
-            },
-            {
-              "id": "soup",
-              "cells": ["IMG_2219 (soup)", "3 Nov 2019, 19:06", "15 Nov 2019, 21:31"]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bank-sipe",
-      "type": "ledger",
-      "group": "Warrants",
-      "title": "Bank log, Joanne Sipe",
-      "ref": "Warrant 26-W-041",
-      "agency": "Harbour Mutual, account ending 4471",
-      "requires": ["sipe-books"],
-      "columns": ["Date", "Transaction", "Amount"],
-      "rows": [
-        {
-          "id": "n1",
-          "cells": ["30 Sep 2019", "Salary, Tidewell Marine", "+2,140.00"]
-        },
-        {
-          "id": "dep1",
-          "cells": ["2 Oct 2019", "Transfer in, Grayline Fittings", "+4,850.00"]
-        },
-        {
-          "id": "dep2",
-          "cells": ["1 Nov 2019", "Transfer in, Grayline Fittings", "+6,200.00"]
-        },
-        {
-          "id": "boat",
-          "cells": ["2 Nov 2019", "Pell's Used Boats", "-9,400.00"]
-        },
-        {
-          "id": "n5",
-          "cells": ["19 Nov 2019", "Account closed by holder", "-3,071.55"]
-        }
-      ]
-    }
-  ],
-  "findings": [
-    {
-      "id": "wrong-weapon",
-      "title": "Not the concrete",
-      "text": "A flat concrete edge does not leave a curved 41 mm fracture with zinc in it. She was hit with something made of galvanised steel.",
-      "pairs": [
-        ["incident.ruling", "autopsy.wound"],
-        ["incident.ruling", "autopsy.manner"],
-        ["incident.ruling", "scene-b.outline"]
-      ],
-      "hint": "Read how the police say she was hurt. Then read what the pathologist found in the wound."
-    },
-    {
-      "id": "body-moved",
-      "title": "She did not die here",
-      "text": "A wound like that bleeds heavily where it happens. The slipway is clean and it had not rained. Somebody carried or dragged her there afterwards. The lab has pulled the unprinted photo roll and the workshop alarm log.",
-      "pairs": [
-        ["autopsy.bleeding", "scene.clean"],
-        ["incident.ruling", "scene.clean"],
-        ["incident.ruling", "autopsy.bleeding"],
-        ["incident.ruling", "scene.boots"],
-        ["incident.ruling", "autopsy.heels"],
-        ["autopsy.bleeding", "scene.uvclean"],
-        ["incident.ruling", "scene.uvclean"]
-      ],
-      "hint": "The autopsy says how much she would have bled. Look closely at the concrete in roll A."
-    },
-    {
-      "id": "dead-text",
-      "title": "A text from a dead woman",
-      "text": "Her heart stopped at 21:14. The text went out at 22:48. Somebody else was holding her phone, and wanted Joanne Sipe to have a message to show. A judge has signed a warrant for Sipe's own phone data.",
-      "pairs": [
-        ["vphone.last", "vphone.pulse"],
-        ["vphone.last", "vphone.b5"],
-        ["vphone.last", "autopsy.tod"],
-        ["st-sipe.text", "vphone.pulse"],
-        ["st-sipe.text", "vphone.b5"],
-        ["st-sipe.text", "autopsy.tod"],
-        ["incident.lasttext", "vphone.pulse"],
-        ["incident.lasttext", "vphone.b5"],
-        ["incident.lasttext", "autopsy.tod"],
-        ["vphone.u4", "vphone.pulse"],
-        ["vphone.u4", "autopsy.tod"],
-        ["vphone.u3", "vphone.pulse"],
-        ["sphone.s3", "vphone.pulse"],
-        ["sphone.s3", "autopsy.tod"]
-      ],
-      "hint": "The fitness band on her wrist was never checked. Open it in her phone clone and compare it with her last message."
-    },
-    {
-      "id": "owen-texts",
-      "title": "Owen was in touch",
-      "text": "He says he had not contacted her for a week. He rang and texted her that evening and said he was driving over. That is enough for his bank records.",
-      "pairs": [
-        ["st-owen.contact", "vphone.o1"],
-        ["st-owen.contact", "vphone.c-owen"],
-        ["st-owen.contact", "vphone.vm-owen1"],
-        ["st-owen.contact", "vphone.vm-owen2"],
-        ["st-owen.contact", "vphone.vm-owen3"],
-        ["st-owen.contact", "vphone.o3"],
-        ["st-owen.contact", "vphone.o2"]
-      ],
-      "hint": "Owen says he had not called or texted her. Check the messages and calls on her phone."
-    },
-    {
-      "id": "owen-casino",
-      "title": "Owen was at the casino",
-      "text": "He was not at home. He was 110 km away, drawing cash at the Copperline at 20:51 and 22:17. He lied to hide the gambling from the divorce lawyers. It also means he could not have been at the yard.",
-      "pairs": [
-        ["st-owen.home", "bank-owen.casino1"],
-        ["st-owen.home", "bank-owen.casino2"],
-        ["st-owen.home", "bank-owen.k1"]
-      ],
-      "hint": "Owen says he was home all night. His bank card says something else."
-    },
-    {
-      "id": "harkell-knew",
-      "title": "Harkell knew about Grayline",
-      "text": "He told police she had never raised a problem. She had, in writing, the day before she died. He told her to stop writing it down. The company ledger and his alibi for that night are now on your desk.",
-      "pairs": [
-        ["st-harkell.noproblem", "vphone.d1"],
-        ["st-harkell.noproblem", "vphone.vm-des2"],
-        ["st-harkell.noproblem", "vphone.vm-des3"],
-        ["st-harkell.noproblem", "vphone.d2"]
-      ],
-      "hint": "Harkell says she never mentioned the accounts. She kept her messages to him."
-    },
-    {
-      "id": "sipe-books",
-      "title": "Joanne approved the payments",
-      "text": "She says she never touched the accounts system. Every Grayline payment was approved under her login. A warrant for her bank account has come through.",
-      "pairs": [
-        ["st-sipe.books", "ledger.gray1"],
-        ["st-sipe.books", "ledger.gray2"],
-        ["st-sipe.books", "bank-sipe.dep1"],
-        ["st-sipe.books", "bank-sipe.dep2"]
-      ],
-      "hint": "Look at who approved the Grayline payments in the ledger. Then reread what each person says about the accounts."
-    },
-    {
-      "id": "money-trail",
-      "title": "Grayline was Joanne",
-      "text": "Each Grayline payment lands in Joanne Sipe's account the next day, to the dollar. Renata was one question away from working it out.",
-      "pairs": [
-        ["ledger.gray1", "bank-sipe.dep1"],
-        ["ledger.gray2", "bank-sipe.dep2"]
-      ],
-      "hint": "Match the amounts leaving the company with the amounts arriving at the bank."
-    },
-    {
-      "id": "not-home",
-      "title": "Joanne was at the yard",
-      "text": "She says she never left her flat. Her alarm code opened the workshop at 20:58 and locked it again at 22:54, and her phone was on the yard Wi-Fi in between.",
-      "pairs": [
-        ["st-sipe.home", "alarm.disarm"],
-        ["st-sipe.home", "alarm.rearm"],
-        ["st-sipe.home", "sphone.yard"],
-        ["st-sipe.home", "sphone.w2"],
-        ["st-sipe.home", "sphone.w4"],
-        ["st-sipe.home", "sphone.come"],
-        ["harbr.p-couch", "alarm.disarm"],
-        ["harbr.p-couch", "alarm.rearm"],
-        ["harbr.p-couch", "sphone.yard"],
-        ["st-sipe.left", "alarm.disarm"],
-        ["st-sipe.left", "sphone.yard"],
-        ["st-sipe.left", "sphone.come"]
-      ],
-      "hint": "Joanne says she stayed in. The alarm log lists whose code is whose."
-    },
-    {
-      "id": "couch-post",
-      "title": "The soup was twelve days old",
-      "text": "The photo she posted as live at 21:31 was taken on 3 November. She posted it seventeen minutes after Renata's heart stopped.",
-      "pairs": [
-        ["harbr.p-couch", "sphone.soup"],
-        ["st-sipe.home", "sphone.soup"]
-      ],
-      "hint": "Joanne posted a photo that night. Her phone still knows when it was taken."
-    },
-    {
-      "id": "weapon",
-      "title": "The missing shackle",
-      "text": "The only tool missing from the workshop board is a 41 mm galvanised bow shackle. The fracture is curved, 41 mm across, and has zinc in it.",
-      "pairs": [
-        ["autopsy.wound", "scene-b.outline"]
-      ],
-      "hint": "Something is missing from the workshop wall. Compare its size with the wound."
-    },
-    {
-      "id": "dragged",
-      "title": "Dragged from the workshop",
-      "text": "The grey enamel on her boot heels came from the workshop floor. She was killed there and dragged 90 metres to the slip.",
-      "pairs": [
-        ["autopsy.heels", "scene-b.floor"],
-        ["scene.boots", "scene-b.floor"],
-        ["incident.ruling", "scene-b.floor"],
-        ["autopsy.bleeding", "scene-b.floor"],
-        ["scene.clean", "scene-b.floor"],
-        ["autopsy.heels", "scene-b.glow"],
-        ["autopsy.heels", "scene-b.trail"],
-        ["scene.boots", "scene-b.glow"],
-        ["scene.boots", "scene-b.trail"],
-        ["incident.ruling", "scene-b.glow"],
-        ["incident.ruling", "scene-b.trail"],
-        ["autopsy.bleeding", "scene-b.glow"],
-        ["autopsy.bleeding", "scene-b.trail"],
-        ["scene.clean", "scene-b.glow"],
-        ["scene.clean", "scene-b.trail"],
-        ["scene.uvclean", "scene-b.glow"],
-        ["scene.uvclean", "scene-b.trail"]
-      ],
-      "hint": "Her boot heels picked up paint. Find the floor it came from."
-    }
-  ],
-  "remarks": [
-    {
-      "pair": ["st-harkell.meeting", "minutes.speak"],
-      "text": "These two agree. Harkell was in that room, talking, until 22:25."
-    },
-    {
-      "pair": ["st-harkell.meeting", "minutes.end"],
-      "text": "These two agree. Harkell was in that room until 22:25."
-    },
-    {
-      "pair": ["vphone.u3", "vphone.u2"],
-      "text": "Worth noticing. She always used her fingerprint. After 21:14 somebody needed the passcode."
-    },
-    {
-      "pair": ["vphone.u4", "vphone.u2"],
-      "text": "Worth noticing. She always used her fingerprint. After 21:14 somebody needed the passcode."
-    },
-    {
-      "pair": ["vphone.last", "vphone.m2"],
-      "text": "Worth noticing. She types in lower case and calls her friend Jo. The last text does neither."
-    },
-    {
-      "pair": ["harbr.p-boat", "bank-sipe.boat"],
-      "text": "These two agree. Now you know what the boat cost, and roughly who paid."
-    },
-    {
-      "pair": ["vphone.gap", "vphone.c-jo"],
-      "text": "Worth noticing. She rang Joanne a minute before the deleted messages were sent."
-    },
-    {
-      "pair": ["vphone.c-jo", "sphone.c-ren"],
-      "text": "These two agree. Joanne saw the missed call and answered by text."
-    },
-    {
-      "pair": ["st-sipe.books", "sphone.vm-ren2"],
-      "text": "Worth noticing. Renata was asking her about Grayline that evening. It does not prove who approved it."
-    },
-    {
-      "pair": ["vphone.vm-des1", "minutes.end"],
-      "text": "These two agree. He signed out at 22:25 and rang at 22:31."
-    },
-    {
-      "pair": ["vphone.gap", "sphone.come"],
-      "text": "These fit together. The deleted messages were the invitation to the workshop."
-    },
-    {
-      "pair": ["vphone.gap", "sphone.s1"],
-      "text": "These fit together. The deleted messages were about Grayline."
-    }
-  ],
-  "charge": {
-    "culprit": "sipe",
-    "slots": [
-      {
-        "id": "motive",
-        "label": "Motive",
-        "prompt": "Why did they do it?",
-        "accepts": ["money-trail"]
-      },
-      {
-        "id": "means",
-        "label": "Means",
-        "prompt": "How was she killed?",
-        "accepts": ["weapon"]
-      },
-      {
-        "id": "opportunity",
-        "label": "Opportunity",
-        "prompt": "What puts them there?",
-        "accepts": ["not-home"]
-      },
-      {
-        "id": "coverup",
-        "label": "Cover-up",
-        "prompt": "How did they hide it?",
-        "accepts": ["dead-text", "couch-post"]
-      }
+   },
+   {
+    "text": "16 November 2019. Renata Kilbride, face down on the slipway. Police call it a fall. In nine days the file is closed.",
+    "slide": "police",
+    "fx": [
+     "police"
+    ],
+    "camera": "left",
+    "length": 12.36,
+    "cues": [
+     0,
+     3.25,
+     7.4,
+     9.65
     ]
-  },
-  "endings": {
-    "solved": {
-      "title": "Charged",
-      "paragraphs": [
-        "Joanne Sipe was arrested at a marina two counties south, on the boat. The shackle was still aboard. She had been using it on the anchor chain for six years.",
-        "She pleaded to second degree murder in the autumn. In her statement she said Renata had not even been angry, only confused, and had asked her to help find out who was doing it.",
-        "Renata's sister collected the phone from the evidence desk. She wanted to know whether it still worked."
-      ]
-    },
-    "weak": {
-      "title": "Returned by the prosecutor",
-      "paragraphs": [
-        "The prosecutor's office sent the file back with a yellow note: right person, wrong proof. The evidence attached does not support every part of the charge.",
-        "Sipe has hired a lawyer. Go back through your findings and make each one answer the question beside it."
-      ]
-    },
-    "wrong": {
-      "owen": {
-        "title": "Case dismissed",
-        "paragraphs": [
-          "Owen Kilbride's lawyer put him at a casino cash machine 110 km away while his wife was dying. It took the judge eleven minutes.",
-          "He lost his job over the arrest. Whoever killed Renata read about it in the paper."
-        ]
-      },
-      "harkell": {
-        "title": "Case dismissed",
-        "paragraphs": [
-          "Three harbour commissioners swore that Desmond Harkell was boring them about dredging fees at the time of death. One of them had kept notes.",
-          "He hid a theft from the police to protect his company's name. That is not the same as murder, and his lawyers have made sure everyone knows it."
-        ]
-      }
-    }
-  },
-  "intro": {
-    "beats": [
-      { "text": "Port Calloway. Six years ago a bookkeeper worked late at this boatyard. She never made it home.", "slide": "streetlamp", "camera": "in", "length": 7.55, "cues": [0.6, 2.4, 6.35] },
-      { "text": "16 November 2019. Renata Kilbride, face down on the slipway. Police call it a fall. In nine days the file is closed.", "slide": "police", "fx": ["police"], "camera": "left", "length": 12.36, "cues": [0, 3.25, 7.4, 9.65] },
-      { "text": "She was 34. She kept the books for everyone else. She kept her phone locked.", "slide": "polaroid", "camera": "in", "length": 8.36, "cues": [0, 2.65, 5.55] },
-      { "text": "It took six years to open that phone. Three people swore statements. Someone is lying.", "slide": "evidence", "camera": "out", "length": 7.47, "cues": [0, 2.85, 5.35] }
+   },
+   {
+    "text": "She was 34. She kept the books for everyone else. She kept her phone locked.",
+    "slide": "polaroid",
+    "camera": "in",
+    "length": 8.36,
+    "cues": [
+     0,
+     2.65,
+     5.55
     ]
-  },
-  "links": [
-    { "from": "owen", "to": "victim", "label": "Separated, selling the house" },
-    { "from": "harkell", "to": "victim", "label": "Her employer" },
-    { "from": "sipe", "to": "victim", "label": "Six years at the next desk" },
-    { "from": "harkell", "to": "sipe", "label": "Employer" },
-    {
-      "from": "owen",
-      "to": "victim",
-      "label": "Texted her that evening",
-      "requires": ["owen-texts"]
-    },
-    {
-      "from": "owen",
-      "to": "victim",
-      "label": "110 km away that night",
-      "requires": ["owen-casino"]
-    },
-    {
-      "from": "harkell",
-      "to": "victim",
-      "label": "She warned him in writing",
-      "requires": ["harkell-knew"]
-    },
-    {
-      "from": "harkell",
-      "to": "sipe",
-      "label": "Paid her fake company",
-      "requires": ["money-trail"]
-    },
-    {
-      "from": "sipe",
-      "to": "victim",
-      "label": "Held a dead woman's phone",
-      "requires": ["dead-text", "not-home"]
-    }
+   },
+   {
+    "text": "It took six years to open that phone. Three people swore statements. Someone is lying.",
+    "slide": "evidence",
+    "camera": "out",
+    "length": 7.47,
+    "cues": [
+     0,
+     2.85,
+     5.35
+    ]
+   }
   ]
+ },
+ "people": {
+  "owen": {
+   "name": "Owen Kilbride",
+   "role": "Husband, living apart",
+   "stats": [
+    "Roofer, 45",
+    "183 cm",
+    "Burn scar, right forearm"
+   ],
+   "look": {
+    "build": 1.06,
+    "jaw": 1.12,
+    "hair": "crop",
+    "beard": true,
+    "hairColour": "black",
+    "skin": 2,
+    "coat": "#4b5a6b",
+    "shirt": "#8a3a30",
+    "age": 45,
+    "frown": 1
+   },
+   "print": {
+    "type": "loop",
+    "seed": 11
+   }
+  },
+  "jo": {
+   "name": "Jo Sipe",
+   "role": "Yard dispatcher, best friend",
+   "stats": [
+    "Dispatcher, 43",
+    "174 cm",
+    "Fair hair, tied up. Orange yard jacket"
+   ],
+   "look": {
+    "build": 0.95,
+    "jaw": 0.93,
+    "hair": "bun",
+    "hairColour": "fair",
+    "skin": 1,
+    "coat": "#a8642a",
+    "shirt": "#e0d8c8",
+    "age": 43,
+    "lips": true
+   },
+   "print": {
+    "type": "whorl",
+    "seed": 22
+   }
+  },
+  "harkell": {
+   "name": "Desmond Harkell",
+   "role": "Owner, Tidewell Marine Salvage",
+   "stats": [
+    "Company owner, 67",
+    "177 cm",
+    "Walks with a cane"
+   ],
+   "look": {
+    "build": 1.12,
+    "jaw": 1.08,
+    "hair": "bald",
+    "glasses": true,
+    "skin": 0,
+    "coat": "#3b3f58",
+    "shirt": "#d8d2c2",
+    "tie": true,
+    "tieColour": "#8a6a22",
+    "age": 67,
+    "nose": 1.25
+   },
+   "print": {
+    "type": "arch",
+    "seed": 33
+   }
+  },
+  "dembrow": {
+   "name": "Curtis Dembrow",
+   "role": "Yard hand. Found the body",
+   "stats": [
+    "Yard hand, 36",
+    "180 cm",
+    "Van, plate KLR 228"
+   ],
+   "look": {
+    "build": 1.02,
+    "jaw": 1,
+    "hair": "short",
+    "hairColour": "red",
+    "skin": 0,
+    "hat": "beanie",
+    "hatColour": "#5a6b3e",
+    "coat": "#6d6a3a",
+    "top": "plain",
+    "age": 36,
+    "scar": true,
+    "nose": 1.3
+   },
+   "print": {
+    "type": "loop",
+    "seed": 44
+   }
+  },
+  "pruett": {
+   "name": "Sgt. Lowell Pruett",
+   "role": "Closed the case in 2019",
+   "stats": [
+    "Police sergeant, 58",
+    "185 cm",
+    "Patrol car 6"
+   ],
+   "look": {
+    "build": 1.08,
+    "jaw": 1.15,
+    "hair": "quiff",
+    "hairColour": "grey",
+    "tache": true,
+    "skin": 1,
+    "coat": "#2c3a52",
+    "shirt": "#9fb0bd",
+    "tie": true,
+    "tieColour": "#23262f",
+    "badge": true,
+    "age": 58
+   },
+   "print": {
+    "type": "whorl",
+    "seed": 55
+   }
+  },
+  "celia": {
+   "name": "Celia Voss",
+   "role": "Older sister",
+   "stats": [
+    "Nurse, 41",
+    "168 cm",
+    "Calloway General Hospital"
+   ],
+   "look": {
+    "build": 0.92,
+    "jaw": 0.9,
+    "hair": "bob",
+    "hairColour": "brown",
+    "skin": 1,
+    "coat": "#3f7d78",
+    "shirt": "#dfe6e0",
+    "age": 41,
+    "lips": true
+   },
+   "print": {
+    "type": "arch",
+    "seed": 66
+   }
+  },
+  "tolland": {
+   "name": "Hugh Tolland",
+   "role": "Clerk, Harbour Commission",
+   "stats": [
+    "Clerk, 55",
+    "176 cm",
+    "Harbour House, 2 Quay Street"
+   ],
+   "look": {
+    "build": 0.94,
+    "jaw": 0.95,
+    "hair": "thin",
+    "hairColour": "brown",
+    "skin": 1,
+    "coat": "#6b5a44",
+    "shirt": "#e2dccb",
+    "tie": true,
+    "tieColour": "#35553f",
+    "glasses": true,
+    "age": 55,
+    "smile": 1
+   },
+   "print": {
+    "type": "double",
+    "seed": 77
+   }
+  }
+ },
+ "docs": [
+  {
+   "id": "incident",
+   "kind": "report",
+   "group": "2019 file",
+   "title": "Incident report",
+   "ref": "PCPD 19-1187",
+   "start": true,
+   "blocks": [
+    {
+     "t": "kv",
+     "k": "Officer",
+     "v": "Sgt. L. Pruett"
+    },
+    {
+     "t": "kv",
+     "k": "Closed",
+     "v": "25 Nov 2019. Accidental death"
+    },
+    {
+     "t": "h",
+     "text": "What was found"
+    },
+    {
+     "t": "p",
+     "id": "found",
+     "text": "C. Dembrow, yard hand, found the deceased at 06:40 on Saturday 16 Nov 2019. Face down on the lower slipway."
+    },
+    {
+     "t": "p",
+     "id": "weather",
+     "text": "Dry night. No rain since Wednesday."
+    },
+    {
+     "t": "h",
+     "text": "What we decided"
+    },
+    {
+     "t": "p",
+     "id": "ruling",
+     "text": "She slipped in the dark and struck her head on the concrete edge of the slipway. Nobody else involved."
+    },
+    {
+     "t": "p",
+     "id": "lasttext",
+     "text": "Friend J. Sipe showed a text sent by the deceased at 22:48. Time of fall taken as just after."
+    },
+    {
+     "t": "p",
+     "id": "patrol",
+     "text": "Patrol car 6 walked the yard at 21:10. All quiet. Workshop dark and locked. L.P."
+    }
+   ]
+  },
+  {
+   "id": "autopsy",
+   "kind": "report",
+   "group": "2019 file",
+   "title": "Autopsy report",
+   "ref": "ME 2019-0417",
+   "start": true,
+   "blocks": [
+    {
+     "t": "img",
+     "src": "cast",
+     "alt": "Plaster cast of a skull fracture with a curved edge, next to a ruler."
+    },
+    {
+     "t": "kv",
+     "k": "Pathologist",
+     "v": "Dr. I. Vantongeren"
+    },
+    {
+     "t": "kv",
+     "k": "Examined",
+     "v": "17 Nov 2019, 09:15"
+    },
+    {
+     "t": "p",
+     "id": "tod",
+     "text": "Died between 20:30 and 22:00 on Friday 15 Nov 2019."
+    },
+    {
+     "t": "p",
+     "id": "wound",
+     "text": "Broken skull, back of the head. The edge of the wound is curved, 41 mm across. Traces of zinc, as on galvanised steel."
+    },
+    {
+     "t": "p",
+     "id": "bleeding",
+     "text": "Deep cut over the fracture. She would have bled heavily where she fell."
+    },
+    {
+     "t": "img",
+     "src": "boots",
+     "alt": "The backs of two boot heels, with flecks of grey paint."
+    },
+    {
+     "t": "p",
+     "id": "heels",
+     "text": "Both boot heels scraped. Flakes of grey floor paint in the rubber."
+    },
+    {
+     "t": "note",
+     "text": "The sergeant was told about the shape of the wound by telephone. He did not ring back."
+    }
+   ]
+  },
+  {
+   "id": "st-owen",
+   "kind": "tape",
+   "group": "2019 file",
+   "title": "Tape: Owen Kilbride",
+   "ref": "Taken 17 Nov 2019",
+   "start": true,
+   "person": "owen",
+   "blocks": [
+    {
+     "t": "audio",
+     "audio": "case01-witness-owen",
+     "label": "Interview tape, Owen Kilbride",
+     "length": 16.93,
+     "cues": [
+      0,
+      8.4,
+      14.2
+     ],
+     "ids": [
+      "contact",
+      "home",
+      "hurt"
+     ]
+    },
+    {
+     "t": "q",
+     "text": "When were you last in touch with your wife?"
+    },
+    {
+     "t": "a",
+     "id": "contact",
+     "text": "Week before, maybe more. We talk through lawyers now. I didn't call her, didn't text her."
+    },
+    {
+     "t": "q",
+     "text": "Where were you on Friday night?"
+    },
+    {
+     "t": "a",
+     "id": "home",
+     "text": "At home in Fennick. All night. On my own, so no, nobody can tell you that."
+    },
+    {
+     "t": "q",
+     "text": "Did you want her hurt?"
+    },
+    {
+     "t": "a",
+     "id": "hurt",
+     "text": "I wanted my half of the house. That's all I wanted."
+    }
+   ]
+  },
+  {
+   "id": "st-jo",
+   "kind": "tape",
+   "group": "2019 file",
+   "title": "Tape: Jo Sipe",
+   "ref": "Taken 16 Nov 2019",
+   "start": true,
+   "person": "jo",
+   "blocks": [
+    {
+     "t": "audio",
+     "audio": "case01-witness-sipe",
+     "label": "Interview tape, Joanne Sipe",
+     "length": 40.59,
+     "cues": [
+      0,
+      8.3,
+      18.3,
+      32.5
+     ],
+     "ids": [
+      "left",
+      "home",
+      "text",
+      "books"
+     ]
+    },
+    {
+     "t": "q",
+     "text": "When did you last see Renata?"
+    },
+    {
+     "t": "a",
+     "id": "left",
+     "text": "Half five, when I clocked off. She was still at her desk. She was always still at her desk."
+    },
+    {
+     "t": "q",
+     "text": "And after that?"
+    },
+    {
+     "t": "a",
+     "id": "home",
+     "text": "Home by six, and I never left the flat again. Soup, telly, bed."
+    },
+    {
+     "t": "q",
+     "text": "Did you hear from her?"
+    },
+    {
+     "t": "a",
+     "id": "text",
+     "text": "She texted me at 22:48. Said she was going down to the slip to clear her head. I told her to be careful. That was the last thing I ever said to her."
+    },
+    {
+     "t": "q",
+     "text": "Was she worried about work?"
+    },
+    {
+     "t": "a",
+     "id": "books",
+     "text": "I couldn't tell you. I send boats out and I answer the radio. I have nothing to do with invoices or the accounts system."
+    }
+   ]
+  },
+  {
+   "id": "st-harkell",
+   "kind": "tape",
+   "group": "2019 file",
+   "title": "Tape: Desmond Harkell",
+   "ref": "Taken 18 Nov 2019",
+   "start": true,
+   "person": "harkell",
+   "blocks": [
+    {
+     "t": "audio",
+     "audio": "case01-witness-harkell",
+     "label": "Interview tape, Desmond Harkell",
+     "length": 30.85,
+     "cues": [
+      0,
+      11.2,
+      21.9
+     ],
+     "ids": [
+      "noproblem",
+      "meeting",
+      "keys"
+     ]
+    },
+    {
+     "t": "q",
+     "text": "Had she raised any problem with you?"
+    },
+    {
+     "t": "a",
+     "id": "noproblem",
+     "text": "None. Not a word about the accounts. She was a quiet girl and the books were in order."
+    },
+    {
+     "t": "q",
+     "text": "Where were you on Friday evening?"
+    },
+    {
+     "t": "a",
+     "id": "meeting",
+     "text": "Harbour Commission. Seven o'clock until gone ten. Ask any of them, they had to listen to me."
+    },
+    {
+     "t": "q",
+     "text": "Who has keys to the yard?"
+    },
+    {
+     "t": "a",
+     "id": "keys",
+     "text": "Office staff have alarm codes. Everybody gets their own. The workshop is alarmed separately because of the tools."
+    }
+   ]
+  },
+  {
+   "id": "elim",
+   "kind": "prints",
+   "group": "2019 file",
+   "title": "Elimination prints",
+   "ref": "PCPD 19-1187 / P",
+   "start": true,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Right thumbs, taken 17 Nov 2019 from everyone with a reason to be in the yard."
+    },
+    {
+     "t": "print",
+     "id": "pr-owen",
+     "person": "owen"
+    },
+    {
+     "t": "print",
+     "id": "pr-jo",
+     "person": "jo"
+    },
+    {
+     "t": "print",
+     "id": "pr-harkell",
+     "person": "harkell"
+    },
+    {
+     "t": "print",
+     "id": "pr-dembrow",
+     "person": "dembrow"
+    },
+    {
+     "t": "print",
+     "id": "pr-celia",
+     "person": "celia"
+    }
+   ]
+  },
+  {
+   "id": "msgs",
+   "kind": "phone",
+   "group": "Her phone",
+   "title": "Messages",
+   "ref": "State lab, 2 Feb 2026",
+   "day": 2,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Jo"
+    },
+    {
+     "t": "msg",
+     "id": "m1",
+     "dir": "in",
+     "time": "14 Nov 12:10",
+     "text": "Lunch? I'm starving and dispatch is dead"
+    },
+    {
+     "t": "msg",
+     "id": "m2",
+     "dir": "out",
+     "time": "14 Nov 12:11",
+     "text": "cant, up to my neck. grayline again. tell you later jo"
+    },
+    {
+     "t": "msg",
+     "id": "m3",
+     "dir": "in",
+     "time": "14 Nov 12:13",
+     "text": "You work too hard. It's only paper x"
+    },
+    {
+     "t": "msg",
+     "id": "m4",
+     "dir": "out",
+     "time": "15 Nov 19:48",
+     "text": "still here jo. can you come look at something"
+    },
+    {
+     "t": "msg",
+     "id": "last",
+     "dir": "out",
+     "time": "15 Nov 22:48",
+     "text": "Heading down to the slip to clear my head, Joanne. Don't wait up."
+    },
+    {
+     "t": "msg",
+     "id": "m6",
+     "dir": "in",
+     "time": "15 Nov 22:50",
+     "text": "Be careful down there! It gets slippery. x"
+    },
+    {
+     "t": "h",
+     "text": "D. Harkell, work"
+    },
+    {
+     "t": "msg",
+     "id": "d1",
+     "dir": "out",
+     "time": "14 Nov 16:05",
+     "text": "can i have half an hour tomorrow. its grayline fittings. ive been through 14 months of invoices and i dont think the company exists"
+    },
+    {
+     "t": "msg",
+     "id": "d2",
+     "dir": "in",
+     "time": "14 Nov 16:31",
+     "text": "My office, Friday at 5. Bring it on paper. Don't put any more of this in writing."
+    },
+    {
+     "t": "h",
+     "text": "Sis"
+    },
+    {
+     "t": "msg",
+     "id": "c1",
+     "dir": "out",
+     "time": "13 Nov 21:02",
+     "text": "that 22 thousand was mums. if its not back by friday im telling everyone what you did with it"
+    },
+    {
+     "t": "msg",
+     "id": "c2",
+     "dir": "in",
+     "time": "13 Nov 21:40",
+     "text": "You wouldnt dare"
+    },
+    {
+     "t": "h",
+     "text": "Owen"
+    },
+    {
+     "t": "msg",
+     "id": "o1",
+     "dir": "in",
+     "time": "15 Nov 18:22",
+     "text": "Im driving over tonight. We are settling the house thing"
+    },
+    {
+     "t": "msg",
+     "id": "o2",
+     "dir": "out",
+     "time": "15 Nov 18:25",
+     "text": "dont. i mean it owen. im at the yard till late anyway"
+    },
+    {
+     "t": "msg",
+     "id": "o3",
+     "dir": "in",
+     "time": "15 Nov 18:41",
+     "text": "Fine. Forget it"
+    },
+    {
+     "t": "h",
+     "text": "Curtis, yard"
+    },
+    {
+     "t": "msg",
+     "id": "k1",
+     "dir": "out",
+     "time": "15 Nov 12:05",
+     "text": "i counted the brass again curtis. 300 kilos short. i have to tell des on monday"
+    },
+    {
+     "t": "msg",
+     "id": "k2",
+     "dir": "in",
+     "time": "15 Nov 12:31",
+     "text": "Do that and your finished"
+    }
+   ]
+  },
+  {
+   "id": "calls",
+   "kind": "phone",
+   "group": "Her phone",
+   "title": "Calls and voicemail",
+   "ref": "State lab, 2 Feb 2026",
+   "day": 2,
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "When",
+      "Who",
+      "What"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "sis",
+     "cells": [
+      "14 Nov 20:10",
+      "Sis",
+      "Rang her, 11 min"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "house",
+     "cells": [
+      "15 Nov 16:20",
+      "Harbour House, switchboard",
+      "Rang them, 6 min"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "c-owen",
+     "cells": [
+      "15 Nov 18:19",
+      "Owen",
+      "Missed. Voicemail"
+     ]
+    },
+    {
+     "t": "audio",
+     "audio": "case01-call-01",
+     "label": "voicemail from Owen",
+     "length": 14.76,
+     "cues": [
+      0,
+      4.8,
+      12.1
+     ],
+     "ids": [
+      "vm-owen1",
+      "vm-owen2",
+      "vm-owen3"
+     ]
+    },
+    {
+     "t": "a",
+     "id": "vm-owen1",
+     "text": "Ren, it's me. Pick up. I know you're looking at the phone."
+    },
+    {
+     "t": "a",
+     "id": "vm-owen2",
+     "text": "I'm done doing this through lawyers. I'll drive over tonight and we'll settle the house, you and me."
+    },
+    {
+     "t": "a",
+     "id": "vm-owen3",
+     "text": "Just... call me back, all right?"
+    },
+    {
+     "t": "row",
+     "id": "c-jo",
+     "cells": [
+      "15 Nov 19:47",
+      "Jo",
+      "Rang her. Voicemail"
+     ]
+    },
+    {
+     "t": "audio",
+     "audio": "case01-call-03",
+     "label": "voicemail from Ren",
+     "length": 17.16,
+     "cues": [
+      0,
+      5.8,
+      12.5
+     ],
+     "ids": [
+      "vm-ren1",
+      "vm-ren2",
+      "vm-ren3"
+     ]
+    },
+    {
+     "t": "a",
+     "id": "vm-ren1",
+     "text": "Jo, it's me. Are you there? No. Okay."
+    },
+    {
+     "t": "a",
+     "id": "vm-ren2",
+     "text": "It's the Grayline thing. Somebody in this building is signing them off, and I think I can see how."
+    },
+    {
+     "t": "a",
+     "id": "vm-ren3",
+     "text": "I just need another pair of eyes on it. Yours, preferably. I'll text you."
+    },
+    {
+     "t": "row",
+     "id": "c-des",
+     "cells": [
+      "15 Nov 22:31",
+      "D. Harkell, work",
+      "Missed. Voicemail"
+     ]
+    },
+    {
+     "t": "audio",
+     "audio": "case01-call-02",
+     "label": "voicemail from D. Harkell",
+     "length": 30.12,
+     "cues": [
+      0,
+      8.2,
+      22.2
+     ],
+     "ids": [
+      "vm-des1",
+      "vm-des2",
+      "vm-des3"
+     ]
+    },
+    {
+     "t": "a",
+     "id": "vm-des1",
+     "text": "Renata. Desmond Harkell. The Commission has only just let me out."
+    },
+    {
+     "t": "a",
+     "id": "vm-des2",
+     "text": "I've been thinking about these Grayline invoices of yours. Monday morning we open the books together, you and I, with the door shut."
+    },
+    {
+     "t": "a",
+     "id": "vm-des3",
+     "text": "Until then, not a word to anybody. Go home, girl. It's late."
+    }
+   ]
+  },
+  {
+   "id": "phonelog",
+   "kind": "phone",
+   "group": "Her phone",
+   "title": "Phone and wristband log",
+   "ref": "State lab, 2 Feb 2026",
+   "day": 2,
+   "blocks": [
+    {
+     "t": "img",
+     "src": "bag",
+     "alt": "A phone in an evidence bag."
+    },
+    {
+     "t": "h",
+     "text": "Wristband"
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov",
+      "Pulse"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "b2",
+     "cells": [
+      "21:02",
+      "91"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "b3",
+     "cells": [
+      "21:11",
+      "128"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "pulse",
+     "cells": [
+      "21:14",
+      "Last heartbeat"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "b5",
+     "cells": [
+      "21:15 on",
+      "Nothing"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Unlocking"
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov",
+      "How"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "u2",
+     "cells": [
+      "19:47",
+      "Her fingerprint"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "u3",
+     "cells": [
+      "21:19",
+      "Passcode, third try"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "u4",
+     "cells": [
+      "22:46",
+      "Passcode"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Wi-Fi joined"
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov",
+      "Access point",
+      "Until"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "n1",
+     "cells": [
+      "08:31",
+      "AP-7C10",
+      "21:20"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "n2",
+     "cells": [
+      "21:24",
+      "AP-3A55",
+      "22:33"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "n3",
+     "cells": [
+      "22:41",
+      "AP-7C10",
+      "23:14"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "The phone remembers networks it has used before and joins them by itself. The lab has codes, not names."
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "kind": "table",
+   "group": "Records",
+   "title": "Workshop alarm log",
+   "ref": "Brightlock Security",
+   "blocks": [
+    {
+     "t": "note",
+     "text": "Codes: 01 Harkell. 04 R. Kilbride. 07 Sipe. 11 Dembrow."
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "When",
+      "What",
+      "Code"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "a1",
+     "cells": [
+      "15 Nov 17:12",
+      "Locked",
+      "11"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "open",
+     "cells": [
+      "15 Nov 20:58",
+      "Opened",
+      "07"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "shut",
+     "cells": [
+      "15 Nov 23:12",
+      "Locked",
+      "07"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "morn",
+     "cells": [
+      "16 Nov 06:31",
+      "Opened",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ledger",
+   "kind": "table",
+   "group": "Records",
+   "title": "Tidewell payments ledger",
+   "ref": "Accounts system export",
+   "blocks": [
+    {
+     "t": "note",
+     "text": "T1 is the terminal in the owner's office. T2 is accounts. T4 is dispatch."
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Paid to",
+      "Amount",
+      "Login, terminal"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "l1",
+     "cells": [
+      "3 Sep 2019",
+      "Calloway Diesel",
+      "2,218.40",
+      "rkilbride, T2"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "gray1",
+     "cells": [
+      "1 Oct 2019, 10:12",
+      "Grayline Fittings",
+      "4,850.00",
+      "jsipe, T1"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "guard",
+     "cells": [
+      "11 Oct 2019",
+      "L. Pruett, night guard, cash",
+      "400.00",
+      "dharkell, T1"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "gray2",
+     "cells": [
+      "31 Oct 2019, 10:40",
+      "Grayline Fittings",
+      "6,200.00",
+      "jsipe, T1"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "guard2",
+     "cells": [
+      "8 Nov 2019",
+      "L. Pruett, night guard, cash",
+      "400.00",
+      "dharkell, T1"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "l5",
+     "cells": [
+      "12 Nov 2019",
+      "Port Calloway Water",
+      "184.10",
+      "rkilbride, T2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "network",
+   "kind": "table",
+   "group": "Records",
+   "title": "Public Wi-Fi register",
+   "ref": "Port Calloway Council",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Access point",
+      "Where it is"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "w1",
+     "cells": [
+      "AP-1F02",
+      "Bus station"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "yard",
+     "cells": [
+      "AP-7C10",
+      "Tidewell Marine Salvage, yard office"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "w3",
+     "cells": [
+      "AP-22D8",
+      "Ferry terminal"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "hh",
+     "cells": [
+      "AP-3A55",
+      "Harbour House, 2 Quay Street"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "w5",
+     "cells": [
+      "AP-90B1",
+      "Calloway General, main hall"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Harbour House is six minutes on foot from the yard, along the quay."
+    }
+   ]
+  },
+  {
+   "id": "policy",
+   "kind": "report",
+   "group": "Records",
+   "title": "Life insurance policy",
+   "ref": "Harbour Mutual LM-4471",
+   "blocks": [
+    {
+     "t": "kv",
+     "k": "Insured",
+     "v": "Renata Kilbride"
+    },
+    {
+     "t": "kv",
+     "k": "Pays",
+     "v": "180,000"
+    },
+    {
+     "t": "p",
+     "id": "was",
+     "text": "Paid to, from 2014: Owen Kilbride, husband."
+    },
+    {
+     "t": "p",
+     "id": "now",
+     "text": "Paid to, changed 2 Nov 2019: Celia Voss, sister."
+    },
+    {
+     "t": "p",
+     "id": "told",
+     "text": "No letter about the change was sent to Mr Kilbride."
+    },
+    {
+     "t": "p",
+     "id": "paid",
+     "text": "Paid out 9 Jan 2020 to C. Voss."
+    }
+   ]
+  },
+  {
+   "id": "roster",
+   "kind": "table",
+   "group": "Records",
+   "title": "Hospital roster, 15 Nov 2019",
+   "ref": "Calloway General, Ward 6",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Shift",
+      "Nurse",
+      "Note"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "r1",
+     "cells": [
+      "19:00 to 07:00",
+      "P. Adeyemi",
+      "Covers C. Voss"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "voss",
+     "cells": [
+      "19:00 to 07:00",
+      "C. Voss",
+      "Not on ward"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "r3",
+     "cells": [
+      "19:00 to 07:00",
+      "M. Lund",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berths",
+   "kind": "table",
+   "group": "Records",
+   "title": "Berth register, North Quay",
+   "ref": "Harbour Commission",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Berth",
+      "Boat",
+      "Tenant",
+      "Fees"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "e12",
+     "cells": [
+      "12",
+      "Lady Jean",
+      "A. Moss",
+      "Paid"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "e13",
+     "cells": [
+      "13",
+      "Empty",
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "row",
+     "id": "e14",
+     "cells": [
+      "14",
+      "Merganser",
+      "Grayline Fittings",
+      "Waived. By order, H.T."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "e15",
+     "cells": [
+      "15",
+      "Petrel",
+      "Harbour pilots",
+      "Paid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "courier",
+   "kind": "photo",
+   "group": "Records",
+   "title": "Newspaper negative",
+   "ref": "Calloway Courier, 15 Nov 2019",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "press",
+     "alt": "Black and white press photograph of a council chamber during a tea break.",
+     "spots": [
+      {
+       "id": "clock",
+       "x": 58,
+       "y": 20,
+       "w": 12,
+       "h": 17,
+       "text": "The wall clock says 21:12."
+      },
+      {
+       "id": "harkell",
+       "x": 31,
+       "y": 37,
+       "w": 18,
+       "h": 62,
+       "text": "Bald man, glasses, cane, teacup. That is Desmond Harkell."
+      },
+      {
+       "id": "comm",
+       "x": 0,
+       "y": 35,
+       "w": 28,
+       "h": 64,
+       "text": "Ruiz and Boyle, with tea. The photographer says Tranter was behind him, holding the flash."
+      },
+      {
+       "id": "chair",
+       "x": 48,
+       "y": 48,
+       "w": 14,
+       "h": 14,
+       "text": "The plate says CLERK. The chair behind it is empty."
+      },
+      {
+       "id": "hooks",
+       "x": 69,
+       "y": 39,
+       "w": 15,
+       "h": 19,
+       "text": "Four coat hooks. Three coats."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Caption on the sleeve: \"Tea break at the dredging hearing.\" Never printed."
+    }
+   ]
+  },
+  {
+   "id": "dispatch",
+   "kind": "table",
+   "group": "Records",
+   "title": "Patrol car tracker, car 6",
+   "ref": "PCPD dispatch",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "diner",
+     "alt": "Patrol car 6 parked outside a neon diner at night."
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov 2019",
+      "Where",
+      "Engine"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "g1",
+     "cells": [
+      "20:38",
+      "Mabel's Diner, Route 9",
+      "Off"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "diner",
+     "cells": [
+      "20:38 to 21:52",
+      "Mabel's Diner, Route 9",
+      "Off"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "g3",
+     "cells": [
+      "22:10",
+      "Police station",
+      "Off"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recovery",
+   "kind": "table",
+   "group": "Records",
+   "title": "Controlled drugs book",
+   "ref": "Calloway General, Recovery",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov",
+      "Given by",
+      "Seen by"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "v1",
+     "cells": [
+      "20:50",
+      "C. Voss",
+      "Dr. Amin"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "v2",
+     "cells": [
+      "21:20",
+      "C. Voss",
+      "Dr. Amin"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "v3",
+     "cells": [
+      "22:05",
+      "C. Voss",
+      "K. Byrne"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bank-owen",
+   "kind": "table",
+   "group": "Warrants",
+   "title": "Bank log, Owen Kilbride",
+   "ref": "Fennick Savings",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov 2019",
+      "What",
+      "Amount"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "fuel",
+     "cells": [
+      "19:34",
+      "Fuel, Route 9 northbound",
+      "-41.20"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "casino1",
+     "cells": [
+      "20:51",
+      "Cash machine, Copperline Casino, 110 km north",
+      "-300.00"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "casino2",
+     "cells": [
+      "22:17",
+      "Cash machine, Copperline Casino",
+      "-300.00"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atm",
+   "kind": "photo",
+   "group": "Warrants",
+   "title": "Cash machine camera",
+   "ref": "Copperline Casino, 15 Nov 2019, 20:51",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "atm",
+     "alt": "Black and white security picture of a man and a woman at a cash machine.",
+     "spots": [
+      {
+       "id": "man",
+       "x": 25,
+       "y": 20,
+       "w": 30,
+       "h": 78,
+       "text": "Dark beard. A pale burn scar on his right forearm."
+      },
+      {
+       "id": "woman",
+       "x": 56,
+       "y": 19,
+       "w": 16,
+       "h": 74,
+       "text": "Fair hair, tied up. Yard jacket, and a patch that reads TMS."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Stamped 15 Nov 2019, 20:51."
+    }
+   ]
+  },
+  {
+   "id": "jophone",
+   "kind": "phone",
+   "group": "Warrants",
+   "title": "Jo Sipe's phone, backup",
+   "ref": "State lab",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "O."
+    },
+    {
+     "t": "msg",
+     "id": "j1",
+     "dir": "in",
+     "time": "15 Nov 18:44",
+     "text": "Shes not having it. Forget her. Copperline?"
+    },
+    {
+     "t": "msg",
+     "id": "j2",
+     "dir": "out",
+     "time": "15 Nov 18:46",
+     "text": "Pick me up at 7. Back gate not the front x"
+    },
+    {
+     "t": "h",
+     "text": "Wi-Fi"
+    },
+    {
+     "t": "cols",
+     "cells": [
+      "15 Nov",
+      "Network",
+      "What"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "left",
+     "cells": [
+      "18:58",
+      "JoSipe_Home",
+      "Left"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "back",
+     "cells": [
+      "16 Nov 01:20",
+      "JoSipe_Home",
+      "Joined"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Photo data"
+    },
+    {
+     "t": "row",
+     "id": "soup",
+     "cells": [
+      "IMG_2219, soup",
+      "Taken 3 Nov",
+      "Posted 15 Nov 21:31"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Notes"
+    },
+    {
+     "t": "p",
+     "id": "win",
+     "text": "Copperline 1 Nov, WON 9,600!!! Boat money. Tell nobody"
+    }
+   ]
+  },
+  {
+   "id": "graybank",
+   "kind": "report",
+   "group": "Warrants",
+   "title": "Grayline Fittings, bank file",
+   "ref": "Norrland Commercial",
+   "blocks": [
+    {
+     "t": "kv",
+     "k": "Opened",
+     "v": "14 Jun 2018"
+    },
+    {
+     "t": "kv",
+     "k": "Registered at",
+     "v": "Berth 14, North Quay"
+    },
+    {
+     "t": "p",
+     "id": "sign",
+     "text": "One person may sign: Hugh Edmund Tolland."
+    },
+    {
+     "t": "p",
+     "id": "cash",
+     "text": "61,300 paid in over 14 months, all from Tidewell Marine Salvage. All of it taken out in cash."
+    }
+   ]
+  },
+  {
+   "id": "latent",
+   "kind": "prints",
+   "group": "Lab",
+   "title": "Print lifted from her phone",
+   "ref": "Lab 26-0093-L",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Right thumb, on the glass over the passcode keys. Not hers. Left over her own prints, so it came after her last touch."
+    },
+    {
+     "t": "print",
+     "id": "thumb",
+     "latent": "tolland"
+    },
+    {
+     "t": "note",
+     "text": "Compare it with a print card. Look at the middle first, then count the breaks."
+    }
+   ]
+  },
+  {
+   "id": "shacklelab",
+   "kind": "report",
+   "group": "Lab",
+   "title": "Shackle from Berth 14",
+   "ref": "Lab 26-0101",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "tray",
+     "alt": "A steel shackle stamped TMS 41 on a lab tray."
+    },
+    {
+     "t": "p",
+     "id": "size",
+     "text": "Bow shackle, galvanised steel, 41 mm across the bow. Stamped TMS 41."
+    },
+    {
+     "t": "p",
+     "id": "dent",
+     "text": "The curve of the bow fits the plaster cast of the skull fracture, chip for chip."
+    }
+   ]
+  },
+  {
+   "id": "minutes",
+   "kind": "report",
+   "group": "Brought in",
+   "title": "Harbour Commission minutes",
+   "ref": "Certified copy, 15 Nov 2019",
+   "blocks": [
+    {
+     "t": "kv",
+     "k": "Present",
+     "v": "Ruiz, Tranter, Boyle"
+    },
+    {
+     "t": "kv",
+     "k": "Clerk",
+     "v": "H. Tolland"
+    },
+    {
+     "t": "kv",
+     "k": "Press",
+     "v": "Calloway Courier"
+    },
+    {
+     "t": "p",
+     "id": "start",
+     "text": "Opened 19:00."
+    },
+    {
+     "t": "p",
+     "id": "speak",
+     "text": "Mr Harkell spoke on dredging fees at 19:20, 20:45 and 21:30."
+    },
+    {
+     "t": "p",
+     "id": "through",
+     "text": "The Commission sat without a break."
+    },
+    {
+     "t": "p",
+     "id": "end",
+     "text": "Closed 22:25. Mr Harkell signed the book on leaving."
+    }
+   ]
+  },
+  {
+   "id": "envelope",
+   "kind": "report",
+   "group": "Brought in",
+   "title": "Unsigned letter",
+   "ref": "Under the door, 10 Feb 2026",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "letter",
+     "alt": "An envelope addressed in blue handwriting."
+    },
+    {
+     "t": "p",
+     "id": "ask",
+     "text": "ASK WHO HAD HER PHONE AT 21:24. SHE WAS ALREADY DEAD."
+    },
+    {
+     "t": "note",
+     "text": "The envelope is addressed by hand, in Renata Kilbride's writing."
+    }
+   ]
+  },
+  {
+   "id": "ticket",
+   "kind": "report",
+   "group": "Brought in",
+   "title": "Scrapyard ticket",
+   "ref": "Haldane Metals, Fennick",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "weigh",
+     "alt": "A van on a scrapyard weighbridge at night. Plate KLR 228."
+    },
+    {
+     "t": "kv",
+     "k": "When",
+     "v": "15 Nov 2019, 21:06"
+    },
+    {
+     "t": "p",
+     "id": "plate",
+     "text": "Van, plate KLR 228. 300 kg mixed brass. Paid cash. Driver kept in the yard until 21:40 for weighing."
+    }
+   ]
+  },
+  {
+   "id": "invoice",
+   "kind": "report",
+   "group": "Found",
+   "title": "Grayline invoices",
+   "ref": "Her desk, second drawer",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "addr",
+     "text": "Grayline Fittings, Berth 14, North Quay. \"Fittings, as agreed.\" 4,850.00."
+    },
+    {
+     "t": "p",
+     "id": "pencil",
+     "text": "In pencil, her hand: \"a BOAT berth?? who rents it. ring Harbour House fri\""
+    }
+   ]
+  },
+  {
+   "id": "tea",
+   "kind": "report",
+   "group": "Found",
+   "title": "Caterer's receipt",
+   "ref": "Pollard's Tea Room",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "urn",
+     "text": "15 Nov 2019. Tea urn and 14 cups, Harbour House. Break 20:50 to 21:25."
+    }
+   ]
+  },
+  {
+   "id": "slips",
+   "kind": "report",
+   "group": "Found",
+   "title": "Switchboard pad",
+   "ref": "Harbour House, Nov 2019",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "ring",
+     "text": "Fri 15 Nov, 16:20. Mrs Kilbride, Tidewell. Asking who rents Berth 14. Put through to Mr Tolland."
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "kind": "report",
+   "group": "Found",
+   "title": "Key-holder register",
+   "ref": "Harbour House, clerk's office",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "keyenv",
+     "alt": "An envelope with a broken red wax seal."
+    },
+    {
+     "t": "p",
+     "id": "code",
+     "text": "Tidewell workshop, for the fire brigade. Code 07, Sipe, Joanne. Sealed copy. Seal broken."
+    },
+    {
+     "t": "note",
+     "text": "Every business on the quay must leave one working code with the clerk."
+    }
+   ]
+  },
+  {
+   "id": "custody",
+   "kind": "table",
+   "group": "Inside",
+   "title": "Evidence store log",
+   "ref": "19-1187, basement",
+   "blocks": [
+    {
+     "t": "cols",
+     "cells": [
+      "Date",
+      "Item",
+      "Note"
+     ]
+    },
+    {
+     "t": "row",
+     "id": "film",
+     "cells": [
+      "16 Nov 2019",
+      "Two rolls of film",
+      "Second roll NOT PRINTED. By order, A.B."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "phone",
+     "cells": [
+      "18 Nov 2019",
+      "Her phone",
+      "NOT EXAMINED. By order, A.B."
+     ]
+    },
+    {
+     "t": "row",
+     "id": "band",
+     "cells": [
+      "18 Nov 2019",
+      "Her wristband",
+      "NOT EXAMINED. By order, A.B."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "In another hand: \"asked twice. told twice. W.H.\""
+    }
+   ]
+  },
+  {
+   "id": "closure",
+   "kind": "report",
+   "group": "Inside",
+   "title": "Closure form",
+   "ref": "25 Nov 2019",
+   "blocks": [
+    {
+     "t": "kv",
+     "k": "Case",
+     "v": "19-1187. Accident"
+    },
+    {
+     "t": "p",
+     "id": "nine",
+     "text": "Open nine days. Closed before the end of the quarter."
+    },
+    {
+     "t": "p",
+     "id": "wound",
+     "text": "Box 11, \"Has the coroner raised any doubt?\" Ticked: NO."
+    },
+    {
+     "t": "p",
+     "id": "signed",
+     "text": "Submitted: Sgt. L. Pruett. Read and approved: Sgt. A. Bodnar."
+    },
+    {
+     "t": "p",
+     "id": "promo",
+     "text": "Stapled behind it: \"A. Bodnar, promoted Lieutenant, 1 Dec 2019. Best closure rate in the division.\""
+    }
+   ]
+  },
+  {
+   "id": "shred",
+   "kind": "report",
+   "group": "Inside",
+   "title": "Destruction order",
+   "ref": "Bureau form 40",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "rule",
+     "text": "Murder: keep for ever. Accident: may be destroyed."
+    },
+    {
+     "t": "p",
+     "id": "when",
+     "text": "19-1187 to be destroyed Friday 13 Feb 2026. Requested 2 Feb 2026 by Lt. A. Bodnar."
+    },
+    {
+     "t": "note",
+     "text": "2 February is the day the lab opened Renata's phone."
+    }
+   ]
+  },
+  {
+   "id": "callnote",
+   "kind": "report",
+   "group": "Inside",
+   "title": "Coroner's telephone note",
+   "ref": "18 Nov 2019",
+   "blocks": [
+    {
+     "t": "p",
+     "id": "rang",
+     "text": "Rang Sgt. Pruett about the curved wound. He said, \"The boss wants it shut by Monday.\""
+    },
+    {
+     "t": "p",
+     "id": "again",
+     "text": "Rang again 21 Nov. Left a message with Sgt. Bodnar. No reply. I. V."
+    }
+   ]
+  }
+ ],
+ "visits": [
+  {
+   "id": "v-pruett",
+   "person": "pruett",
+   "greet": [
+    "Morning. Lowell Pruett. They tell me you've pulled nineteen, eleven eighty-seven.",
+    "Brought you the box myself. Save you the stairs."
+   ],
+   "claims": [
+    {
+     "id": "fell",
+     "q": "What happened to her?",
+     "text": "She fell. Dark night, wet boots, concrete. I've seen it a dozen times.",
+     "doubt": "You weren't there. I was. Cold, black, wet. People fall."
+    },
+    {
+     "id": "ties",
+     "q": "Did you know anyone at the yard?",
+     "text": "Never had a thing to do with Tidewell. Before or since.",
+     "doubt": "Ask anyone. I don't even like boats."
+    },
+    {
+     "id": "walked",
+     "q": "Were you near the yard that night?",
+     "text": "Walked it myself at ten past nine. Dark and locked. It's in my report.",
+     "doubt": "Lights off. Padlock on. You want it in blood?"
+    }
+   ],
+   "leave": "Leave it shelved, friend. It's kinder."
+  },
+  {
+   "id": "v-celia",
+   "person": "celia",
+   "greet": [
+    "Celia Voss. Renata was my little sister.",
+    "Six years I've been told she tripped. She climbed masts for fun when she was nine."
+   ],
+   "claims": [
+    {
+     "id": "ward",
+     "q": "Where were you that night?",
+     "text": "On Ward 6. Seven to seven, same as every Friday.",
+     "doubt": "Look at my hands. That's twenty years of Fridays."
+    },
+    {
+     "id": "cross",
+     "q": "Were you two getting on?",
+     "text": "We never had a cross word. Not one.",
+     "doubt": "Sisters fight. We didn't. Write that down."
+    },
+    {
+     "id": "who",
+     "q": "Who would hurt her?",
+     "text": "Ask her husband who he thought was getting the insurance.",
+     "doubt": "He thought he was getting the lot. Ask for the policy. Ask for it today."
+    }
+   ],
+   "leave": "Please. You're the first person who's opened that box.",
+   "unlock": [
+    "policy",
+    "roster"
+   ]
+  },
+  {
+   "id": "v-owen",
+   "person": "owen",
+   "greet": [
+    "Kilbride. I want my wife's things. I've asked four times.",
+    "You people gave her sister everything."
+   ],
+   "claims": [
+    {
+     "id": "money",
+     "q": "Was there any money?",
+     "text": "The policy? It was always going to come to me. Then it didn't. I found out at the funeral.",
+     "doubt": "You want me to say I was glad? I wasn't glad."
+    },
+    {
+     "id": "jo",
+     "q": "How well do you know Jo Sipe?",
+     "text": "Jo? Hardly. She's Ren's friend, not mine.",
+     "doubt": "She's fair. She's loud. That's all I've got."
+    },
+    {
+     "id": "night",
+     "q": "You were home that night?",
+     "text": "I told them in 2019. Home. By myself.",
+     "doubt": "Nobody saw me. That's what being alone is."
+    }
+   ],
+   "leave": "You find who did it, you ring me first."
+  },
+  {
+   "id": "v-tolland",
+   "person": "tolland",
+   "greet": [
+    "Good morning. Hugh Tolland, Clerk to the Harbour Commission.",
+    "Mr Harkell tells people he was with us that evening. I thought you would want the minutes."
+   ],
+   "claims": [
+    {
+     "id": "wrote",
+     "q": "You wrote these yourself?",
+     "text": "Every word, at the table, as it was said. I am rather proud of them.",
+     "doubt": "My minutes have never once been questioned. Not in nineteen years."
+    },
+    {
+     "id": "never",
+     "q": "Did you leave the room at all?",
+     "text": "A clerk does not leave the table. I sat there from seven until we closed.",
+     "doubt": "The public would see an empty chair, don't you think?"
+    },
+    {
+     "id": "nospoke",
+     "q": "Did you know Mrs Kilbride?",
+     "text": "Only from the newspaper. I never spoke to the poor woman.",
+     "doubt": "I am sorry for her. One can be sorry for a stranger."
+    }
+   ],
+   "leave": "Do keep them flat. The binding is delicate.",
+   "hands": [
+    "minutes"
+   ]
+  },
+  {
+   "id": "v-harkell",
+   "person": "harkell",
+   "greet": [
+    "Desmond Harkell. I have a business to run, so be quick.",
+    "I've said all this once. I was shouting at the Harbour Commission."
+   ],
+   "claims": [
+    {
+     "id": "gray",
+     "q": "What is Grayline Fittings?",
+     "text": "A supplier. We have two hundred suppliers.",
+     "doubt": "Fittings! Bolts! Ask the accounts."
+    },
+    {
+     "id": "who",
+     "q": "Who do you think did it?",
+     "text": "The husband rang her that day, roaring. Half the yard heard it.",
+     "doubt": "I'm telling you what I heard. He said he was coming over."
+    },
+    {
+     "id": "code",
+     "q": "Who could open the workshop?",
+     "text": "Me. Her. Dembrow. Joanne. And whoever the fire brigade rings, I suppose.",
+     "doubt": "Codes are on a list. Lists get about."
+    }
+   ],
+   "leave": "Find your own way to the truth. I found mine to the door."
+  },
+  {
+   "id": "v-jo",
+   "person": "jo",
+   "greet": [
+    "Jo Sipe. You wanted me? I've been sick since I heard you'd opened it.",
+    "That last text. I still have it. I read it every year."
+   ],
+   "claims": [
+    {
+     "id": "called",
+     "q": "What did she call you?",
+     "text": "Jo. Always Jo. Nobody calls me Joanne but the bank and my mother.",
+     "doubt": "She'd have laughed if she heard Joanne. She'd have looked behind me."
+    },
+    {
+     "id": "login",
+     "q": "Who uses your login?",
+     "text": "Everybody. I leave it open all day. Des shouts if he has to wait.",
+     "doubt": "Ask Des. Ask anyone who's ever wanted a parcel sent."
+    },
+    {
+     "id": "owen",
+     "q": "How well do you know Owen?",
+     "text": "Ren's Owen? To nod at.",
+     "doubt": "Why? What's he said?"
+    },
+    {
+     "id": "letter",
+     "q": "Did you put a letter under my door?",
+     "text": "...Her envelopes. She wrote out a hundred for me one slow week. I used the last one on you. Someone had that phone. I couldn't say how I knew.",
+     "doubt": "I was scared. I still am.",
+     "needs": [
+      "doc:envelope"
+     ]
+    }
+   ],
+   "leave": "Whoever wrote that text, it wasn't her. I think I've always known."
+  },
+  {
+   "id": "v-dembrow",
+   "person": "dembrow",
+   "greet": [
+    "Curtis Dembrow. I found her. I suppose you've got that.",
+    "I've got the van on a meter, so."
+   ],
+   "claims": [
+    {
+     "id": "straight",
+     "q": "Tell me about that morning.",
+     "text": "Came in by the slip gate at twenty to seven. Saw her right off. Rang it in.",
+     "doubt": "I know what I saw. I see it most nights."
+    },
+    {
+     "id": "quarrel",
+     "q": "Any trouble between you two?",
+     "text": "With Ren? No. She did my payslips. That's all we had.",
+     "doubt": "She was all right. She was decent to me."
+    },
+    {
+     "id": "bucket",
+     "q": "Who mopped the workshop?",
+     "text": "Not me. I never went in the workshop that day.",
+     "doubt": "There's always a mop out. It's a boatyard."
+    }
+   ],
+   "leave": "She used to bring me a tea. Put that in your file."
+  },
+  {
+   "id": "v-pruett2",
+   "person": "pruett",
+   "greet": [
+    "Me again. Shut the blind, would you.",
+    "Your evidence locker had a visitor last night. Funny. I might know where that phone is."
+   ],
+   "claims": [
+    {
+     "id": "took",
+     "q": "Did you take it?",
+     "text": "I'm saying it comes back in your tray by noon. And nineteen, eleven eighty-seven goes back on its shelf.",
+     "doubt": "Think about who in this building has keys. Then stop thinking."
+    },
+    {
+     "id": "price",
+     "q": "What is it worth to you?",
+     "text": "Two hundred, in your hand, today. You look like you could use the heating on.",
+     "doubt": "",
+     "offer": {
+      "yes": "Take the 200",
+      "no": "Refuse it",
+      "money": 200,
+      "taken": "Sensible. You'll sleep better.",
+      "refused": "Then you're a fool. But you'll get your phone back. I'm not that kind of man."
+     }
+    }
+   ],
+   "leave": "We're the same, you and me. You just don't know it yet."
+  },
+  {
+   "id": "v-tolland2",
+   "person": "tolland",
+   "greet": [
+    "Good afternoon. I have come for my minute book.",
+    "I trust it was useful. Poor Mr Harkell, always so loud."
+   ],
+   "claims": [
+    {
+     "id": "tea",
+     "q": "Was there a break for tea?",
+     "text": "Tea? Very likely. One does not minute tea. I took mine at the urn with the commissioners.",
+     "doubt": "You have been to see the caterer. How thorough.",
+     "needs": [
+      "x-break"
+     ]
+    },
+    {
+     "id": "boat",
+     "q": "Is the Merganser your boat?",
+     "text": "My father's. I keep her for sentiment. Her mooring has not been touched since he laid it, in 2011.",
+     "doubt": "A boat wants visiting. I go and look at her on Sundays.",
+     "needs": [
+      "place:berth",
+      "doc:berths"
+     ]
+    },
+    {
+     "id": "berth",
+     "q": "Who rents Berth 14?",
+     "text": "The Commission lets the berths. I only keep the register.",
+     "doubt": "Companies come and go. I do not ask them what they sell.",
+     "needs": [
+      "doc:berths",
+      "doc:invoice"
+     ]
+    },
+    {
+     "id": "joanne",
+     "q": "Do you know Jo Sipe?",
+     "text": "Joanne Sipe? By name. She is in one of my registers, I believe.",
+     "doubt": "One remembers names. It is rather the job."
+    }
+   ],
+   "leave": "Good evening. Mind the step. People fall."
+  }
+ ],
+ "again": {
+  "owen": "What now? I drove an hour for this.",
+  "jo": "You rang. I came straight over.",
+  "harkell": "Twice in one week. My lawyer will enjoy this.",
+  "dembrow": "I've told you what I know.",
+  "pruett": "Careful, friend. I've still got friends upstairs.",
+  "celia": "Have you found something? Tell me you've found something.",
+  "tolland": "Again? I am always glad to assist."
+ },
+ "exhibits": [
+  {
+   "id": "x-weapon",
+   "title": "It was not the concrete",
+   "text": "A flat edge does not leave a curved wound with zinc in it. Something made of steel hit her from behind.",
+   "pairs": [
+    [
+     [
+      "incident.ruling",
+      "v-pruett.fell"
+     ],
+     [
+      "autopsy.wound",
+      "place-shop.outline"
+     ]
+    ]
+   ],
+   "hint": "Read how the police say she was hurt. Then read what the pathologist saw."
+  },
+  {
+   "id": "x-moved",
+   "title": "She did not die there",
+   "text": "A wound like that bleeds a lot. The slipway is clean, and it had not rained. Somebody moved her.",
+   "pairs": [
+    [
+     [
+      "incident.ruling",
+      "autopsy.bleeding",
+      "v-pruett.fell",
+      "incident.found"
+     ],
+     [
+      "place-slip.clean",
+      "place-slip.uvclean",
+      "place-slip.drag"
+     ]
+    ]
+   ],
+   "hint": "The autopsy says she bled. Go and look at the ground under her."
+  },
+  {
+   "id": "x-floor",
+   "title": "Killed in the workshop",
+   "text": "The grey paint in her boot heels is the workshop floor. Under the lamp, the floor still glows where somebody mopped.",
+   "pairs": [
+    [
+     [
+      "autopsy.heels",
+      "place-slip.drag",
+      "autopsy.bleeding",
+      "place-slip.clean",
+      "place-slip.uvclean"
+     ],
+     [
+      "place-shop.paint",
+      "place-shop.glow",
+      "place-shop.trail",
+      "place-shop.bucket"
+     ]
+    ]
+   ],
+   "hint": "Her boot heels picked up paint. Find a painted floor."
+  },
+  {
+   "id": "x-text",
+   "title": "A text from a dead woman",
+   "text": "Her heart stopped at 21:14. The text was sent at 22:48. Whoever killed her was holding the phone.",
+   "pairs": [
+    [
+     [
+      "msgs.last",
+      "st-jo.text",
+      "incident.lasttext",
+      "phonelog.u4"
+     ],
+     [
+      "phonelog.pulse",
+      "phonelog.b5",
+      "autopsy.tod"
+     ]
+    ],
+    [
+     [
+      "phonelog.u3",
+      "envelope.ask"
+     ],
+     [
+      "phonelog.pulse",
+      "phonelog.b5"
+     ]
+    ]
+   ],
+   "big": true,
+   "hint": "She wore a wristband. Compare its last reading with her last message."
+  },
+  {
+   "id": "x-joanne",
+   "title": "She never said Joanne",
+   "text": "Every message she wrote says Jo, in small letters, with no full stops. The last one does not. The writer knew the name from paper, not from her.",
+   "pairs": [
+    [
+     [
+      "msgs.last"
+     ],
+     [
+      "msgs.m2",
+      "msgs.m4",
+      "v-jo.called",
+      "calls.vm-ren1",
+      "v-tolland2.joanne"
+     ]
+    ]
+   ],
+   "hint": "Read the last text aloud. Then read how she wrote to Jo on other days."
+  },
+  {
+   "id": "x-passcode",
+   "title": "The third try",
+   "text": "Renata opened her phone with her finger. At 21:19 somebody guessed the passcode. It was her staff number, and that was printed on her badge.",
+   "pairs": [
+    [
+     [
+      "phonelog.u3",
+      "phonelog.u4"
+     ],
+     [
+      "place-office.badge",
+      "phonelog.u2"
+     ]
+    ]
+   ],
+   "hint": "Somebody guessed her passcode in three tries. What was written on things she carried?"
+  },
+  {
+   "id": "x-code",
+   "title": "Code 07",
+   "text": "The workshop was opened with Jo Sipe's code at 20:58, sixteen minutes before Renata's heart stopped. The same code locked it at 23:12.",
+   "pairs": [
+    [
+     [
+      "alarm.open",
+      "alarm.shut"
+     ],
+     [
+      "phonelog.pulse",
+      "st-jo.home",
+      "autopsy.tod",
+      "st-harkell.keys",
+      "place-shop.glow"
+     ]
+    ]
+   ],
+   "w": {
+    "jo": {
+     "opportunity": 2
+    }
+   },
+   "hint": "The workshop alarm wrote down who came and went. Set it against the time she died."
+  },
+  {
+   "id": "x-jologin",
+   "title": "Jo's login paid Grayline",
+   "text": "Jo Sipe says she never touched the accounts. Both Grayline payments went through under her login.",
+   "pairs": [
+    [
+     [
+      "st-jo.books"
+     ],
+     [
+      "ledger.gray1",
+      "ledger.gray2"
+     ]
+    ]
+   ],
+   "w": {
+    "jo": {
+     "motive": 3
+    }
+   },
+   "warrant": [
+    "jo",
+    "gray"
+   ],
+   "hint": "Jo says she has nothing to do with invoices. Ask for the payments ledger."
+  },
+  {
+   "id": "x-johome",
+   "title": "Jo was not at home",
+   "text": "She swore she never left her flat. Her phone left at 18:58 and came back at 01:20.",
+   "pairs": [
+    [
+     [
+      "st-jo.home"
+     ],
+     [
+      "jophone.left",
+      "jophone.back",
+      "jophone.j2"
+     ]
+    ],
+    [
+     [
+      "msgs.m6"
+     ],
+     [
+      "jophone.left"
+     ]
+    ]
+   ],
+   "w": {
+    "jo": {
+     "opportunity": 2
+    }
+   },
+   "hint": "A phone knows when it leaves the house. You would need a warrant for hers."
+  },
+  {
+   "id": "x-affair",
+   "title": "Owen and Jo",
+   "text": "They both say they hardly know each other. They were making plans that same evening, by the back gate.",
+   "pairs": [
+    [
+     [
+      "v-owen.jo",
+      "v-jo.owen"
+     ],
+     [
+      "jophone.j1",
+      "jophone.j2",
+      "atm.woman"
+     ]
+    ]
+   ],
+   "w": {
+    "jo": {
+     "motive": 2
+    },
+    "owen": {
+     "motive": 2
+    }
+   },
+   "hint": "Two people say they barely know each other. Check who was texting Jo that night."
+  },
+  {
+   "id": "x-terminal",
+   "title": "Somebody else used that login",
+   "text": "Those payments were approved on terminal T1, in the owner's office. On 1 October the rota has Jo Sipe on leave.",
+   "pairs": [
+    [
+     [
+      "ledger.gray1",
+      "ledger.gray2",
+      "place-office.rota"
+     ],
+     [
+      "v-jo.login",
+      "place-office.rota"
+     ]
+    ],
+    [
+     [
+      "place-office.rota"
+     ],
+     [
+      "ledger.gray1"
+     ]
+    ]
+   ],
+   "w": {
+    "harkell": {
+     "motive": 2
+    }
+   },
+   "warrant": [
+    "gray"
+   ],
+   "hint": "Look at which desk the payments were approved from. Then find out where Jo was that day."
+  },
+  {
+   "id": "x-contact",
+   "title": "Owen was in touch",
+   "text": "He swore he had not called or texted her for a week. He did both that evening, and said he was driving over.",
+   "pairs": [
+    [
+     [
+      "st-owen.contact"
+     ],
+     [
+      "msgs.o1",
+      "msgs.o3",
+      "msgs.o2",
+      "calls.c-owen",
+      "calls.vm-owen1",
+      "calls.vm-owen2",
+      "calls.vm-owen3"
+     ]
+    ]
+   ],
+   "w": {
+    "owen": {
+     "opportunity": 1,
+     "motive": 1
+    }
+   },
+   "warrant": [
+    "owen"
+   ],
+   "hint": "Owen swore he had not contacted her. Her phone remembers."
+  },
+  {
+   "id": "x-owenhome",
+   "title": "Owen was not at home",
+   "text": "His card bought fuel at 19:34 and drew cash 110 km away. A card is not a face.",
+   "pairs": [
+    [
+     [
+      "st-owen.home",
+      "v-owen.night"
+     ],
+     [
+      "bank-owen.fuel",
+      "bank-owen.casino1",
+      "bank-owen.casino2"
+     ]
+    ]
+   ],
+   "w": {
+    "owen": {
+     "opportunity": 2
+    }
+   },
+   "hint": "Owen says he was home. Follow his bank card."
+  },
+  {
+   "id": "x-policy",
+   "title": "He thought the money was his",
+   "text": "Renata was worth 180,000 dead. Owen believed it would come to him. Nobody had told him otherwise.",
+   "pairs": [
+    [
+     [
+      "v-owen.money",
+      "st-owen.hurt"
+     ],
+     [
+      "policy.was",
+      "policy.now",
+      "policy.told"
+     ]
+    ]
+   ],
+   "w": {
+    "owen": {
+     "motive": 3
+    }
+   },
+   "warrant": [
+    "owen"
+   ],
+   "hint": "Celia says to ask about the insurance. Ask for the policy."
+  },
+  {
+   "id": "x-sister",
+   "title": "The sister's debt",
+   "text": "Celia says there was never a cross word. Two days before, Renata gave her until Friday to return 22,000. Renata died on the Friday.",
+   "pairs": [
+    [
+     [
+      "v-celia.cross"
+     ],
+     [
+      "msgs.c1",
+      "msgs.c2",
+      "policy.now",
+      "policy.paid"
+     ]
+    ],
+    [
+     [
+      "msgs.c1"
+     ],
+     [
+      "policy.now",
+      "policy.paid"
+     ]
+    ]
+   ],
+   "w": {
+    "celia": {
+     "motive": 3
+    }
+   },
+   "hint": "Celia says they never argued. Read the messages marked Sis."
+  },
+  {
+   "id": "x-ward",
+   "title": "Celia was not on her ward",
+   "text": "She says Ward 6, seven to seven. The roster has another nurse covering for her.",
+   "pairs": [
+    [
+     [
+      "v-celia.ward"
+     ],
+     [
+      "roster.r1",
+      "roster.voss"
+     ]
+    ]
+   ],
+   "w": {
+    "celia": {
+     "opportunity": 3
+    }
+   },
+   "hint": "Celia was on Ward 6, she says. Hospitals keep rosters."
+  },
+  {
+   "id": "x-knew",
+   "title": "Harkell knew",
+   "text": "He swore she never raised a problem. She had told him, in writing, that Grayline did not exist. He told her to stop writing it down.",
+   "pairs": [
+    [
+     [
+      "st-harkell.noproblem",
+      "v-harkell.gray"
+     ],
+     [
+      "msgs.d1",
+      "msgs.d2",
+      "calls.vm-des2",
+      "calls.vm-des3"
+     ]
+    ]
+   ],
+   "w": {
+    "harkell": {
+     "motive": 3
+    }
+   },
+   "warrant": [
+    "gray"
+   ],
+   "hint": "Harkell swore she never mentioned the accounts. Check her messages to him."
+  },
+  {
+   "id": "x-break",
+   "title": "Thirty-five missing minutes",
+   "text": "The minutes say they sat without a break. The caterer was paid for one: 20:50 to 21:25. Everybody in that room was loose when she died.",
+   "pairs": [
+    [
+     [
+      "minutes.through",
+      "minutes.speak",
+      "st-harkell.meeting",
+      "v-tolland.wrote",
+      "v-tolland.never",
+      "minutes.start"
+     ],
+     [
+      "tea.urn"
+     ]
+    ],
+    [
+     [
+      "minutes.through",
+      "v-tolland.wrote"
+     ],
+     [
+      "courier.clock",
+      "courier.comm"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "harkell": {
+     "opportunity": 3
+    },
+    "tolland": {
+     "opportunity": 1
+    }
+   },
+   "hint": "The minutes say nobody left the room. Look round that room for anything that says otherwise."
+  },
+  {
+   "id": "x-wifi",
+   "title": "Her phone went for a walk",
+   "text": "At 21:24, ten minutes after she died, her phone joined the Wi-Fi at Harbour House. It stayed until 22:33. The killer carried it there, and sat with it.",
+   "pairs": [
+    [
+     [
+      "phonelog.n2",
+      "envelope.ask"
+     ],
+     [
+      "network.hh"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "harkell": {
+     "physical": 2
+    },
+    "tolland": {
+     "physical": 2
+    }
+   },
+   "hint": "Her phone joined a second network after she died. The council knows where each access point is."
+  },
+  {
+   "id": "x-morning",
+   "title": "Nine minutes",
+   "text": "He says he came by the slip gate and never went in the workshop. His code opened it at 06:31. He reported her at 06:40.",
+   "pairs": [
+    [
+     [
+      "v-dembrow.straight",
+      "v-dembrow.bucket",
+      "incident.found"
+     ],
+     [
+      "alarm.morn"
+     ]
+    ]
+   ],
+   "w": {
+    "dembrow": {
+     "opportunity": 3
+    }
+   },
+   "hint": "Dembrow found her at 06:40. See whose code was used just before that."
+  },
+  {
+   "id": "x-brass",
+   "title": "The missing brass",
+   "text": "Renata was going to report him for stealing on Monday. He told her that if she did, she was finished.",
+   "pairs": [
+    [
+     [
+      "v-dembrow.quarrel"
+     ],
+     [
+      "msgs.k1",
+      "msgs.k2"
+     ]
+    ]
+   ],
+   "w": {
+    "dembrow": {
+     "motive": 3
+    }
+   },
+   "hint": "Dembrow says payslips were all they had. Her messages say different."
+  },
+  {
+   "id": "x-patrol",
+   "title": "All quiet",
+   "text": "The sergeant says he walked the yard at 21:10 and the workshop was dark and locked. It had been open since 20:58.",
+   "pairs": [
+    [
+     [
+      "incident.patrol",
+      "v-pruett.walked"
+     ],
+     [
+      "alarm.open",
+      "phonelog.b3",
+      "phonelog.pulse"
+     ]
+    ]
+   ],
+   "w": {
+    "pruett": {
+     "opportunity": 3
+    }
+   },
+   "hint": "The sergeant says he walked the yard at 21:10. Was the workshop really locked?"
+  },
+  {
+   "id": "x-guard",
+   "title": "On the payroll",
+   "text": "He says he never had a thing to do with Tidewell. They paid him 400 a month in cash, and he is the one who closed the case.",
+   "pairs": [
+    [
+     [
+      "v-pruett.ties"
+     ],
+     [
+      "ledger.guard",
+      "ledger.guard2"
+     ]
+    ]
+   ],
+   "w": {
+    "pruett": {
+     "motive": 3
+    }
+   },
+   "hint": "The sergeant says he has no ties to the yard. Read every line of the payments ledger."
+  },
+  {
+   "id": "x-clear-casino",
+   "title": "Two faces at the Copperline",
+   "text": "At 20:51 they were 110 km north, together: his scar, her yard jacket. Neither could be at the yard by 21:14.",
+   "pairs": [
+    [
+     [
+      "atm.man",
+      "atm.woman"
+     ],
+     [
+      "phonelog.pulse",
+      "autopsy.tod",
+      "bank-owen.casino1",
+      "jophone.j1",
+      "jophone.j2",
+      "jophone.left",
+      "st-owen.home",
+      "st-jo.home",
+      "v-owen.night",
+      "v-owen.jo",
+      "v-jo.owen",
+      "alarm.open"
+     ]
+    ]
+   ],
+   "clears": [
+    "owen",
+    "jo"
+   ],
+   "hint": "A card is not a face, but a cash machine has a camera."
+  },
+  {
+   "id": "x-clear-celia",
+   "title": "She swapped wards, not nights",
+   "text": "Her signature is in the Recovery drugs book at 20:50 and 21:20, with a doctor beside her.",
+   "pairs": [
+    [
+     [
+      "recovery.v1",
+      "recovery.v2"
+     ],
+     [
+      "phonelog.pulse",
+      "autopsy.tod",
+      "roster.voss",
+      "roster.r1",
+      "v-celia.ward"
+     ]
+    ]
+   ],
+   "clears": [
+    "celia"
+   ],
+   "hint": "Call Celia in and show her the roster. She may have an answer."
+  },
+  {
+   "id": "x-clear-dembrow",
+   "title": "Weighed in at Fennick",
+   "text": "His van was on a scrapyard scale 24 km away from 21:06 to 21:40. He is a thief. That night he was busy being one.",
+   "pairs": [
+    [
+     [
+      "ticket.plate"
+     ],
+     [
+      "phonelog.pulse",
+      "autopsy.tod",
+      "msgs.k1",
+      "alarm.morn",
+      "v-dembrow.quarrel"
+     ]
+    ]
+   ],
+   "clears": [
+    "dembrow"
+   ],
+   "hint": "Show Dembrow what you have. Scrap dealers give tickets."
+  },
+  {
+   "id": "x-clear-pruett",
+   "title": "Pie at Mabel's",
+   "text": "His car sat outside a diner from 20:38 to 21:52. He never walked the yard. He wrote that he did.",
+   "pairs": [
+    [
+     [
+      "dispatch.diner",
+      "dispatch.g1"
+     ],
+     [
+      "incident.patrol",
+      "v-pruett.walked",
+      "phonelog.pulse",
+      "autopsy.tod",
+      "alarm.open"
+     ]
+    ]
+   ],
+   "clears": [
+    "pruett"
+   ],
+   "hint": "If the sergeant was not in the yard, where was he? Dispatch tracks the cars."
+  },
+  {
+   "id": "x-clear-harkell",
+   "title": "A man with a teacup",
+   "text": "At 21:12 a photographer caught him by the tea urn, cane in one hand and cup in the other. Her heart stopped two minutes later, six minutes away.",
+   "pairs": [
+    [
+     [
+      "courier.harkell",
+      "courier.clock"
+     ],
+     [
+      "phonelog.pulse",
+      "autopsy.tod",
+      "st-harkell.meeting",
+      "tea.urn"
+     ]
+    ]
+   ],
+   "clears": [
+    "harkell"
+   ],
+   "hint": "The minutes say the newspaper was in the room. Newspapers keep negatives."
+  },
+  {
+   "id": "x-chair",
+   "title": "The empty chair",
+   "text": "He says he never left the table, and took his tea at the urn. In the photograph his chair is empty, his coat is gone, and he is nowhere in the room.",
+   "pairs": [
+    [
+     [
+      "courier.chair",
+      "courier.hooks"
+     ],
+     [
+      "v-tolland.never",
+      "v-tolland2.tea",
+      "v-tolland.wrote",
+      "minutes.through"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "tolland": {
+     "opportunity": 3
+    }
+   },
+   "hint": "Count the people in the press photograph. Then count the chairs."
+  },
+  {
+   "id": "x-rang",
+   "title": "Put through",
+   "text": "He says he never spoke to her. She rang Harbour House the afternoon she died, asking who rented Berth 14, and was put through to him.",
+   "pairs": [
+    [
+     [
+      "v-tolland.nospoke"
+     ],
+     [
+      "slips.ring",
+      "calls.house",
+      "invoice.pencil"
+     ]
+    ]
+   ],
+   "w": {
+    "tolland": {
+     "motive": 2
+    }
+   },
+   "hint": "She rang Harbour House at 16:20 that Friday. Find out who picked up."
+  },
+  {
+   "id": "x-berth",
+   "title": "A company that is a boat",
+   "text": "Grayline Fittings sells nothing. Its address is a mooring, its tenant is a boat, and its fees were waived by somebody signing H.T.",
+   "pairs": [
+    [
+     [
+      "invoice.addr",
+      "invoice.pencil",
+      "ledger.gray1",
+      "ledger.gray2"
+     ],
+     [
+      "berths.e14"
+     ]
+    ],
+    [
+     [
+      "v-tolland2.berth"
+     ],
+     [
+      "berths.e14"
+     ]
+    ]
+   ],
+   "w": {
+    "tolland": {
+     "motive": 2
+    }
+   },
+   "place": [
+    "berth"
+   ],
+   "warrant": [
+    "gray"
+   ],
+   "hint": "Grayline gives a berth as its address. Ask who keeps the berth register."
+  },
+  {
+   "id": "x-owner",
+   "title": "Who Grayline was",
+   "text": "Every payment from Tidewell went to one account, and one man could sign for it. Renata was one phone call from his name.",
+   "pairs": [
+    [
+     [
+      "graybank.sign",
+      "graybank.cash"
+     ],
+     [
+      "ledger.gray1",
+      "ledger.gray2",
+      "invoice.addr",
+      "berths.e14",
+      "v-tolland.nospoke",
+      "v-tolland2.berth",
+      "msgs.d1",
+      "slips.ring"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "tolland": {
+     "motive": 3
+    }
+   },
+   "hint": "Follow the Grayline money to the bank. A judge will sign for that."
+  },
+  {
+   "id": "x-keys",
+   "title": "The eighth key",
+   "text": "Jo's code was also in a sealed envelope in the clerk's office. The seal is broken. It is filed under Joanne.",
+   "pairs": [
+    [
+     [
+      "keys.code"
+     ],
+     [
+      "alarm.open",
+      "alarm.shut",
+      "msgs.last",
+      "v-tolland2.joanne",
+      "v-harkell.code",
+      "st-harkell.keys"
+     ]
+    ]
+   ],
+   "w": {
+    "tolland": {
+     "opportunity": 2
+    }
+   },
+   "hint": "Harkell said the fire brigade would know a code. Who keeps those for the quay?"
+  },
+  {
+   "id": "x-print",
+   "title": "A thumb on the glass",
+   "text": "The print over the passcode keys and the print on his visitor card are the same thumb.",
+   "pairs": [
+    [
+     [
+      "latent.thumb"
+     ],
+     [
+      "card-tolland.pr-tolland"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "tolland": {
+     "physical": 3
+    }
+   },
+   "hint": "The lab can lift a print from her phone. Everyone at your window leaves a thumbprint from Wednesday."
+  },
+  {
+   "id": "x-shackle",
+   "title": "The missing shackle",
+   "text": "The workshop board has one empty outline: bow shackle, 41 mm. It has been holding a boat at Berth 14 for six years.",
+   "pairs": [
+    [
+     [
+      "place-berth.stamp",
+      "shacklelab.size",
+      "shacklelab.dent"
+     ],
+     [
+      "place-shop.outline",
+      "autopsy.wound",
+      "v-tolland2.boat"
+     ]
+    ]
+   ],
+   "big": true,
+   "w": {
+    "tolland": {
+     "physical": 3
+    }
+   },
+   "hint": "One tool never came back to the workshop board. Steel like that is useful to somebody with a boat."
+  },
+  {
+   "id": "f-film",
+   "title": "The roll nobody printed",
+   "text": "Blood on a floor, on film, in 2019. Somebody gave an order not to print it.",
+   "pairs": [
+    [
+     [
+      "custody.film"
+     ],
+     [
+      "place-shop.glow",
+      "place-shop.paint",
+      "place-shop.outline"
+     ]
+    ]
+   ],
+   "inside": {
+    "bodnar": 2
+   },
+   "hint": "The workshop photos were never printed. Go down to the evidence store and ask why."
+  },
+  {
+   "id": "f-phone",
+   "title": "The phone nobody opened",
+   "text": "The answer was in an evidence bag for six years. It was not lost. It was left there, on purpose.",
+   "pairs": [
+    [
+     [
+      "custody.phone",
+      "custody.band"
+     ],
+     [
+      "phonelog.pulse",
+      "phonelog.u3",
+      "phonelog.n2",
+      "msgs.last",
+      "incident.lasttext"
+     ]
+    ]
+   ],
+   "inside": {
+    "bodnar": 2
+   },
+   "hint": "The phone sat in a bag for six years. The evidence store writes everything down."
+  },
+  {
+   "id": "f-box11",
+   "title": "Box eleven",
+   "text": "The form asks if the coroner had doubts. It says no. She had rung twice.",
+   "pairs": [
+    [
+     [
+      "closure.wound",
+      "closure.signed"
+     ],
+     [
+      "callnote.rang",
+      "callnote.again",
+      "autopsy.wound"
+     ]
+    ]
+   ],
+   "inside": {
+    "bodnar": 2,
+    "pruett": 2
+   },
+   "hint": "Somebody ticked a box to close this case. Check that box with the coroner."
+  },
+  {
+   "id": "f-shred",
+   "title": "The day the phone opened",
+   "text": "Six years on a shelf. Then the lab opens her phone, and the same day somebody books the shredder.",
+   "pairs": [
+    [
+     [
+      "shred.when"
+     ],
+     [
+      "shred.rule",
+      "closure.promo",
+      "closure.signed",
+      "phonelog.pulse",
+      "custody.phone"
+     ]
+    ]
+   ],
+   "inside": {
+    "bodnar": 3
+   },
+   "hint": "Who asked for this box to be destroyed, and when?"
+  }
+ ],
+ "remarks": [
+  {
+   "pairs": [
+    [
+     [
+      "st-harkell.meeting"
+     ],
+     [
+      "minutes.speak",
+      "minutes.start",
+      "minutes.end",
+      "v-tolland.wrote"
+     ]
+    ]
+   ],
+   "text": "These agree. He was there at 20:45 and again at 21:30."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "calls.vm-des1"
+     ],
+     [
+      "minutes.end"
+     ]
+    ]
+   ],
+   "text": "These agree. Closed at 22:25, and he rang her at 22:31."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "phonelog.n1",
+      "phonelog.n3"
+     ],
+     [
+      "network.yard"
+     ]
+    ]
+   ],
+   "text": "That one is the yard. Nothing strange about that, until the last time."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "phonelog.n3"
+     ],
+     [
+      "alarm.shut",
+      "msgs.last"
+     ]
+    ]
+   ],
+   "text": "That fits. The phone came back to the yard before the text was sent."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "jophone.soup"
+     ],
+     [
+      "st-jo.home"
+     ]
+    ]
+   ],
+   "text": "The soup was twelve days old. She wanted people to think she was in."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "jophone.win"
+     ],
+     [
+      "ledger.gray1",
+      "ledger.gray2"
+     ]
+    ]
+   ],
+   "text": "Different sums. The boat money was not Grayline money."
+  },
+  {
+   "pairs": [
+    [
+     [
+      "place-office.diary"
+     ],
+     [
+      "calls.house",
+      "slips.ring",
+      "invoice.pencil"
+     ]
+    ]
+   ],
+   "text": "That fits. She planned the call, then made it."
+  }
+ ],
+ "reacts": {
+  "owen": {
+   "x-contact": "All right. I rang. I was angry. You'd be angry. I never went.",
+   "x-owenhome": "...Fine. The Copperline. I gamble. If her lawyer knew, I'd have lost the house. They've got cameras. Look.",
+   "x-affair": "Leave Jo out of this. Please.",
+   "x-policy": "I thought it was mine. I'm not proud of the week I spent thinking that.",
+   "x-clear-casino": "So you know. She was going to tell Ren that weekend. We both were."
+  },
+  "jo": {
+   "x-jologin": "That's not me! I sell diesel over a radio. Anyone could sit down at that screen.",
+   "x-code": "I wasn't there. I swear on anything you like. I can't tell you where I was.",
+   "x-johome": "No. I wasn't home. I can't. It would finish what's left of her.",
+   "x-affair": "We were going to tell her. She rang me at 19:47 and I watched it ring. I was in his car.",
+   "x-joanne": "That's it. That's what's been wrong with it, all this time.",
+   "x-clear-casino": "Thank you. God. Thank you. And I'm sorry."
+  },
+  "harkell": {
+   "x-knew": "I told her to stop writing because the post gets read. Not because I'd hurt her.",
+   "x-terminal": "Yes. I signed in as Joanne. It was the price of a dredging permit. Every one I ever got came with a Grayline bill behind it. I never met Grayline. Three people vote at that Commission and one writes it down. Pick one.",
+   "x-break": "Tea! I was at the urn, shouting at Boyle. The Courier man took a picture. Ask him!",
+   "x-wifi": "Her phone was in that building? With us? Then one of them was sitting there with it.",
+   "x-clear-harkell": "I told you. Nobody ever listens to the loud ones."
+  },
+  "dembrow": {
+   "x-morning": "I went to put some brass back. I saw the floor was wet and I ran. Then I saw her. I should have said.",
+   "x-brass": "I'd done time already. I'd have gone back in. But I was selling the stuff that night. Here. I kept the ticket.",
+   "x-clear-dembrow": "First time being a thief ever did me any good."
+  },
+  "pruett": {
+   "x-patrol": "Every sergeant in this town writes up walks he didn't take. I was having my supper. Ask dispatch.",
+   "x-guard": "Four hundred a month to drive past a gate. That's not murder. That's rent.",
+   "x-clear-pruett": "So I'm lazy. Put me down for lazy."
+  },
+  "celia": {
+   "x-sister": "It was for my boy's treatment. She knew that, later. She'd forgiven me. I can't prove it, can I.",
+   "x-ward": "I swapped wards, not nights. I was in Recovery. They make you sign for everything there.",
+   "x-clear-celia": "I signed for morphine while she was dying. I think about that."
+  },
+  "tolland": {
+   "x-break": "A tea break. I left it out for tidiness. You would be amazed what people read into tea.",
+   "x-rang": "Did she? I take forty calls a day. I am sure I was polite.",
+   "x-berth": "H.T. could be anyone. Harbour Trust, for instance.",
+   "x-wifi": "A great many people attended that evening. Mr Harkell, for one.",
+   "x-keys": "The seal is old. Seals perish.",
+   "x-chair": "...I may have stepped out for air. It was a close evening.",
+   "x-owner": "I should like to speak to a solicitor now.",
+   "x-print": "Then I must have handled it. Afterwards. At some point. I should like to sit down.",
+   "x-shackle": "It is a shackle. The quay is full of them. Why are you looking at me like that?"
+  }
+ },
+ "reactGives": {
+  "owen": {
+   "x-owenhome": [
+    "atm"
+   ]
+  },
+  "dembrow": {
+   "x-brass": [
+    "ticket"
+   ],
+   "x-morning": [
+    "ticket"
+   ]
+  }
+ },
+ "places": [
+  {
+   "id": "slip",
+   "name": "The slipway",
+   "when": "Police negatives, 16 Nov 2019",
+   "day": 1,
+   "views": [
+    {
+     "id": "slip",
+     "name": "Whole scene",
+     "uv": true,
+     "spots": [
+      {
+       "id": "go1",
+       "x": 62,
+       "y": 46,
+       "w": 18,
+       "h": 18,
+       "text": "",
+       "go": "slip-head"
+      },
+      {
+       "id": "go2",
+       "x": 80,
+       "y": 56,
+       "w": 16,
+       "h": 20,
+       "text": "",
+       "go": "slip-phone"
+      },
+      {
+       "id": "go3",
+       "x": 2,
+       "y": 44,
+       "w": 22,
+       "h": 18,
+       "text": "",
+       "go": "slip-boots"
+      }
+     ]
+    },
+    {
+     "id": "slip-head",
+     "name": "By her head",
+     "uv": true,
+     "spots": [
+      {
+       "id": "clean",
+       "x": 12,
+       "y": 30,
+       "w": 56,
+       "h": 40,
+       "text": "The concrete round her head is pale and dry. No blood."
+      },
+      {
+       "id": "uvclean",
+       "x": 12,
+       "y": 30,
+       "w": 56,
+       "h": 40,
+       "text": "Blood glows under the lamp. Nothing glows here. There was never any blood on this slip.",
+       "uv": true
+      }
+     ]
+    },
+    {
+     "id": "slip-phone",
+     "name": "The phone",
+     "uv": true,
+     "spots": [
+      {
+       "id": "glass",
+       "x": 29,
+       "y": 29,
+       "w": 50,
+       "h": 54,
+       "text": "Her phone, screen up, not a scratch on it. Laid down, not dropped."
+      },
+      {
+       "id": "smear",
+       "x": 30,
+       "y": 20,
+       "w": 40,
+       "h": 60,
+       "text": "A thumbprint on the glass, just over the number keys. The lab could lift that.",
+       "uv": true,
+       "lab": "latent"
+      }
+     ]
+    },
+    {
+     "id": "slip-boots",
+     "name": "Her boots",
+     "spots": [
+      {
+       "id": "drag",
+       "x": 4,
+       "y": 38,
+       "w": 56,
+       "h": 44,
+       "text": "Two pale lines in the concrete, side by side, running back toward the yard. Her heels made them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "name": "The workshop",
+   "when": "Police negatives, 16 Nov 2019. Never printed",
+   "day": 1,
+   "views": [
+    {
+     "id": "shop",
+     "name": "Whole room",
+     "uv": true,
+     "spots": [
+      {
+       "id": "go1",
+       "x": 30,
+       "y": 12,
+       "w": 52,
+       "h": 33,
+       "text": "",
+       "go": "shop-board"
+      },
+      {
+       "id": "go2",
+       "x": 6,
+       "y": 40,
+       "w": 20,
+       "h": 48,
+       "text": "",
+       "go": "shop-bucket"
+      },
+      {
+       "id": "go3",
+       "x": 28,
+       "y": 68,
+       "w": 44,
+       "h": 28,
+       "text": "",
+       "go": "shop-floor"
+      },
+      {
+       "id": "trail",
+       "x": 14,
+       "y": 78,
+       "w": 26,
+       "h": 20,
+       "text": "A glowing smear leads from the clean patch to the yard door.",
+       "uv": true
+      }
+     ]
+    },
+    {
+     "id": "shop-board",
+     "name": "The tool board",
+     "spots": [
+      {
+       "id": "outline",
+       "x": 45,
+       "y": 22,
+       "w": 28,
+       "h": 48,
+       "text": "Every tool hangs on its own painted outline. One outline is empty: bow shackle, 41 mm."
+      }
+     ]
+    },
+    {
+     "id": "shop-bucket",
+     "name": "The mop bucket",
+     "uv": true,
+     "spots": [
+      {
+       "id": "bucket",
+       "x": 22,
+       "y": 20,
+       "w": 32,
+       "h": 62,
+       "text": "Mop water, gone dark. Somebody cleaned a floor and left in a hurry."
+      }
+     ]
+    },
+    {
+     "id": "shop-floor",
+     "name": "The floor",
+     "uv": true,
+     "spots": [
+      {
+       "id": "paint",
+       "x": 5,
+       "y": 20,
+       "w": 90,
+       "h": 70,
+       "text": "Grey floor paint, old and flaking. One patch is cleaner than the rest."
+      },
+      {
+       "id": "glow",
+       "x": 10,
+       "y": 20,
+       "w": 80,
+       "h": 65,
+       "text": "Blood. A wide pool of it, mopped, and still shining after all this.",
+       "uv": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Renata's office",
+   "when": "Police negatives, 16 Nov 2019. Never printed",
+   "day": 2,
+   "views": [
+    {
+     "id": "office",
+     "name": "Whole room",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 34,
+       "y": 50,
+       "w": 34,
+       "h": 22,
+       "text": "",
+       "go": "office-desk"
+      },
+      {
+       "id": "go2",
+       "x": 58,
+       "y": 62,
+       "w": 26,
+       "h": 34,
+       "text": "",
+       "go": "office-drawer"
+      },
+      {
+       "id": "go3",
+       "x": 24,
+       "y": 14,
+       "w": 34,
+       "h": 30,
+       "text": "",
+       "go": "office-wall"
+      },
+      {
+       "id": "coat",
+       "x": 60,
+       "y": 26,
+       "w": 10,
+       "h": 36,
+       "text": "Her coat is still on the hook. She meant to come back for it."
+      }
+     ]
+    },
+    {
+     "id": "office-desk",
+     "name": "Her desk",
+     "spots": [
+      {
+       "id": "badge",
+       "x": 32,
+       "y": 56,
+       "w": 20,
+       "h": 20,
+       "text": "Her staff badge. Photo, name, number 0442. She wore it round her neck all day."
+      },
+      {
+       "id": "diary",
+       "x": 86,
+       "y": 3,
+       "w": 14,
+       "h": 34,
+       "text": "Desk calendar. Friday the 15th has a pencil ring and two words: \"ring H.H.\""
+      }
+     ]
+    },
+    {
+     "id": "office-drawer",
+     "name": "The open drawer",
+     "spots": [
+      {
+       "id": "bills",
+       "x": 20,
+       "y": 18,
+       "w": 62,
+       "h": 62,
+       "text": "Fourteen months of bills from one supplier, in date order. She had written on the top one.",
+       "doc": "invoice"
+      }
+     ]
+    },
+    {
+     "id": "office-wall",
+     "name": "The wall",
+     "spots": [
+      {
+       "id": "rota",
+       "x": 8,
+       "y": 11,
+       "w": 47,
+       "h": 65,
+       "text": "Dispatch rota, October. Sipe is marked ON LEAVE from Monday 30 September to Friday 4 October."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Harbour House",
+   "when": "You go yourself, after closing",
+   "day": 2,
+   "views": [
+    {
+     "id": "hall",
+     "name": "The chamber",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 72,
+       "y": 48,
+       "w": 26,
+       "h": 26,
+       "text": "",
+       "go": "hall-tea"
+      },
+      {
+       "id": "go2",
+       "x": 56,
+       "y": 32,
+       "w": 16,
+       "h": 26,
+       "text": "",
+       "go": "hall-clerk"
+      },
+      {
+       "id": "door",
+       "x": 0,
+       "y": 20,
+       "w": 9,
+       "h": 60,
+       "text": "A side door behind the clerk's end. It opens on the quay. Nobody at the table would see you use it.",
+       "go": "clerk"
+      }
+     ]
+    },
+    {
+     "id": "hall-tea",
+     "name": "The tea table",
+     "spots": [
+      {
+       "id": "urn",
+       "x": 8,
+       "y": 6,
+       "w": 80,
+       "h": 80,
+       "text": "The same urn they have used for years. Under it, somebody keeps the caterer's old receipts.",
+       "doc": "tea"
+      }
+     ]
+    },
+    {
+     "id": "hall-clerk",
+     "name": "The clerk's place",
+     "spots": [
+      {
+       "id": "seat",
+       "x": 8,
+       "y": 14,
+       "w": 78,
+       "h": 70,
+       "text": "The clerk sits at the far end, a step from the side door. The others face the public, not him.",
+       "go": "clerk"
+      }
+     ]
+    },
+    {
+     "id": "clerk",
+     "name": "The clerk's office",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 24,
+       "y": 52,
+       "w": 52,
+       "h": 30,
+       "text": "",
+       "go": "clerk-desk"
+      },
+      {
+       "id": "go2",
+       "x": 14,
+       "y": 18,
+       "w": 46,
+       "h": 34,
+       "text": "",
+       "go": "clerk-shelf"
+      },
+      {
+       "id": "boatpic",
+       "x": 65,
+       "y": 15,
+       "w": 17,
+       "h": 22,
+       "text": "A framed photograph of a small boat. MERGANSER."
+      }
+     ]
+    },
+    {
+     "id": "clerk-desk",
+     "name": "His desk",
+     "spots": [
+      {
+       "id": "pad",
+       "x": 72,
+       "y": 52,
+       "w": 19,
+       "h": 34,
+       "text": "An old switchboard pad. Nobody ever throws these out.",
+       "doc": "slips"
+      }
+     ]
+    },
+    {
+     "id": "clerk-shelf",
+     "name": "His shelf",
+     "spots": [
+      {
+       "id": "keys",
+       "x": 69,
+       "y": 40,
+       "w": 14,
+       "h": 42,
+       "text": "One yellow binder is marked KEYS.",
+       "doc": "keys"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "store",
+   "name": "Evidence store, basement",
+   "when": "You go down yourself. Wes Harlan has the keys.",
+   "day": 1,
+   "guide": "harlan",
+   "views": [
+    {
+     "id": "store",
+     "img": "store",
+     "name": "The lockers",
+     "spots": [
+      {
+       "id": "log",
+       "x": 2,
+       "y": 66,
+       "w": 34,
+       "h": 20,
+       "text": "\"You're the first one to ask for the log,\" says Wes. \"I wrote down every order I didn't like.\"",
+       "doc": "custody"
+      },
+      {
+       "id": "twelve",
+       "x": 44,
+       "y": 26,
+       "w": 18,
+       "h": 28,
+       "text": "Locker 12. Her phone, her band, her badge. It opens with a key, and there are four keys."
+      },
+      {
+       "id": "form",
+       "x": 72,
+       "y": 64,
+       "w": 12,
+       "h": 18,
+       "text": "The closing papers, folded very small, pushed behind the lockers.",
+       "doc": "closure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berth",
+   "day": 3,
+   "name": "Berth 14, North Quay",
+   "when": "You go yourself, before dark",
+   "needs": [
+    "doc:invoice",
+    "doc:berths",
+    "x-berth"
+   ],
+   "views": [
+    {
+     "id": "berth",
+     "name": "The quay",
+     "spots": [
+      {
+       "id": "go1",
+       "x": 60,
+       "y": 32,
+       "w": 38,
+       "h": 50,
+       "text": "",
+       "go": "berth-boat"
+      },
+      {
+       "id": "go2",
+       "x": 43,
+       "y": 46,
+       "w": 16,
+       "h": 32,
+       "text": "",
+       "go": "berth-chain"
+      },
+      {
+       "id": "sign",
+       "x": 8,
+       "y": 5,
+       "w": 19,
+       "h": 22,
+       "text": "Berth 14. The paint on the number is fresh."
+      }
+     ]
+    },
+    {
+     "id": "berth-boat",
+     "name": "The boat",
+     "spots": [
+      {
+       "id": "boat",
+       "x": 20,
+       "y": 20,
+       "w": 70,
+       "h": 60,
+       "text": "MERGANSER. Clean, empty, and never out of harbour. No fittings of any kind on board."
+      }
+     ]
+    },
+    {
+     "id": "berth-chain",
+     "name": "The mooring",
+     "spots": [
+      {
+       "id": "stamp",
+       "x": 45,
+       "y": 38,
+       "w": 36,
+       "h": 42,
+       "text": "The chain is old and rusty. The shackle that joins it is not from the same set. It is stamped: TMS 41.",
+       "lab": "shacklelab"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "team": {
+  "rusk": {
+   "name": "Det. Mateo Rusk",
+   "role": "Your junior detective. Fast. Too fast.",
+   "calls": "boss",
+   "look": {
+    "build": 1,
+    "jaw": 1.02,
+    "hair": "curls",
+    "hairColour": "black",
+    "skin": 3,
+    "coat": "#5a4632",
+    "shirt": "#c7d0d6",
+    "tie": true,
+    "tieColour": "#a33b2c",
+    "age": 28,
+    "smile": 1
+   }
+  },
+  "lomax": {
+   "name": "Officer Bea Lomax",
+   "role": "Patrol. Careful. Misses nothing.",
+   "calls": "chief",
+   "look": {
+    "build": 1.02,
+    "jaw": 1,
+    "hair": "short",
+    "hairColour": "black",
+    "skin": 4,
+    "coat": "#26364e",
+    "shirt": "#8fa3b5",
+    "tie": true,
+    "tieColour": "#1d2230",
+    "badge": true,
+    "age": 44
+   }
+  },
+  "ines": {
+   "name": "Ines Quill",
+   "role": "Lab examiner, basement",
+   "calls": "boss",
+   "look": {
+    "build": 0.92,
+    "jaw": 0.9,
+    "hair": "bun",
+    "hairColour": "red",
+    "skin": 0,
+    "coat": "#d9dcd6",
+    "shirt": "#3f7d78",
+    "glasses": true,
+    "age": 33,
+    "lips": true
+   }
+  },
+  "drv": {
+   "name": "Dr. Ilse Vantongeren",
+   "role": "Coroner. She did the autopsy.",
+   "calls": "detective",
+   "look": {
+    "build": 0.95,
+    "jaw": 0.95,
+    "hair": "bob",
+    "hairColour": "white",
+    "skin": 0,
+    "coat": "#4d6b62",
+    "shirt": "#e2dccb",
+    "age": 66,
+    "glasses": true
+   }
+  },
+  "sandoval": {
+   "name": "Claire Sandoval",
+   "role": "Prosecutor. She has to win it.",
+   "calls": "chief",
+   "look": {
+    "build": 0.95,
+    "jaw": 0.96,
+    "hair": "long",
+    "hairColour": "black",
+    "skin": 2,
+    "coat": "#3a2f45",
+    "shirt": "#d8cfc0",
+    "age": 47,
+    "lips": true,
+    "frown": 1
+   }
+  },
+  "bodnar": {
+   "name": "Lt. Agnes Bodnar",
+   "role": "Your boss",
+   "look": {
+    "build": 1,
+    "jaw": 1.02,
+    "hair": "crop",
+    "hairColour": "grey",
+    "skin": 1,
+    "coat": "#4a4f57",
+    "shirt": "#cfd3d0",
+    "tie": true,
+    "tieColour": "#4a2a2a",
+    "age": 60,
+    "frown": 1
+   }
+  },
+  "harlan": {
+   "name": "Wes Harlan",
+   "role": "Evidence store, basement",
+   "look": {
+    "build": 1.15,
+    "jaw": 1.1,
+    "hair": "ring",
+    "hairColour": "brown",
+    "skin": 1,
+    "coat": "#7a6a3a",
+    "shirt": "#b9b4a2",
+    "age": 57,
+    "tache": true
+   }
+  }
+ },
+ "theories": [
+  {
+   "id": "t-drv1",
+   "who": "drv",
+   "greet": [
+    "Detective. I've waited six years for someone to open this door."
+   ],
+   "say": [
+    "I rang your sergeant about this wound. He told me concrete.",
+    "Concrete is flat. This is curved, forty-one millimetres, with zinc in it. That is not a fall. Somebody hit her."
+   ],
+   "cites": [
+    "incident.ruling",
+    "autopsy.wound"
+   ],
+   "sound": true,
+   "x": "x-weapon",
+   "img": "cast",
+   "yes": "Thank you. I should have shouted louder in 2019.",
+   "no": "Then tell me what slipway is round. I will wait."
+  },
+  {
+   "id": "t-rusk1",
+   "who": "rusk",
+   "greet": [
+    "Boss! Got it. First day. Put the kettle on."
+   ],
+   "say": [
+    "It's the husband. It's always the husband.",
+    "He says he was home alone and nobody can back him up. No alibi. So he was at the yard. I can have him here in an hour."
+   ],
+   "cites": [
+    "st-owen.home",
+    "autopsy.tod"
+   ],
+   "sound": false,
+   "yes": "Yes! I'll write it up!",
+   "no": "No alibi isn't the same as being there. Right. Right. I knew that.",
+   "fallout": [
+    "Chief. Rusk has filed a paper saying Owen Kilbride was at the yard.",
+    "Having no alibi is not evidence. I was home alone that night too. Shall I hand myself in?"
+   ]
+  },
+  {
+   "id": "t-ines1",
+   "who": "ines",
+   "greet": [
+    "Boss. I didn't sleep. Look at this."
+   ],
+   "say": [
+    "Her wristband stops at 21:14. That's her heart. That's it stopping.",
+    "The last text goes out at 22:48. So who was typing?"
+   ],
+   "cites": [
+    "phonelog.pulse",
+    "msgs.last"
+   ],
+   "sound": true,
+   "x": "x-text",
+   "img": "bag",
+   "yes": "Somebody stood there with her phone. I keep thinking about that.",
+   "no": "I checked the clock on it twice, boss. It's right. I'll leave it with you."
+  },
+  {
+   "id": "t-rusk2",
+   "who": "rusk",
+   "greet": [
+    "Okay. Forget the husband. Hear me out."
+   ],
+   "say": [
+    "Her sister owed her twenty-two thousand. Due Friday. Who dies on the Friday? Renata.",
+    "So Celia Voss went down to that yard and killed her."
+   ],
+   "cites": [
+    "msgs.c1",
+    "autopsy.tod"
+   ],
+   "sound": false,
+   "yes": "I'm so good at this.",
+   "no": "It's a reason. It's not a place. Okay. I'll find out where she was.",
+   "fallout": [
+    "Chief, it's Claire Sandoval. Your boy has put a grieving nurse at a murder scene with a text message.",
+    "A reason to do it does not put her in the yard. Please read what you sign."
+   ]
+  },
+  {
+   "id": "t-lomax1",
+   "who": "lomax",
+   "greet": [
+    "Chief. Brightlock sent this over. I don't like it."
+   ],
+   "say": [
+    "The workshop was opened at 20:58 with code 07. That's Jo Sipe's code.",
+    "I'm not saying it was her hand. I'm saying it was her code. Sixteen minutes before the girl's heart stops."
+   ],
+   "cites": [
+    "alarm.open",
+    "phonelog.pulse"
+   ],
+   "gives": [
+    "alarm"
+   ],
+   "sound": true,
+   "x": "x-code",
+   "yes": "I'll keep an eye on Sipe. Quietly.",
+   "no": "Fair enough. It'll still be there when you want it."
+  },
+  {
+   "id": "t-sandoval1",
+   "who": "sandoval",
+   "greet": [
+    "Claire Sandoval. I'm the one who has to stand up in court with whatever you give me."
+   ],
+   "say": [
+    "Let's save time. Harkell is out. The minutes say the Commission sat without a break, and he spoke at 20:45 and 21:30.",
+    "Cross him off and stop bothering important people."
+   ],
+   "cites": [
+    "minutes.through",
+    "minutes.speak"
+   ],
+   "sound": false,
+   "yes": "Good. One less lawsuit.",
+   "no": "You doubt a certified record? Then bring me a better one.",
+   "fallout": [
+    "It's Claire. I'm standing in front of a caterer's bill that says they stopped for tea that night.",
+    "Thirty-five minutes. I told a judge that man never left the room. So did you."
+   ]
+  },
+  {
+   "id": "t-rusk3",
+   "who": "rusk",
+   "greet": [
+    "Boss. Third time. I've got a wall now. With string."
+   ],
+   "say": [
+    "Her code opened the door. She told you herself the login's hers.",
+    "It's Jo Sipe. Code, login, best friend. She was in that workshop. Let me bring her in."
+   ],
+   "cites": [
+    "alarm.open",
+    "v-jo.login"
+   ],
+   "sound": false,
+   "yes": "Finally! I'll ring upstairs!",
+   "no": "A code isn't a face. You said that about the husband's card, kind of. I'm writing it on the wall.",
+   "fallout": [
+    "Chief. Everyone in that yard has used that login. Half of them know that code.",
+    "You have signed a paper that says a number is a person. The defence will frame it."
+   ]
+  },
+  {
+   "id": "t-lomax2",
+   "who": "lomax",
+   "greet": [
+    "Chief. About the man who found her."
+   ],
+   "say": [
+    "Dembrow says payslips were all they had between them.",
+    "Day she died, she told him she was reporting him Monday for stealing brass. He wrote back: do that and you're finished. He lied to your face."
+   ],
+   "cites": [
+    "v-dembrow.quarrel",
+    "msgs.k2"
+   ],
+   "sound": true,
+   "x": "x-brass",
+   "yes": "He did time once. He'd have gone back for longer. I'll find out where he was.",
+   "no": "All right. But it's in her phone, chief. In his words."
+  },
+  {
+   "id": "t-sandoval2",
+   "who": "sandoval",
+   "greet": [
+    "I hear Pruett has a name for me. I'd sooner have yours."
+   ],
+   "say": [
+    "Persuade me Harkell isn't the whole story. He rings her at 22:31 and says go home, it's late.",
+    "An innocent man who thinks she's alive. Or a clever one building himself an alibi. The call proves he's guilty."
+   ],
+   "cites": [
+    "calls.vm-des3",
+    "autopsy.tod"
+   ],
+   "sound": false,
+   "yes": "Then I'll start drafting.",
+   "no": "No. You're right. It fits both ways. So it proves nothing.",
+   "fallout": [
+    "Claire again. A voicemail that fits an innocent man just as well is not proof. I would like my evening back."
+   ]
+  },
+  {
+   "id": "t-rusk4",
+   "who": "rusk",
+   "greet": [
+    "Boss. I've been wrong three times this week."
+   ],
+   "say": [
+    "So I stopped asking who had a reason. They've all got a reason.",
+    "Somebody carried that phone away after she died, and then carried it back. Whoever did that killed her. Nobody else on my wall matters."
+   ],
+   "cites": [
+    "phonelog.pulse",
+    "phonelog.n3"
+   ],
+   "sound": true,
+   "trust": true,
+   "yes": "Then let's go and get them. Whatever you need. I'll drive.",
+   "no": "Okay. But I think I'm right this time. I really do."
+  },
+  {
+   "id": "t-sandoval3",
+   "who": "sandoval",
+   "greet": [
+    "It's Friday. They charge Jo Sipe at six unless you stop me."
+   ],
+   "say": [
+    "Two or three things a jury can't explain away. That's all I need. I don't need the whole box.",
+    "One that puts them there, and one that says why. Or one they touched. Come to my office when you have it."
+   ],
+   "cites": [],
+   "speech": true,
+   "yes": "I'll keep the light on.",
+   "no": "I'll keep the light on."
+  }
+ ],
+ "decoys": [
+  {
+   "id": "d-card",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "bank-owen.casino1",
+      "bank-owen.casino2"
+     ],
+     [
+      "phonelog.pulse",
+      "autopsy.tod"
+     ]
+    ]
+   ],
+   "say": "His card was at the casino at ten to nine. So he was too. Cross him off, boss?",
+   "no": "Anyone can hold a card. Okay. I'd want to see a face.",
+   "fallout": [
+    "A bank card is not an alibi, chief. I lend mine to my son and he is an idiot."
+   ]
+  },
+  {
+   "id": "d-boat",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "ledger.gray1",
+      "ledger.gray2"
+     ],
+     [
+      "jophone.win",
+      "st-jo.books"
+     ]
+    ]
+   ],
+   "skip": "x-jologin",
+   "say": "She buys a boat the same month the money goes missing. It's the same money!",
+   "no": "Different sums. Yeah. Okay. I got excited.",
+   "fallout": [
+    "The sums don't match, chief. I did it on my fingers."
+   ]
+  },
+  {
+   "id": "d-hum",
+   "who": "lomax",
+   "pairs": [
+    [
+     [
+      "network.hh"
+     ],
+     [
+      "minutes.end",
+      "minutes.speak"
+     ]
+    ]
+   ],
+   "say": "Harkell was in Harbour House, and so was her phone. That makes it Harkell.",
+   "no": "He wasn't the only one in the building. Right you are, chief.",
+   "fallout": [
+    "There were fourteen cups on that tray, chief. You have signed for one of them."
+   ]
+  },
+  {
+   "id": "d-voice",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "calls.vm-owen2",
+      "msgs.o1"
+     ],
+     [
+      "autopsy.tod",
+      "phonelog.pulse"
+     ]
+    ]
+   ],
+   "say": "He says he's driving over. She dies that night. He drove over!",
+   "no": "He said it. Doesn't mean he did it. I say I'm going to the gym.",
+   "fallout": [
+    "Saying you will come over is not coming over. Ask anyone who has dated your detective."
+   ]
+  },
+  {
+   "id": "d-pay",
+   "who": "rusk",
+   "pairs": [
+    [
+     [
+      "policy.paid"
+     ],
+     [
+      "autopsy.tod"
+     ]
+    ]
+   ],
+   "say": "She got the money. So she did it.",
+   "no": "Getting paid isn't killing someone. Mostly.",
+   "fallout": [
+    "If being left money was murder, chief, I would have to charge my whole family."
+   ]
+  },
+  {
+   "id": "d-dem",
+   "who": "lomax",
+   "pairs": [
+    [
+     [
+      "alarm.morn"
+     ],
+     [
+      "autopsy.tod",
+      "phonelog.pulse"
+     ]
+    ]
+   ],
+   "say": "His code is on that door. I think he killed her.",
+   "no": "That's the morning after. She'd been gone nine hours. Yes. Sorry, chief.",
+   "fallout": [
+    "Your time of death is nine hours before that door opened. I checked it with a calendar."
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "j-alarm",
+   "who": "lomax",
+   "label": "Get the workshop alarm log",
+   "docs": [
+    "alarm"
+   ],
+   "day": 1,
+   "done": [
+    "Chief, the alarm company came through. Every door, every code, that whole night.",
+    "Someone opened that workshop at 20:58. It's in your file."
+   ]
+  },
+  {
+   "id": "j-ledger",
+   "who": "rusk",
+   "label": "Get the yard's payments ledger",
+   "docs": [
+    "ledger"
+   ],
+   "day": 1,
+   "done": [
+    "Boss! Got the books. Look who else is on the payroll.",
+    "I'm just saying. Read ALL the lines."
+   ]
+  },
+  {
+   "id": "j-policy",
+   "who": "rusk",
+   "label": "Find out who got her insurance",
+   "docs": [
+    "policy"
+   ],
+   "day": 1,
+   "done": [
+    "Hundred and eighty thousand, boss. And she changed the name on it two weeks before she died.",
+    "TWO WEEKS."
+   ]
+  },
+  {
+   "id": "j-roster",
+   "who": "lomax",
+   "label": "Check Celia Voss at the hospital",
+   "docs": [
+    "roster"
+   ],
+   "day": 1,
+   "done": [
+    "Hospital sent the rota, chief.",
+    "Have a look at who was down for her shift."
+   ]
+  },
+  {
+   "id": "j-network",
+   "who": "lomax",
+   "label": "Ask the council whose Wi-Fi that is",
+   "docs": [
+    "network"
+   ],
+   "day": 2,
+   "done": [
+    "Council's got a list of every access point in town, chief.",
+    "I've put it in your file. I had to read one of them twice."
+   ]
+  },
+  {
+   "id": "j-courier",
+   "who": "rusk",
+   "label": "Ask the newspaper for that night's photos",
+   "docs": [
+    "courier"
+   ],
+   "day": 3,
+   "needs": [
+    "doc:minutes"
+   ],
+   "done": [
+    "Boss, the Courier never throws anything out. One negative. Never printed.",
+    "Everyone's having tea. Count the cups. Count the people. I don't know. Count something."
+   ]
+  },
+  {
+   "id": "j-berths",
+   "who": "lomax",
+   "label": "Get the berth register, North Quay",
+   "docs": [
+    "berths"
+   ],
+   "day": 2,
+   "needs": [
+    "doc:invoice"
+   ],
+   "done": [
+    "Got the register, chief. Berth 14's a small boat.",
+    "Nobody's paid a penny on it. Somebody signed that off."
+   ]
+  },
+  {
+   "id": "j-dispatch",
+   "who": "lomax",
+   "label": "Pull the tracker on patrol car 6",
+   "docs": [
+    "dispatch"
+   ],
+   "day": 1,
+   "needs": [
+    "x-patrol"
+   ],
+   "done": [
+    "I pulled the tracker on car 6, chief. Nobody asked me to keep it quiet, so I'm telling you quietly.",
+    "He was never at that yard."
+   ]
+  },
+  {
+   "id": "j-recovery",
+   "who": "lomax",
+   "label": "Get the Recovery drugs book",
+   "docs": [
+    "recovery"
+   ],
+   "day": 1,
+   "needs": [
+    "react:celia:x-ward"
+   ],
+   "done": [
+    "Recovery keeps a book for the strong stuff. Two signatures a time.",
+    "Have a look at ten to nine, chief."
+   ]
+  },
+  {
+   "id": "j-latent",
+   "who": "ines",
+   "label": "Lift the print from her phone",
+   "docs": [
+    "latent"
+   ],
+   "needs": [
+    "spot:slip-phone.smear"
+   ],
+   "done": [
+    "Boss, it's Ines. I've got it. One thumb, right over the keypad. Not hers.",
+    "I ran it past the five we took in 2019. Don't take my word for it. Look."
+   ]
+  },
+  {
+   "id": "j-shackle",
+   "who": "ines",
+   "label": "Measure the shackle from Berth 14",
+   "docs": [
+    "shacklelab"
+   ],
+   "needs": [
+    "spot:berth-chain.stamp"
+   ],
+   "done": [
+    "Boss. Are you sitting down?",
+    "I put the shackle against the plaster cast of her skull. It clicked. I actually heard it click."
+   ]
+  },
+  {
+   "id": "j-owen",
+   "who": "sandoval",
+   "label": "Warrant: Owen's bank records",
+   "docs": [
+    "bank-owen"
+   ],
+   "needs": [
+    "x-contact",
+    "x-policy"
+   ],
+   "done": [
+    "Signed. His bank sent the night over.",
+    "He was not at home, chief. I will let you find out where."
+   ]
+  },
+  {
+   "id": "j-atm",
+   "who": "rusk",
+   "label": "Get the casino's camera footage",
+   "docs": [
+    "atm"
+   ],
+   "day": 4,
+   "needs": [
+    "x-owenhome"
+   ],
+   "done": [
+    "Boss, the casino had it on a tape. An actual tape.",
+    "There's two people in it. TWO."
+   ]
+  },
+  {
+   "id": "j-jo",
+   "who": "lomax",
+   "label": "Seize Jo Sipe's phone",
+   "docs": [
+    "jophone"
+   ],
+   "needs": [
+    "x-jologin",
+    "x-code"
+   ],
+   "done": [
+    "Chief, Sipe's phone is in custody. It's in our evidence room now and Ines has the backup open.",
+    "She cried the whole way. She didn't ask for a lawyer. She asked if you'd read it yet."
+   ]
+  },
+  {
+   "id": "j-callnote",
+   "who": "drv",
+   "label": "Ask the coroner what she told police",
+   "docs": [
+    "callnote"
+   ],
+   "needs": [
+    "x-weapon"
+   ],
+   "done": [
+    "Detective. I keep a note of every telephone call. My husband says it is a sickness.",
+    "I rang them twice. It is all there, with the dates."
+   ]
+  },
+  {
+   "id": "j-shred",
+   "who": "lomax",
+   "label": "Find out who booked the shredder",
+   "docs": [
+    "shred"
+   ],
+   "day": 2,
+   "needs": [
+    "doc:custody"
+   ],
+   "done": [
+    "Chief... are you alone?",
+    "I found the form for the shredder. Read who signed it. Then read the date. Then don't say anything out loud."
+   ]
+  },
+  {
+   "id": "j-gray",
+   "who": "sandoval",
+   "label": "Warrant: Grayline's bank file",
+   "docs": [
+    "graybank"
+   ],
+   "needs": [
+    "x-terminal",
+    "x-berth"
+   ],
+   "done": [
+    "The judge signed. The bank was quicker than I expected.",
+    "One signature on the account, chief. One. Call me when you've read it."
+   ]
+  }
+ ],
+ "bring": {
+  "label": "Bring in",
+  "who": "lomax",
+  "done": "Chief, {name} is downstairs. I'll send them up next."
+ },
+ "inside": {
+  "need": 3,
+  "pieces": 2,
+  "right": [
+   "bodnar",
+   "pruett"
+  ],
+  "people": [
+   "pruett",
+   "bodnar",
+   "harlan",
+   "drv"
+  ],
+  "extra": {
+   "x-patrol": {
+    "pruett": 2
+   },
+   "x-guard": {
+    "pruett": 2
+   },
+   "x-clear-pruett": {
+    "pruett": 2
+   }
+  },
+  "yes": {
+   "bodnar": "Internal Affairs reads it in silence. \"Your own lieutenant,\" she says. \"All right. We'll take it from here. Don't be in the building when we do.\"",
+   "pruett": "Internal Affairs isn't surprised. \"He signed for a walk he never took. That's his pension,\" she says."
+  },
+  "no": "\"This doesn't say what you think it says,\" says Internal Affairs. \"You have just accused somebody who tried to help.\"",
+  "weak": "\"I need two things, in writing, with a name on them,\" says Internal Affairs. \"Not a feeling.\"",
+  "name": "Ruth Amory",
+  "role": "Internal Affairs",
+  "look": {
+   "build": 0.95,
+   "jaw": 0.98,
+   "hair": "short",
+   "hairColour": "grey",
+   "skin": 4,
+   "coat": "#2b2b33",
+   "shirt": "#c9c3b2",
+   "age": 56,
+   "glasses": true
+  },
+  "intro": "Somebody in this building let the case go cold. Internal Affairs wants a name and two things in writing. Accuse the wrong person and it costs you."
+ },
+ "texts": {
+  "1": [
+   [
+    1,
+    "rusk",
+    "morning boss. detective rusk reporting. is there a uniform or do i just look like this"
+   ],
+   [
+    3,
+    "lomax",
+    "Chief, I'm at the yard gate. Give me something to do and I'll do it. Open your ORDERS."
+   ],
+   [
+    5,
+    "rusk",
+    "the yard owner just asked me who sent us. i said fate"
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "lomax",
+    "Someone's been parked across from the Bureau since seven, chief. Left when I walked over."
+   ],
+   [
+    3,
+    "rusk",
+    "boss the sister rang me. she wants to know if its true about the phone. how does she know about the phone"
+   ],
+   [
+    5,
+    "unknown",
+    "She has a lovely voice, doesn't she. On the recordings."
+   ]
+  ],
+  "3": [
+   [
+    1,
+    "harlan",
+    "It's Wes from the basement. Somebody's been asking for the key to 12. Just so you know I said no."
+   ],
+   [
+    2,
+    "rusk",
+    "been up all night. i have string now"
+   ],
+   [
+    4,
+    "unknown",
+    "Nine. That is your door number. I walked past it this morning.",
+    "door"
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "lomax",
+    "No prints on the locker, chief. Opened with a key. Four people have one. You're one of them."
+   ],
+   [
+    3,
+    "ines",
+    "They took the phone but not my copies. I keep my copies in the biscuit tin. Nobody looks in the biscuit tin."
+   ],
+   [
+    5,
+    "bodnar",
+    "My office after shift. And stop sending people to the basement."
+   ]
+  ],
+  "5": [
+   [
+    0,
+    "lomax",
+    "Van's in the yard, chief. Two men and a shredder. They're early."
+   ],
+   [
+    1,
+    "celia",
+    "They told me you had until six. I'm outside. I'll wait. I've got good at it."
+   ],
+   [
+    2,
+    "unknown",
+    "Put it back."
+   ]
+  ]
+ },
+ "rules": [
+  {
+   "id": "name",
+   "day": 1,
+   "text": "The name on the slip must match the name on the ID."
+  },
+  {
+   "id": "expired",
+   "day": 1,
+   "text": "The ID must be in date."
+  },
+  {
+   "id": "face",
+   "day": 1,
+   "text": "The face must match the photo."
+  },
+  {
+   "id": "date",
+   "day": 2,
+   "text": "The slip must carry today's date."
+  },
+  {
+   "id": "closed",
+   "day": 2,
+   "text": "Cases from 2015 and later are closed to the public."
+  },
+  {
+   "id": "print",
+   "day": 3,
+   "text": "Every visitor leaves a thumbprint. It must match the one on the ID."
+  },
+  {
+   "id": "seal",
+   "day": 4,
+   "text": "The slip must carry the anchor seal. The star seal is withdrawn."
+  },
+  {
+   "id": "banned",
+   "day": 5,
+   "text": "Nobody on the exclusion list gets in."
+  }
+ ],
+ "flaws": {
+  "name": {
+   "caught": "Oh. That's my married name. My other married name.",
+   "cite": "Name on slip did not match ID."
+  },
+  "expired": {
+   "caught": "It's only just run out. It still looks like me.",
+   "cite": "ID was out of date."
+  },
+  "face": {
+   "caught": "I've had work done.",
+   "cite": "Visitor was not the person on the ID."
+  },
+  "date": {
+   "caught": "I filled it in early. I like to be prepared.",
+   "cite": "Slip was not dated today."
+  },
+  "closed": {
+   "caught": "That one's closed? It was on a podcast!",
+   "cite": "Case was closed to the public."
+  },
+  "print": {
+   "caught": "I burned it on a toaster.",
+   "cite": "Thumbprint did not match ID."
+  },
+  "seal": {
+   "caught": "A man in a car park sold me that seal.",
+   "cite": "Slip carried the withdrawn seal."
+  },
+  "banned": {
+   "caught": "Banned? For life? I only took the one skull.",
+   "cite": "Visitor was on the exclusion list."
+  }
+ },
+ "routine": [
+  {
+   "say": "I'm here for my uncle's hat. He doesn't need it. He's dead.",
+   "why": "Collect a hat"
+  },
+  {
+   "say": "Collecting a bicycle. Evidence, 1998. I've been busy.",
+   "why": "Collect a bicycle"
+  },
+  {
+   "say": "I write murder books. I need to smell the paper.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "My gran says she did it. She says everything's her.",
+   "why": "Report a confession"
+  },
+  {
+   "say": "I lost an umbrella here in 2003. Long handle. Duck.",
+   "why": "Collect an umbrella"
+  },
+  {
+   "say": "I saw a man acting strangely. It was in a play, but still.",
+   "why": "Report a sighting"
+  },
+  {
+   "say": "Student. My essay's due at noon. Please.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "My husband's been missing nine years. I'd like to check you haven't found him.",
+   "why": "Ask after a case"
+  },
+  {
+   "say": "You've got my dog's collar. He was a witness.",
+   "why": "Collect a collar"
+  },
+  {
+   "say": "I'm doing a podcast. It's called Dead Interesting.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "The neighbours dig at night. Only at night.",
+   "why": "Report a garden"
+  },
+  {
+   "say": "I used to work that desk. You're doing it wrong.",
+   "why": "Visit an old file"
+  },
+  {
+   "say": "I come every week. It's warm in here.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "There's a reward, isn't there? There's usually a reward.",
+   "why": "Report a sighting"
+  },
+  {
+   "say": "I'm returning this spoon. I don't want to talk about it.",
+   "why": "Return a spoon"
+  },
+  {
+   "say": "My father was a policeman on one of these. He never said which.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "I dreamt where the body is. Twice.",
+   "why": "Report a dream"
+  },
+  {
+   "say": "That coat in your window is mine.",
+   "why": "Collect a coat"
+  },
+  {
+   "say": "I solved one from the newspaper. I'd like to be told I'm right.",
+   "why": "Report a solution"
+  },
+  {
+   "say": "Sorry, sorry. Is this the passport office?",
+   "why": "Ask the way"
+  },
+  {
+   "say": "My wife thinks I'm at work.",
+   "why": "Read an old file"
+  },
+  {
+   "say": "I've come about the smell in locker nine.",
+   "why": "Report a smell"
+  }
+ ],
+ "names": {
+  "m": [
+   "Arlo",
+   "Bram",
+   "Casper",
+   "Dov",
+   "Edgar",
+   "Felix",
+   "Gus",
+   "Ivor",
+   "Jonas",
+   "Kit",
+   "Leon",
+   "Milo",
+   "Otto",
+   "Rufus",
+   "Silas",
+   "Tobias"
+  ],
+  "f": [
+   "Ada",
+   "Beatrix",
+   "Cora",
+   "Dagny",
+   "Edith",
+   "Flora",
+   "Greta",
+   "Hester",
+   "Ingrid",
+   "June",
+   "Lotte",
+   "Maud",
+   "Nell",
+   "Opal",
+   "Ruth",
+   "Sylvie"
+  ],
+  "last": [
+   "Abbot",
+   "Barrow",
+   "Cray",
+   "Dunmore",
+   "Elk",
+   "Fairlie",
+   "Gorse",
+   "Hale",
+   "Ibsen",
+   "Jessop",
+   "Kettle",
+   "Lorne",
+   "Mabry",
+   "Nye",
+   "Osgood",
+   "Pike",
+   "Quill",
+   "Rudd",
+   "Stroud",
+   "Tarn",
+   "Umber",
+   "Vale",
+   "Wick",
+   "Yarrow"
+  ]
+ },
+ "exclusion": [
+  "Gorse",
+  "Osgood",
+  "Tarn"
+ ],
+ "days": [
+  {
+   "n": 1,
+   "date": "Mon 9 Feb 2026",
+   "short": "9 Feb 2026",
+   "brief": {
+    "title": "Monday",
+    "lines": [
+     "Window 3, Cold Case Bureau. The public comes to you. You check their papers, and you stamp them in or out.",
+     "Between visitors, somebody always drops by about case 19-1187. Ask them everything. It all goes in the file.",
+     "At five the blind comes down and the evening is yours. Four evenings. Then the file is destroyed."
+    ]
+   },
+   "queue": [
+    "r",
+    "t-drv1",
+    "v-pruett",
+    "v-celia",
+    "t-rusk1",
+    "r"
+   ],
+   "ring": {
+    "after": 1,
+    "who": "bodnar",
+    "lines": [
+     "It's Bodnar. Listen. The keep order on 19-1187 runs out on Friday.",
+     "Six o'clock, the whole box goes in the shredder. So does your excuse for opening it.",
+     "Bring me a name I can convict, or bring me nothing at all."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "door",
+    "title": "23:40. Your flat.",
+    "lines": [
+     "The telephone rings. You let it ring four times.",
+     "\"You took a box off a shelf today,\" says a voice you cannot place. \"Nineteen, eleven eighty-seven.\"",
+     "Behind the voice, slow and far off, a foghorn.",
+     "\"Put it back. You have such a nice front door.\""
+    ]
+   },
+   "next": "Tomorrow: the lab opens her phone. First time in six years."
+  },
+  {
+   "n": 2,
+   "date": "Tue 10 Feb 2026",
+   "short": "10 Feb 2026",
+   "brief": {
+    "title": "Tuesday",
+    "lines": [
+     "The lab is in. Her phone is open. Messages, calls, and a log from the band on her wrist are in your file.",
+     "New rules at the window today. Read them before you lift the blind."
+    ]
+   },
+   "queue": [
+    "t-ines1",
+    "v-owen",
+    "r",
+    "t-rusk2",
+    "v-tolland",
+    "t-lomax1",
+    "r"
+   ],
+   "ring": {
+    "after": 2,
+    "who": "unknown",
+    "lines": [
+     "Nobody speaks.",
+     "A foghorn, close this time. You count the seconds between blasts. Nine.",
+     "Then, very quietly, someone puts the receiver down."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "letter",
+    "title": "22:15. Window 3.",
+    "lines": [
+     "You are last out. There is an envelope under the door that was not there at five.",
+     "Your name is on it, in round blue handwriting. You have been reading that handwriting for two days.",
+     "It is Renata Kilbride's.",
+     "Renata Kilbride has been dead for six years."
+    ],
+    "gives": [
+     "envelope"
+    ]
+   },
+   "next": "Tomorrow: whoever delivered that letter is in your queue."
+  },
+  {
+   "n": 3,
+   "date": "Wed 11 Feb 2026",
+   "short": "11 Feb 2026",
+   "brief": {
+    "title": "Wednesday",
+    "lines": [
+     "The letter is in your file. Seven people know you have this case. One of them wrote to you.",
+     "From today, every visitor leaves a thumbprint. Everyone. The machine is by the glass."
+    ]
+   },
+   "queue": [
+    "r",
+    "v-harkell",
+    "t-sandoval1",
+    "v-jo",
+    "t-rusk3",
+    "r"
+   ],
+   "ring": {
+    "after": 3,
+    "who": "ines",
+    "lines": [
+     "It's Ines, downstairs. Small thing. Somebody rang to ask if the phone had been printed yet.",
+     "He said he was you.",
+     "I said I'd ring you back. So I'm ringing you back."
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "locker",
+    "title": "03:20. The Bureau.",
+    "lines": [
+     "The alarm company gets you out of bed. Nothing broken. Nothing forced.",
+     "Evidence locker 12 is open. It was locked with a key.",
+     "Her phone is gone.",
+     "In the visitors' book, under today, somebody has drawn a neat line through your name."
+    ]
+   },
+   "next": "Tomorrow: someone comes to your window to sell it back."
+  },
+  {
+   "n": 4,
+   "date": "Thu 12 Feb 2026",
+   "short": "12 Feb 2026",
+   "brief": {
+    "title": "Thursday",
+    "lines": [
+     "The phone is gone, but the lab keeps copies of everything it finds. Your file is safe. You are less sure about yourself.",
+     "The star seal has been withdrawn. Anchor seals only."
+    ]
+   },
+   "queue": [
+    "v-dembrow",
+    "t-lomax2",
+    "v-pruett2",
+    "r",
+    "v-tolland2",
+    "t-sandoval2"
+   ],
+   "ring": {
+    "after": 4,
+    "who": "bodnar",
+    "lines": [
+     "Bodnar. Upstairs wants this finished. Pruett's been in to see them, all smiles.",
+     "He says he has his killer. He says he'll have her by tonight.",
+     "Her. That's what he said. Who've you got?"
+    ]
+   },
+   "hours": 3,
+   "night": {
+    "img": "cuffs",
+    "title": "21:05. Your desk.",
+    "lines": [
+     "Two officers walk Jo Sipe past your window in handcuffs. Code 07. Her login. Her lie about the flat.",
+     "Pruett holds the door for them, and winks.",
+     "She gets one telephone call. She makes it to you.",
+     "\"I wasn't there,\" she says. \"Six o'clock tomorrow they charge me. You know it isn't me. You do know. Don't you?\""
+    ]
+   },
+   "next": "Tomorrow: the last day. Six o'clock."
+  },
+  {
+   "n": 5,
+   "date": "Fri 13 Feb 2026",
+   "short": "13 Feb 2026",
+   "brief": {
+    "title": "Friday",
+    "lines": [
+     "The shredder van is booked for six. So is Jo Sipe.",
+     "Whatever you have, it has to be enough. It does not have to be everything."
+    ]
+   },
+   "queue": [
+    "t-rusk4",
+    "r",
+    "t-sandoval3"
+   ],
+   "ring": {
+    "after": 0,
+    "who": "unknown",
+    "lines": [
+     "The foghorn. Nine seconds. The foghorn.",
+     "\"Last day,\" says the voice, almost kindly. \"I did tell you to put it back.\""
+    ]
+   },
+   "hours": 3,
+   "last": true
+  }
+ ],
+ "court": {
+  "open": "You put the folder on the prosecutor's desk. She reads standing up.",
+  "none": "\"There is nothing in here,\" she says, and hands it back.",
+  "need": {
+   "motive": "\"Why would they do it? You haven't told me why.\"",
+   "opportunity": "\"You can't put them out of reach of an alibi. Where were they at 21:14?\"",
+   "physical": "\"Give me something a jury can hold. Something they touched.\"",
+   "more": "\"Each of these has an innocent answer. I need something harder.\""
+  },
+  "reject": "\"Not yet. Don't bring me a feeling again.\"",
+  "cleared": "\"Your own file says they were somewhere else when she died. Did you read it?\"",
+  "accept": "She reads it twice. Then she sits down, and reaches for the telephone.",
+  "intro": "Claire Sandoval takes one name. Give her up to five things from your record. Two or three hard ones beat five soft ones. If she says no, it costs you.",
+  "yes": "\"Two things I can hold up and one name,\" she says. \"That, I can win with. Go and get them.\""
+ },
+ "endings": {
+  "win": {
+   "title": "GUILTY",
+   "lines": [
+    "They arrest Hugh Tolland at ten to six, at the far end of the long table, with his pen still in his hand.",
+    "He had sold Harkell every dredging permit for years, through a company that was only a boat. Renata rang Harbour House to ask who rented Berth 14. They put her through to him.",
+    "That night he slipped out during tea to empty the workshop files, with a code from his own register. She saw the light and came to help.",
+    "He sat through the last hour of the hearing with her phone in his pocket. Then he walked back, and wrote to a woman he knew only as a line in a book: Joanne.",
+    "Jo Sipe walks out of the front door at six. Celia Voss is waiting. Neither of them knows what to say, so they say it for a long time.",
+    "You put 19-1187 back on its shelf. The label says SOLVED."
+   ]
+  },
+  "wrong": {
+   "title": "THE TRIAL COLLAPSES",
+   "lines": {
+    "owen": "In the second week a casino sends over a tape. He was 110 km away, losing at blackjack. The jury is sent home.",
+    "jo": "In the second week a casino sends over a tape. She was 110 km away, in the one place she could not admit to. The jury is sent home.",
+    "harkell": "In the second week a photographer finds an old negative. Your killer is in it, holding a teacup, at 21:12.",
+    "dembrow": "In the second week a scrap dealer finds a ticket. Your killer was on a weighbridge in Fennick.",
+    "pruett": "In the second week dispatch sends over a tracker log. Your killer was eating pie.",
+    "celia": "In the second week a doctor remembers. Your killer was beside him all night, signing for morphine."
+   },
+   "tail": "By then the box has been shredded. Somewhere on the quay, someone reads about it in the newspaper, and cuts it out to keep."
+  },
+  "fired": {
+   "title": "DISMISSED",
+   "lines": [
+    "Three folders, three refusals. Bodnar clears your desk herself, and she is kind about it, which is worse.",
+    "Jo Sipe is charged at six."
+   ]
+  },
+  "late": {
+   "title": "SIX O'CLOCK",
+   "lines": [
+    "The van is on time. You hear the blades start up in the yard.",
+    "Jo Sipe is charged at six. She pleads not guilty. She says it the way people say it when they know.",
+    "In the morning someone has left a newspaper on your doorstep, folded to the page. There is no name on it. You can hear the foghorn from here."
+   ]
+  },
+  "retry": "Go back to this morning. Everything you found stays found.",
+  "inside": {
+   "both": "Pruett hands in his badge. Bodnar hands in hers an hour later, without looking at you. Six years on a shelf, and not one day of it was bad luck.",
+   "one": "One of them is gone by Monday. Somebody else in the building is still signing forms.",
+   "none": "Nobody asks why it took six years. In the basement, somebody has already booked the shredder again."
+  }
+ },
+ "partner": {
+  "who": "lomax",
+  "ask": "I'm stuck. What would you do?",
+  "broke": "I'd help, boss, but the canteen wants paying first.",
+  "job": "We haven't done this yet, chief: {job}. Send somebody.",
+  "place": "Nobody's properly looked at {place}, chief. I'd go tonight.",
+  "none": "You've got more than you think, chief. Who can't you place at 21:14? Then look at what they touched."
+ },
+ "replies": {
+  "lomax": "On my way, chief.",
+  "rusk": "Already in the car, boss.",
+  "ines": "Give me a minute, boss.",
+  "sandoval": "I will find a judge who owes me one.",
+  "drv": "I have it in a drawer. I have everything in a drawer.",
+  "hold": "I'll leave it with you. It's in your phone when you want it.",
+  "no": "Your call. I'll leave it out of the file.",
+  "caught": "Good catch. That one would have sunk you in court.",
+  "none": [
+   "I don't see it, chief. Those two can both be true.",
+   "Maybe I'm tired, boss. What am I looking at?",
+   "They don't touch each other. Not yet.",
+   "I read it twice, chief. I think that's just two things."
+  ],
+  "known": "We've got that one on record already, chief.",
+  "pushback": "Say what you mean.",
+  "miss": [
+   "What's that got to do with it?",
+   "Is that it? That's your proof?",
+   "You're guessing. I can tell when people guess."
+  ],
+  "out": "I'm done. Talk to somebody else.",
+  "shrug": [
+   "Never seen that before.",
+   "You'd have to ask somebody else.",
+   "And? What do you want me to say?"
+  ],
+  "cornered": [
+   "...I want to think about what I say next.",
+   "Where did you get that?",
+   "All right. All right."
+  ],
+  "honest": "Nothing was wrong with those papers."
+ },
+ "voices": {
+  "x-text": "ines",
+  "x-wifi": "ines",
+  "x-passcode": "ines",
+  "x-print": "ines",
+  "x-shackle": "ines",
+  "x-weapon": "drv",
+  "x-moved": "drv",
+  "x-floor": "drv",
+  "x-owner": "sandoval",
+  "x-berth": "sandoval",
+  "x-clear-celia": "drv",
+  "x-chair": "lomax",
+  "x-break": "lomax",
+  "x-keys": "lomax",
+  "x-terminal": "rusk",
+  "x-joanne": "lomax"
+ },
+ "prints": {
+  "say": "You think that's the same thumb? They're side by side on my screen. Put your name on it and I'll log it, boss.",
+  "no": "Good. I didn't like the middle of it either. Keep looking.",
+  "yes": "Logged. Your signature.",
+  "fallout": [
+   "Boss, it's Ines. That print you signed for. I counted the ridges again.",
+   "It isn't the same thumb. I've had to tell the prosecutor. I'm sorry."
+  ]
+ },
+ "guides": {
+  "slip": "lomax",
+  "shop": "ines",
+  "office": "rusk",
+  "hall": "lomax",
+  "berth": "rusk",
+  "store": "harlan"
+ },
+ "evening": {
+  "title": "The blind is down",
+  "text": "The evening is yours. Each place takes an hour. Your team keeps working while you look around.",
+  "done": "You are out of hours. Read the file, give orders, or go home.",
+  "last": "The last evening",
+  "surelast": "Let the clock run out?",
+  "surelasttext": "At six the file goes in the shredder and Jo Sipe is charged. You can still open CHARGE and name somebody.",
+  "lies": "Lies you have stamped BELIEVED so far: {n}.",
+  "nolies": "Nothing you have believed so far is a lie."
+ },
+ "cover": "slip",
+ "convict": {
+  "total": 6,
+  "kinds": 2
+ }
 }
